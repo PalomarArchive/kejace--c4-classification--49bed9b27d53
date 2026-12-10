@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Assemble the static website and paper PDF for GitHub Pages (cd4vt pattern)."""
+import argparse, hashlib, re, shutil
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PAPER = ROOT / 'paper' / 'o2-cube-classification.pdf'
+TEXT = {'.html', '.js', '.json', '.css', '.svg', '.txt'}
+ROUTE = re.compile(r'''(?<=["'(`=])/(web|paper)(?=[/"'?#`)])''')
+MARKER = '.paper-site'
+ASSET_ATTR = re.compile(r'''((?:src|href)=")((?!https?:|//)[^"?#]+\.(?:js|mjs|css))(")''')
+
+def site_version():
+    h = hashlib.sha256()
+    for p in sorted((ROOT / 'site').rglob('*')):
+        if p.is_file():
+            h.update(str(p.relative_to(ROOT)).encode() + b'\0' + p.read_bytes())
+    return h.hexdigest()[:12]
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--out', default=ROOT / '_site', type=Path)
+    ap.add_argument('--base', default='')
+    args = ap.parse_args()
+    out, base = args.out.resolve(), args.base.rstrip('/')
+    if out.exists():
+        if not (out / MARKER).is_file():
+            raise SystemExit(f'build-site: {out} exists and was not made by this script')
+        shutil.rmtree(out)
+    shutil.copytree(ROOT / 'site', out, ignore=shutil.ignore_patterns('README.md'))
+    (out / 'paper').mkdir()
+    if PAPER.is_file():
+        shutil.copy2(PAPER, out / 'paper' / PAPER.name)
+    v = site_version()
+    for p in out.rglob('*'):
+        if p.is_file() and p.suffix in TEXT:
+            txt = p.read_text(encoding='utf-8', errors='surrogateescape')
+            new = ROUTE.sub(lambda m: base if m.group(1) == 'web' else f'{base}/paper', txt)
+            if p.suffix == '.html':
+                new = ASSET_ATTR.sub(lambda m: f'{m[1]}{m[2]}?v={v}{m[3]}', new)
+            if new != txt:
+                p.write_text(new, encoding='utf-8', errors='surrogateescape')
+    (out / MARKER).write_text('ok\n')
+    print(f'Assembled {out} (base={base!r}, v={v})')
+
+if __name__ == '__main__':
+    main()

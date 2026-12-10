@@ -1,6 +1,6 @@
-name = "o2-cube-classification"
+name = "c4-classification"
 version = "0.1.0"
-defaultTargets = ["O2CubeClassification"]
+defaultTargets = ["O2CubeClassification", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,11 @@ name = "O2CubeClassification"
 
 [[lean_lib]]
 name = "IntegrableSystems"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

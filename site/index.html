@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Multiaffine cube equations consistent around the four-cube</title>
+<link rel="stylesheet" href="/web/site.css">
+<link rel="stylesheet" href="/web/home.css">
+<style>
+  .viz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 1.25rem 0; }
+  @media (max-width: 760px) { .viz-grid { grid-template-columns: 1fr; } }
+  .viz-card { border: 1px solid #d8d4cc; border-radius: 6px; padding: 1rem; background: #fcfbf8; }
+  .viz-card h3 { margin: 0 0 0.4rem; font-size: 1.02rem; }
+  .viz-controls { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.6rem 0; align-items: center; }
+  .viz-controls button { padding: 0.28rem 0.65rem; border: 1px solid #bbb4a8; background: #fff; border-radius: 4px; cursor: pointer; font-size: 0.85rem; }
+  .viz-controls button.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  .viz-meta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; color: #333; margin-top: 0.5rem; line-height: 1.45; }
+  canvas.lat-canvas { width: 100%; height: 250px; display: block; border: 1px solid #e6e2da; border-radius: 4px; background: #fff; }
+  .badge-ok { display: inline-block; padding: 0.15rem 0.45rem; background: #e6f4ea; color: #137333; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
+  table.fam-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 1rem 0; }
+  table.fam-table th, table.fam-table td { border: 1px solid #ddd7cc; padding: 0.4rem 0.6rem; text-align: left; }
+  table.fam-table th { background: #f3efe6; }
+</style>
+<script type="module" src="/web/playground.js"></script>
+</head>
+<body class="home">
+<a class="skip-link" href="#content">Skip to content</a>
+<main id="content" class="site-main">
+<h1>Multiaffine cube equations consistent around the four-cube</h1>
+<p class="author">Kristoffer Josefsson, 2026 &mdash; <em>complete symmetry-free classification and solution theory</em></p>
+<p class="links">[ <a href="/paper/o2-cube-classification.pdf">Paper (PDF)</a> | <a href="https://github.com/kejace/c4-classification">Lean source</a> | <a href="https://github.com/kejace/c4-classification/blob/main/Challenge.lean">Comparator</a> | <a href="#playground">Interactive Explorer</a> ]</p>
+<hr>
+
+<h2>Abstract</h2>
+<p>We give a complete, unconditional, symmetry-free classification of multiaffine 3D cube equations consistent around the four-cube over every algebraically closed field of characteristic zero, together with an explicit kernel-checked solution theory. Without assuming <em>D</em><sub>4</sub>/cube symmetry, irreducibility plus generic four-cube agreement forces every full-support multiaffine equation into five explicit normal-form families up to Möbius/checkerboard equivalence: Miwa/Hirota BKP, Schwarzian BKP (with Möbius twist), affine linear, edge-quadric, and the seven agreeing quartic binomials. Every classified family is equipped with explicit 3D lattice solutions in <code>O2SolutionTheory</code>.</p>
+<p>Read the full paper: <a href="/paper/o2-cube-classification.pdf">Multiaffine cube equations consistent around the four-cube (PDF)</a>.</p>
+
+<h2>Formalization &amp; Solution Theory</h2>
+<p>Formalized in Lean&nbsp;4 (<code>v4.36.0</code>) with Mathlib (1,879 modules, zero <code>sorry</code>, strictly standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>). Flagship statements in <a href="https://github.com/kejace/c4-classification/blob/main/Challenge.lean"><code>Challenge.lean</code></a> are audited via <code>lake comparator</code> (Lean, NanoDa, <code>con-ron</code>).</p>
+<ul class="theorems">
+<li>Unconditional irreducible classification: <code>IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional</code></li>
+<li>Full O2-decl classification &amp; separation: <code>IntegrableSystems.CubeType.O2MainProof.o2_main_decl</code></li>
+<li>Complete 3D solution theory: <code>IntegrableSystems.CubeType.O2SolutionTheory.o2_solution_theory_summary</code></li>
+</ul>
+
+<hr>
+<section id="playground" aria-labelledby="playground-title">
+<h2 id="playground-title">Interactive Explorer: 4-Cube Consistency &amp; 3D Lattice Evolution</h2>
+<p>Select any classified irreducible family from <code>O2SolutionTheory</code> to (1) verify agreement of the four top-corner computations <em>x</em><sub>1234</sub><sup>(1..4)</sup> on a 4-cube from 11 random initial values, and (2) evolve a live 2D slice of its 3D lattice solution on &Zopf;<sup>3</sup>.</p>
+
+<div class="viz-controls" id="fam-buttons"></div>
+<div class="viz-grid">
+  <div class="viz-card">
+    <h3>4-Cube Consistency Check</h3>
+    <div id="eq-formula" class="viz-meta" style="margin-bottom:0.5rem;"></div>
+    <div class="viz-controls">
+      <button type="button" id="c4-rand">New 11-point initial data</button>
+      <span id="c4-badge" class="badge-ok">4-Cube Consistent</span>
+    </div>
+    <div id="c4-out" class="viz-meta"></div>
+  </div>
+  <div class="viz-card">
+    <h3>3D Solution-Theory Lattice Slice (<em>t</em> = <em>k</em>)</h3>
+    <canvas id="lat-canvas" class="lat-canvas" width="480" height="250" aria-label="2D slice of 3D lattice evolution"></canvas>
+    <div id="lat-meta" class="viz-meta"></div>
+  </div>
+</div>
+
+<h3>Classified Irreducible Families (<code>O2SolutionTheory</code>)</h3>
+<table class="fam-table">
+<thead><tr><th>Family</th><th>Normal Form</th><th>Integrability / Solution Layer</th></tr></thead>
+<tbody>
+<tr><td><strong>Miwa / BKP</strong></td><td><em>x x</em><sub>123</sub> &minus; <em>x</em><sub>1</sub><em>x</em><sub>23</sub> + <em>x</em><sub>2</sub><em>x</em><sub>13</sub> &minus; <em>x</em><sub>3</sub><em>x</em><sub>12</sub> = 0</td><td>Genuinely integrable &middot; Pfaffian / soliton solutions (<code>MiwaBKPSolutions</code>)</td></tr>
+<tr><td><strong>Schwarzian BKP</strong></td><td>24-term quartic BKP + Möbius twist <code>sBKPγ</code></td><td>Genuinely integrable &middot; cross-ratio / BKP-potential solutions (<code>SchwarzianBKPSolutions</code>)</td></tr>
+<tr><td><strong>Affine Linear</strong></td><td><em>x</em> + <em>px</em><sub>1</sub> + <em>qx</em><sub>2</sub> + <em>rx</em><sub>3</sub> + &hellip; + <em>pqrx</em><sub>123</sub> + <em>c</em> = 0</td><td>Linearizable &middot; exponential / superposition solutions (<code>AffineSolutions</code>)</td></tr>
+<tr><td><strong>Edge-Quadric</strong></td><td>(<em>ax</em> + <em>bx</em><sub>2</sub> + <em>c</em>)(<em>bx</em><sub>123</sub> + <em>ax</em><sub>13</sub> + <em>c</em>) &minus; (<em>ax</em><sub>1</sub> + <em>bx</em><sub>12</sub> + <em>c</em>)(<em>ax</em><sub>3</sub> + <em>bx</em><sub>23</sub> + <em>c</em>) = 0</td><td>Darboux-integrable &middot; explicit rational factors (<code>EdgeQuadricSolutions</code>)</td></tr>
+<tr><td><strong>Quartic Binomial</strong></td><td>&prod;<sub><em>j</em>&isin;<em>S</em></sub><em>x<sub>j</sub></em> &minus; &kappa;&prod;<sub><em>j</em>&notin;<em>S</em></sub><em>x<sub>j</sub></em> = 0 (7 agreeing indices)</td><td>Log-linearizable &middot; monomial lattice solutions (<code>BinomialSolutions</code>)</td></tr>
+</tbody>
+</table>
+</section>
+</main>
+</body></html>
