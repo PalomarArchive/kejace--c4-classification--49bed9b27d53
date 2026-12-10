@@ -8,7 +8,10 @@ PAPER = ROOT / 'paper' / 'o2-cube-classification.pdf'
 TEXT = {'.html', '.js', '.json', '.css', '.svg', '.txt'}
 ROUTE = re.compile(r'''(?<=["'(`=])/(web|paper)(?=[/"'?#`)])''')
 MARKER = '.paper-site'
-ASSET_ATTR = re.compile(r'''((?:src|href)=")((?!https?:|//)[^"?#]+\.(?:js|mjs|css))(")''')
+# Skip blueprint/assets/: those filenames carry content hashes and must not be stamped.
+ASSET_ATTR = re.compile(
+    r'''((?:src|href)=")((?!https?:|//)(?![^"]*blueprint/assets/)[^"?#]+\.(?:js|mjs|css))(")'''
+)
 
 def site_version():
     h = hashlib.sha256()
