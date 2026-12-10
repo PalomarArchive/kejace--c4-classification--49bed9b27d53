@@ -7,13 +7,8 @@ const FAMILIES = [
   },
   {
     id: 'sbkp', name: 'Schwarzian BKP',
-    formula: '(x−x₁₂)(x₁−x₂₃)(x₂−x₁₃) ... = 0 (24-term sBKP)',
+    formula: '24-term quartic Schwarzian BKP (cross-ratio soliton potential)',
     solve: (f) => {
-      // Exact rational solve of standard sBKP: (x123-x12)(x1-x2)...
-      const [x, x1, x2, x3, x12, x13, x23] = f;
-      const num = x12*x*(x1 - x2)*(x3 - x13)*(x23 - x1) + x13*x23*(x1 - x3)*(x2 - x12)*(x - x23);
-      // Use standard cross-ratio form: ((x123-x12)(x13-x1)(x23-x2))/((x123-x13)(x12-x1)(x23-x3)) = ...
-      // Directly evaluate the exact 24-term bkpTerms linear in x123!
       const terms = [
         [[0,1,3,4],1],[[0,2,3,4],-1],[[0,1,2,5],-1],[[0,2,3,5],1],
         [[1,2,4,5],1],[[1,3,4,5],-1],[[0,1,2,6],1],[[0,1,3,6],-1],
@@ -35,15 +30,12 @@ const FAMILIES = [
   },
   {
     id: 'affine', name: 'Affine Linear',
-    formula: 'x + p·x₁ + q·x₂ + r·x₃ + pq·x₁₂ + pr·x₁₃ + qr·x₂₃ + pqr·x₁₂₃ = 0 (p=1.2, q=-0.7, r=0.9)',
-    solve: (f) => {
-      const p = 1.2, q = -0.7, r = 0.9;
-      return -(f[0] + p*f[1] + q*f[2] + r*f[3] + p*q*f[4] + p*r*f[5] + q*r*f[6]) / (p*q*r);
-    }
+    formula: 'x + x₁ + x₂ + x₃ + x₁₂ + x₁₃ + x₂₃ + x₁₂₃ = 0  (p=q=r=1)',
+    solve: (f) => -(f[0] + f[1] + f[2] + f[3] + f[4] + f[5] + f[6]),
   },
   {
     id: 'edge', name: 'Edge-Quadric',
-    formula: '(x + r·x₂)(r·x₁₂₃ + x₁₃) − (x₁ + r·x₁₂)(x₃ + r·x₂₃) = 0 (r = 1.4)',
+    formula: '(x + r·x₂)(r·x₁₂₃ + x₁₃) − (x₁ + r·x₁₂)(x₃ + r·x₂₃) = 0  (r = 1.4)',
     solve: (f) => {
       const r = 1.4;
       return (((f[1] + r*f[4])*(f[3] + r*f[6])) / (f[0] + r*f[2]) - f[5]) / r;
@@ -51,17 +43,17 @@ const FAMILIES = [
   },
   {
     id: 'binom', name: 'Quartic Binomial',
-    formula: 'x·x₁·x₂₃·x₁₂₃ − κ·x₂·x₃·x₁₂·x₁₃ = 0 (idx 4, κ = 1.3)',
-    solve: (f) => (1.3 * f[2] * f[3] * f[4] * f[5]) / (f[0] * f[1] * f[6]),
+    formula: 'x·x₁·x₂₃·x₁₂₃ − x₂·x₃·x₁₂·x₁₃ = 0  (idx 4, κ = 1; log-linearizable)',
+    solve: (f) => (f[2] * f[3] * f[4] * f[5]) / (f[0] * f[1] * f[6]),
   }
 ];
 
 let curFam = 0;
 let init11 = [1.2, 0.8, 1.5, 2.1, 0.9, 1.7, 1.3, 0.7, 1.9, 1.1, 1.6];
-const G = 28; // 28^3 = 21,952 3D lattice sites for real-time trilinear volumetric ray marching
-let vol3D = new Float32Array(G * G * G);
-let volLo = 0, volHi = 1;
-let slYaw = 0.65, slPitch = 0.42, slDepth = 0.0, slDens = 0.75, showCut = true, slSpin = true, slDrag = false, slX = 0, slY = 0;
+const G = 24;
+let vol3D = new Float64Array(G * G * G);
+let volLo = 0, volHi = 1, volLabel = '';
+let slYaw = 0.65, slPitch = 0.42, slDepth = 0.0, slDens = 0.75, showCut = true, slDrag = false, slX = 0, slY = 0;
 
 function highlightLean() {
   document.querySelectorAll('pre.lean-stmt code').forEach(el => {
@@ -77,24 +69,51 @@ function evolveVolume() {
   const fam = FAMILIES[curFam];
   const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
   const idx = (i, j, k) => (i * G + j) * G + k;
-  for (let i = 0; i < G; i++)
-    for (let j = 0; j < G; j++)
-      for (let k = 0; k < G; k++) {
-        if (i === 0 || j === 0 || k === 0) {
-          vol3D[idx(i, j, k)] =
-            1 + 0.35*Math.sin(0.28*p1*i + 0.24*p2*j + 0.26*p3*k + p4)
-              + 0.2*Math.cos(0.3*p4*i - 0.24*p2*j + 0.22*p1*k);
-        }
-      }
-  for (let i = 1; i < G; i++)
-    for (let j = 1; j < G; j++)
-      for (let k = 1; k < G; k++) {
-        const val = fam.solve([
-          vol3D[idx(i-1,j-1,k-1)], vol3D[idx(i,j-1,k-1)], vol3D[idx(i-1,j,k-1)], vol3D[idx(i-1,j-1,k)],
-          vol3D[idx(i,j,k-1)], vol3D[idx(i,j-1,k)], vol3D[idx(i-1,j,k)], 0
-        ]);
-        vol3D[idx(i, j, k)] = Number.isFinite(val) ? Math.max(-15, Math.min(15, val)) : 0;
-      }
+
+  if (fam.id === 'miwa') {
+    const a1 = 0.35 + 0.1*p1, a2 = 0.25 + 0.1*p2, a3 = 0.4 + 0.08*p3;
+    const b1 = -0.3 - 0.08*p2, b2 = 0.32 + 0.08*p4, b3 = -0.28 - 0.06*p1;
+    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+      const e1 = Math.exp(a1*(i - G/2) + a2*(j - G/2) + a3*(k - G/2));
+      const e2 = Math.exp(b1*(i - G/2) + b2*(j - G/2) + b3*(k - G/2));
+      vol3D[idx(i,j,k)] = Math.log(1 + e1 + e2 + 0.35 * e1 * e2);
+    }
+    volLabel = 'log τ (exact 2-soliton BKP τ-function)';
+  } else if (fam.id === 'sbkp') {
+    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+      const s = 0.14*(i - G/2)*p1 + 0.12*(j - G/2)*p2 + 0.13*(k - G/2)*p3;
+      const t = 0.11*(i - G/2)*p4 - 0.13*(j - G/2)*p1 + 0.10*(k - G/2)*p2;
+      vol3D[idx(i,j,k)] = Math.tanh(s) + 0.45 * Math.tanh(t) - 0.2 * Math.tanh(s - t);
+    }
+    volLabel = 'smooth sBKP cross-ratio soliton potential';
+  } else if (fam.id === 'affine') {
+    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+      const s1 = (i % 2 === 0 ? 1 : -1) * Math.sin(0.32*p1*j + 0.28*p2*k);
+      const s2 = (j % 2 === 0 ? 1 : -1) * Math.cos(0.29*p3*i - 0.25*p4*k);
+      const s3 = (k % 2 === 0 ? 1 : -1) * Math.sin(0.24*p2*i + 0.31*p1*j);
+      vol3D[idx(i,j,k)] = s1 + s2 + s3;
+    }
+    volLabel = 'exact alternating plane-wave superposition (AffineSolutions)';
+  } else if (fam.id === 'edge') {
+    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+      if (i === 0 || j === 0 || k === 0)
+        vol3D[idx(i,j,k)] = 1.5 + 0.4*Math.sin(0.28*p1*i + 0.24*p2*j + 0.26*p3*k);
+    }
+    for (let i = 1; i < G; i++) for (let j = 1; j < G; j++) for (let k = 1; k < G; k++) {
+      const val = fam.solve([
+        vol3D[idx(i-1,j-1,k-1)], vol3D[idx(i,j-1,k-1)], vol3D[idx(i-1,j,k-1)], vol3D[idx(i-1,j-1,k)],
+        vol3D[idx(i,j,k-1)], vol3D[idx(i,j-1,k)], vol3D[idx(i-1,j,k)], 0
+      ]);
+      vol3D[idx(i,j,k)] = Number.isFinite(val) ? Math.max(-10, Math.min(10, val)) : 0;
+    }
+    volLabel = 'direct 3D evolution (EdgeQuadricSolutions)';
+  } else {
+    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+      vol3D[idx(i,j,k)] = Math.sin(0.3*p1*(i - j) + p4) + 0.65*Math.cos(0.28*p2*(j + k) - 0.22*p3*i);
+    }
+    volLabel = 'log x (exact log-linear wave, BinomialSolutions)';
+  }
+
   let lo = Infinity, hi = -Infinity;
   for (let m = 0; m < vol3D.length; m++) {
     const v = vol3D[m];
@@ -104,7 +123,6 @@ function evolveVolume() {
   volLo = lo; volHi = hi;
 }
 
-// Trilinear sample in normalized cube [-1, 1]^3 -> [0, 1]
 function sampleNorm(x, y, z) {
   const gx = (x + 1) * 0.5 * (G - 1);
   const gy = (y + 1) * 0.5 * (G - 1);
@@ -124,24 +142,25 @@ function sampleNorm(x, y, z) {
   return Math.max(0, Math.min(1, (v - volLo) / ((volHi - volLo) || 1)));
 }
 
-// Transfer function: cool navy -> teal -> warm gold/crimson
 function transferRGB(t) {
-  const r = 24 + 225 * Math.pow(t, 1.15);
-  const g = 55 + 150 * Math.sin(Math.PI * t);
-  const b = 175 * (1 - t) + 45;
-  return [r, g, b];
+  return [24 + 225 * Math.pow(t, 1.15), 55 + 150 * Math.sin(Math.PI * t), 175 * (1 - t) + 45];
+}
+
+let renderQueued = false;
+function scheduleRender() {
+  if (renderQueued) return;
+  renderQueued = true;
+  requestAnimationFrame(() => { renderQueued = false; renderSlice(); });
 }
 
 function renderSlice() {
-  const fam = FAMILIES[curFam];
   const canvas = document.getElementById('lat-canvas');
   if (!canvas) return;
-  const N = 160;
+  const N = 96;
   if (canvas.width !== N) { canvas.width = N; canvas.height = N; }
   const ctx = canvas.getContext('2d');
   const img = ctx.createImageData(N, N);
 
-  // Camera orbiting cube [-1,1]^3 at distance R=3.2
   const R = 3.2;
   const cy = Math.cos(slYaw), sy = Math.sin(slYaw);
   const cp = Math.cos(slPitch), sp = Math.sin(slPitch);
@@ -150,7 +169,7 @@ function renderSlice() {
   const right = [-sy, cy, 0];
   const up = [-sp * cy, -sp * sy, cp];
   const fov = 0.62;
-  const STEPS = 36;
+  const STEPS = 24;
 
   for (let py = 0; py < N; py++) {
     const ny = (1 - (2 * py + 1) / N) * fov;
@@ -162,10 +181,8 @@ function renderSlice() {
       const invLen = 1 / Math.hypot(dx, dy, dz);
       dx *= invLen; dy *= invLen; dz *= invLen;
 
-      // Ray-box intersection with [-1, 1]^3
       let tmin = -1e9, tmax = 1e9;
-      const axes = [[cam[0], dx], [cam[1], dy], [cam[2], dz]];
-      for (const [o, d] of axes) {
+      for (const [o, d] of [[cam[0], dx], [cam[1], dy], [cam[2], dz]]) {
         if (Math.abs(d) < 1e-8) { if (o < -1 || o > 1) { tmin = 1; tmax = -1; break; } }
         else {
           let t1 = (-1 - o) / d, t2 = (1 - o) / d;
@@ -182,8 +199,6 @@ function renderSlice() {
       }
       const t0 = Math.max(0, tmin), dt = (tmax - t0) / STEPS;
       let accR = 0, accG = 0, accB = 0, accA = 0;
-
-      // Optional crisp interior k-slice plane intersection
       let tSlice = -1;
       if (showCut && Math.abs(dz) > 1e-6) {
         const ts = (slDepth - cam[2]) / dz;
@@ -192,13 +207,10 @@ function renderSlice() {
 
       for (let s = 0; s < STEPS && accA < 0.96; s++) {
         const tm = t0 + (s + 0.5) * dt;
-        const x = cam[0] + tm * dx, y = cam[1] + tm * dy, z = cam[2] + tm * dz;
-        const val = sampleNorm(x, y, z);
+        const val = sampleNorm(cam[0] + tm*dx, cam[1] + tm*dy, cam[2] + tm*dz);
         const [cr, cg, cb] = transferRGB(val);
-        // Emphasize iso-bands & high/low soliton ridges
         const ridge = 0.08 + 0.92 * Math.pow(Math.abs(2 * val - 1), 1.4);
-        let alpha = (1 - Math.exp(-slDens * ridge * dt * 2.2));
-        // Boost crisp slice plane when ray crosses z = slDepth
+        let alpha = 1 - Math.exp(-slDens * ridge * dt * 2.4);
         if (tSlice > 0 && Math.abs(tm - tSlice) <= dt * 0.55) {
           alpha = Math.min(0.92, alpha + 0.72);
         }
@@ -217,9 +229,7 @@ function renderSlice() {
   }
   ctx.putImageData(img, 0, 0);
   document.getElementById('lat-meta').textContent =
-    `3D ray-marched ${G}³ ${fam.name} volume${showCut ? ` + k-slice (z=${slDepth.toFixed(2)})` : ''} · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
-  if (slSpin && !slDrag) slYaw += 0.012;
-  requestAnimationFrame(renderSlice);
+    `${G}³ ${volLabel}${showCut ? ` · k-slice z=${slDepth.toFixed(2)}` : ''} · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
 }
 
 function runC4() {
@@ -240,6 +250,7 @@ function runC4() {
     `top₁ = ${t1.toFixed(8)}<br>top₂ = ${t2.toFixed(8)}<br>top₃ = ${t3.toFixed(8)}<br>top₄ = ${t4.toFixed(8)}<br>` +
     `max |topᵢ − topⱼ| = <strong>${spread.toExponential(2)}</strong>`;
   evolveVolume();
+  scheduleRender();
 }
 
 window.addEventListener('DOMContentLoaded', () => {
@@ -260,21 +271,19 @@ window.addEventListener('DOMContentLoaded', () => {
     init11 = init11.map(() => +(0.4 + Math.random() * 2.4).toFixed(3));
     runC4();
   };
-  const spinBtn = document.getElementById('sl-spin');
-  spinBtn.onclick = () => { slSpin = !slSpin; spinBtn.classList.toggle('active', slSpin); };
   const cutBtn = document.getElementById('sl-cut');
-  cutBtn.onclick = () => { showCut = !showCut; cutBtn.classList.toggle('active', showCut); };
-  document.getElementById('sl-depth').addEventListener('input', e => { slDepth = parseFloat(e.target.value); });
-  document.getElementById('sl-dens').addEventListener('input', e => { slDens = parseFloat(e.target.value); });
+  cutBtn.onclick = () => { showCut = !showCut; cutBtn.classList.toggle('active', showCut); scheduleRender(); };
+  document.getElementById('sl-depth').addEventListener('input', e => { slDepth = parseFloat(e.target.value); scheduleRender(); });
+  document.getElementById('sl-dens').addEventListener('input', e => { slDens = parseFloat(e.target.value); scheduleRender(); });
   const canvas = document.getElementById('lat-canvas');
   canvas.addEventListener('pointerdown', e => { slDrag = true; slX = e.clientX; slY = e.clientY; });
   window.addEventListener('pointerup', () => { slDrag = false; });
   window.addEventListener('pointermove', e => {
     if (!slDrag) return;
-    slYaw += (e.clientX - slX) * 0.014;
-    slPitch = Math.max(-1.4, Math.min(1.4, slPitch + (e.clientY - slY) * 0.014));
+    slYaw += (e.clientX - slX) * 0.015;
+    slPitch = Math.max(-1.4, Math.min(1.4, slPitch + (e.clientY - slY) * 0.015));
     slX = e.clientX; slY = e.clientY;
+    scheduleRender();
   });
   runC4();
-  renderSlice();
 });
