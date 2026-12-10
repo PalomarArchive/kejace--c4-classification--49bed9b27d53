@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="/web/site.css">
 <link rel="stylesheet" href="/web/home.css">
 <style>
+  h1 { text-wrap: balance; }
   .viz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 1.25rem 0; }
   @media (max-width: 760px) { .viz-grid { grid-template-columns: 1fr; } }
   .viz-card { border: 1px solid #d8d4cc; border-radius: 6px; padding: 1rem; background: #fcfbf8; }
@@ -23,6 +24,9 @@
   pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.48; margin: 0.6rem 0 1rem; color: #1f2937; }
   .lk { color: #8b2252; font-weight: 600; } .lt { color: #1e4e8c; } .ls { color: #5b21b6; }
 </style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
 <script type="module" src="/web/playground.js"></script>
 </head>
 <body class="home">
@@ -103,11 +107,11 @@ theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
 <table class="fam-table">
 <thead><tr><th>Family</th><th>Normal Form</th><th>Integrability / Solution Layer</th></tr></thead>
 <tbody>
-<tr><td><strong>Miwa / BKP</strong></td><td><em>x x</em><sub>123</sub> &minus; <em>x</em><sub>1</sub><em>x</em><sub>23</sub> + <em>x</em><sub>2</sub><em>x</em><sub>13</sub> &minus; <em>x</em><sub>3</sub><em>x</em><sub>12</sub> = 0</td><td>Genuinely integrable &middot; Pfaffian / soliton solutions (<code>MiwaBKPSolutions</code>)</td></tr>
-<tr><td><strong>Schwarzian BKP</strong></td><td>24-term quartic BKP + Möbius twist <code>sBKPγ</code></td><td>Genuinely integrable &middot; cross-ratio / BKP-potential solutions (<code>SchwarzianBKPSolutions</code>)</td></tr>
-<tr><td><strong>Affine Linear</strong></td><td><em>x</em> + <em>px</em><sub>1</sub> + <em>qx</em><sub>2</sub> + <em>rx</em><sub>3</sub> + &hellip; + <em>pqrx</em><sub>123</sub> + <em>c</em> = 0</td><td>Linearizable &middot; exponential / superposition solutions (<code>AffineSolutions</code>)</td></tr>
-<tr><td><strong>Edge-Quadric</strong></td><td>(<em>ax</em> + <em>bx</em><sub>2</sub> + <em>c</em>)(<em>bx</em><sub>123</sub> + <em>ax</em><sub>13</sub> + <em>c</em>) &minus; (<em>ax</em><sub>1</sub> + <em>bx</em><sub>12</sub> + <em>c</em>)(<em>ax</em><sub>3</sub> + <em>bx</em><sub>23</sub> + <em>c</em>) = 0</td><td>Darboux-integrable &middot; explicit rational factors (<code>EdgeQuadricSolutions</code>)</td></tr>
-<tr><td><strong>Quartic Binomial</strong></td><td>&prod;<sub><em>j</em>&isin;<em>S</em></sub><em>x<sub>j</sub></em> &minus; &kappa;&prod;<sub><em>j</em>&notin;<em>S</em></sub><em>x<sub>j</sub></em> = 0 (7 agreeing indices)</td><td>Log-linearizable &middot; monomial lattice solutions (<code>BinomialSolutions</code>)</td></tr>
+<tr><td><strong>Miwa / BKP</strong></td><td>$x x_{123} - x_1 x_{23} + x_2 x_{13} - x_3 x_{12} = 0$</td><td>Genuinely integrable &middot; Pfaffian / soliton solutions (<code>MiwaBKPSolutions</code>)</td></tr>
+<tr><td><strong>Schwarzian BKP</strong></td><td>$24$-term quartic $\mathrm{sBKP}$ + M&ouml;bius twist $\mathrm{sBKP}^\gamma$</td><td>Genuinely integrable &middot; cross-ratio / BKP-potential solutions (<code>SchwarzianBKPSolutions</code>)</td></tr>
+<tr><td><strong>Affine Linear</strong></td><td>$x + p x_1 + q x_2 + r x_3 + pq x_{12} + pr x_{13} + qr x_{23} + pqr x_{123} + c = 0$</td><td>Linearizable &middot; exponential / superposition solutions (<code>AffineSolutions</code>)</td></tr>
+<tr><td><strong>Edge-Quadric</strong></td><td>$(a x + b x_2 + c)(b x_{123} + a x_{13} + c) - (a x_1 + b x_{12} + c)(a x_3 + b x_{23} + c) = 0$</td><td>Darboux-integrable &middot; explicit rational factors (<code>EdgeQuadricSolutions</code>)</td></tr>
+<tr><td><strong>Quartic Binomial</strong></td><td>$\prod_{j\in S} x_j - \kappa \prod_{j\notin S} x_j = 0$ ($7$ agreeing indices)</td><td>Log-linearizable &middot; monomial lattice solutions (<code>BinomialSolutions</code>)</td></tr>
 </tbody>
 </table>
 </section>

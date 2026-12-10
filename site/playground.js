@@ -3,11 +3,13 @@ const FAMILIES = [
   {
     id: 'miwa', name: 'Miwa / BKP',
     formula: 'x·x₁₂₃ − x₁·x₂₃ + x₂·x₁₃ − x₃·x₁₂ = 0',
+    tex: 'x\\,x_{123} - x_1\\,x_{23} + x_2\\,x_{13} - x_3\\,x_{12} = 0',
     solve: (f) => (f[1]*f[6] - f[2]*f[5] + f[3]*f[4]) / f[0],
   },
   {
     id: 'sbkp', name: 'Schwarzian BKP',
     formula: '24-term quartic Schwarzian BKP (cross-ratio soliton potential)',
+    tex: '\\mathrm{sBKP}(x,\\dots,x_{123}) = 0 \\quad (24\\text{-term quartic cross-ratio equation})',
     solve: (f) => {
       const terms = [
         [[0,1,3,4],1],[[0,2,3,4],-1],[[0,1,2,5],-1],[[0,2,3,5],1],
@@ -31,11 +33,13 @@ const FAMILIES = [
   {
     id: 'affine', name: 'Affine Linear',
     formula: 'x + x₁ + x₂ + x₃ + x₁₂ + x₁₃ + x₂₃ + x₁₂₃ = 0  (p=q=r=1)',
+    tex: 'x + x_1 + x_2 + x_3 + x_{12} + x_{13} + x_{23} + x_{123} = 0 \\quad (p=q=r=1)',
     solve: (f) => -(f[0] + f[1] + f[2] + f[3] + f[4] + f[5] + f[6]),
   },
   {
     id: 'edge', name: 'Edge-Quadric',
     formula: '(x + r·x₂)(r·x₁₂₃ + x₁₃) − (x₁ + r·x₁₂)(x₃ + r·x₂₃) = 0  (r = 1.4)',
+    tex: '(x + r x_2)(r x_{123} + x_{13}) - (x_1 + r x_{12})(x_3 + r x_{23}) = 0 \\quad (r = 1.4)',
     solve: (f) => {
       const r = 1.4;
       return (((f[1] + r*f[4])*(f[3] + r*f[6])) / (f[0] + r*f[2]) - f[5]) / r;
@@ -44,6 +48,7 @@ const FAMILIES = [
   {
     id: 'binom', name: 'Quartic Binomial',
     formula: 'x·x₁·x₂₃·x₁₂₃ − x₂·x₃·x₁₂·x₁₃ = 0  (idx 4, κ = 1; log-linearizable)',
+    tex: 'x\\,x_1\\,x_{23}\\,x_{123} - x_2\\,x_3\\,x_{12}\\,x_{13} = 0 \\quad (\\kappa = 1)',
     solve: (f) => (f[2] * f[3] * f[4] * f[5]) / (f[0] * f[1] * f[6]),
   }
 ];
@@ -314,7 +319,12 @@ function renderGL() {
 let regenToken = 0;
 function runC4() {
   const fam = FAMILIES[curFam];
-  document.getElementById('eq-formula').textContent = fam.formula;
+  const eqEl = document.getElementById('eq-formula');
+  if (window.katex && fam.tex) {
+    window.katex.render(fam.tex, eqEl, { throwOnError: false });
+  } else {
+    eqEl.textContent = fam.formula;
+  }
   const [x, x1, x2, x3, x4, x12, x13, x14, x23, x24, x34] = init11;
   const x123 = fam.solve([x, x1, x2, x3, x12, x13, x23, 0]);
   const x124 = fam.solve([x, x1, x2, x4, x12, x14, x24, 0]);
