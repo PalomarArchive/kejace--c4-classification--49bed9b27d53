@@ -58,10 +58,10 @@ const FAMILIES = [
 
 let curFam = 0;
 let init11 = [1.2, 0.8, 1.5, 2.1, 0.9, 1.7, 1.3, 0.7, 1.9, 1.1, 1.6];
-const G = 20; // 20^3 3D lattice cube rendered with 3 orthogonal interior slices rotating in 3D
-let vol3D = new Float64Array(G * G * G);
+const G = 28; // 28^3 = 21,952 3D lattice sites for real-time trilinear volumetric ray marching
+let vol3D = new Float32Array(G * G * G);
 let volLo = 0, volHi = 1;
-let slYaw = 0.65, slPitch = 0.45, kSlice = 10, slSpin = true, slDrag = false, slX = 0, slY = 0;
+let slYaw = 0.65, slPitch = 0.42, slDepth = 0.0, slDens = 0.75, showCut = true, slSpin = true, slDrag = false, slX = 0, slY = 0;
 
 function highlightLean() {
   document.querySelectorAll('pre.lean-stmt code').forEach(el => {
@@ -82,8 +82,8 @@ function evolveVolume() {
       for (let k = 0; k < G; k++) {
         if (i === 0 || j === 0 || k === 0) {
           vol3D[idx(i, j, k)] =
-            1 + 0.35*Math.sin(0.35*p1*i + 0.3*p2*j + 0.32*p3*k + p4)
-              + 0.2*Math.cos(0.4*p4*i - 0.3*p2*j + 0.28*p1*k);
+            1 + 0.35*Math.sin(0.28*p1*i + 0.24*p2*j + 0.26*p3*k + p4)
+              + 0.2*Math.cos(0.3*p4*i - 0.24*p2*j + 0.22*p1*k);
         }
       }
   for (let i = 1; i < G; i++)
@@ -93,7 +93,7 @@ function evolveVolume() {
           vol3D[idx(i-1,j-1,k-1)], vol3D[idx(i,j-1,k-1)], vol3D[idx(i-1,j,k-1)], vol3D[idx(i-1,j-1,k)],
           vol3D[idx(i,j,k-1)], vol3D[idx(i,j-1,k)], vol3D[idx(i-1,j,k)], 0
         ]);
-        vol3D[idx(i, j, k)] = Number.isFinite(val) ? Math.max(-20, Math.min(20, val)) : 0;
+        vol3D[idx(i, j, k)] = Number.isFinite(val) ? Math.max(-15, Math.min(15, val)) : 0;
       }
   let lo = Infinity, hi = -Infinity;
   for (let m = 0; m < vol3D.length; m++) {
@@ -104,79 +104,121 @@ function evolveVolume() {
   volLo = lo; volHi = hi;
 }
 
-function proj3(x, y, z, cx, cy, sc) {
-  const x1 = x * Math.cos(slYaw) - y * Math.sin(slYaw);
-  const y1 = x * Math.sin(slYaw) + y * Math.cos(slYaw);
-  const y2 = y1 * Math.cos(slPitch) - z * Math.sin(slPitch);
-  const z2 = y1 * Math.sin(slPitch) + z * Math.cos(slPitch);
-  const p = 3.8 / (4.5 - y2);
-  return [cx + x1 * sc * p, cy - z2 * sc * p, y2];
+// Trilinear sample in normalized cube [-1, 1]^3 -> [0, 1]
+function sampleNorm(x, y, z) {
+  const gx = (x + 1) * 0.5 * (G - 1);
+  const gy = (y + 1) * 0.5 * (G - 1);
+  const gz = (z + 1) * 0.5 * (G - 1);
+  const i0 = Math.max(0, Math.min(G - 2, gx | 0));
+  const j0 = Math.max(0, Math.min(G - 2, gy | 0));
+  const k0 = Math.max(0, Math.min(G - 2, gz | 0));
+  const fx = gx - i0, fy = gy - j0, fz = gz - k0;
+  const idx = (i, j, k) => (i * G + j) * G + k;
+  const c000 = vol3D[idx(i0,j0,k0)],     c100 = vol3D[idx(i0+1,j0,k0)];
+  const c010 = vol3D[idx(i0,j0+1,k0)],   c110 = vol3D[idx(i0+1,j0+1,k0)];
+  const c001 = vol3D[idx(i0,j0,k0+1)],   c101 = vol3D[idx(i0+1,j0,k0+1)];
+  const c011 = vol3D[idx(i0,j0+1,k0+1)], c111 = vol3D[idx(i0+1,j0+1,k0+1)];
+  const c00 = c000 + (c100 - c000) * fx, c10 = c010 + (c110 - c010) * fx;
+  const c01 = c001 + (c101 - c001) * fx, c11 = c011 + (c111 - c011) * fx;
+  const v = (c00 + (c10 - c00) * fy) * (1 - fz) + (c01 + (c11 - c01) * fy) * fz;
+  return Math.max(0, Math.min(1, (v - volLo) / ((volHi - volLo) || 1)));
 }
 
-function colorOf(v) {
-  const t = Math.max(0, Math.min(1, (v - volLo) / ((volHi - volLo) || 1)));
-  return `rgb(${Math.round(30 + 210*t)},${Math.round(60 + 130*(1 - Math.abs(2*t - 1)))},${Math.round(160*(1 - t) + 50)})`;
+// Transfer function: cool navy -> teal -> warm gold/crimson
+function transferRGB(t) {
+  const r = 24 + 225 * Math.pow(t, 1.15);
+  const g = 55 + 150 * Math.sin(Math.PI * t);
+  const b = 175 * (1 - t) + 45;
+  return [r, g, b];
 }
 
 function renderSlice() {
   const fam = FAMILIES[curFam];
   const canvas = document.getElementById('lat-canvas');
   if (!canvas) return;
+  const N = 160;
+  if (canvas.width !== N) { canvas.width = N; canvas.height = N; }
   const ctx = canvas.getContext('2d');
-  const W = canvas.width, H = canvas.height, cx = W / 2, cy = H / 2, sc = 96;
-  ctx.clearRect(0, 0, W, H);
-  const idx = (i, j, k) => (i * G + j) * G + k;
-  const toN = (u) => (u / (G - 1)) * 2 - 1;
+  const img = ctx.createImageData(N, N);
 
-  // Collect interior quads from 3 orthogonal slices inside the 3D solution cube (back-to-front painter's sort)
-  const quads = [];
-  const k0 = kSlice, j0 = Math.floor(G / 2), i0 = Math.floor(G / 2);
-  const pushQuad = (pts3, val) => {
-    const p2 = pts3.map(([x,y,z]) => proj3(x, y, z, cx, cy, sc));
-    const depth = (p2[0][2] + p2[1][2] + p2[2][2] + p2[3][2]) / 4;
-    quads.push({ p2, depth, col: colorOf(val) });
-  };
-  const step = 2 / (G - 1);
-  // Slice k = k0 (XY plane inside 3D cube)
-  const zk = toN(k0);
-  for (let i = 0; i < G - 1; i++) for (let j = 0; j < G - 1; j++) {
-    const x = toN(i), y = toN(j);
-    pushQuad([[x,y,zk],[x+step,y,zk],[x+step,y+step,zk],[x,y+step,zk]], vol3D[idx(i,j,k0)]);
+  // Camera orbiting cube [-1,1]^3 at distance R=3.2
+  const R = 3.2;
+  const cy = Math.cos(slYaw), sy = Math.sin(slYaw);
+  const cp = Math.cos(slPitch), sp = Math.sin(slPitch);
+  const cam = [R * cp * cy, R * cp * sy, R * sp];
+  const fwd = [-cp * cy, -cp * sy, -sp];
+  const right = [-sy, cy, 0];
+  const up = [-sp * cy, -sp * sy, cp];
+  const fov = 0.62;
+  const STEPS = 36;
+
+  for (let py = 0; py < N; py++) {
+    const ny = (1 - (2 * py + 1) / N) * fov;
+    for (let px = 0; px < N; px++) {
+      const nx = ((2 * px + 1) / N - 1) * fov;
+      let dx = fwd[0] + nx * right[0] + ny * up[0];
+      let dy = fwd[1] + nx * right[1] + ny * up[1];
+      let dz = fwd[2] + nx * right[2] + ny * up[2];
+      const invLen = 1 / Math.hypot(dx, dy, dz);
+      dx *= invLen; dy *= invLen; dz *= invLen;
+
+      // Ray-box intersection with [-1, 1]^3
+      let tmin = -1e9, tmax = 1e9;
+      const axes = [[cam[0], dx], [cam[1], dy], [cam[2], dz]];
+      for (const [o, d] of axes) {
+        if (Math.abs(d) < 1e-8) { if (o < -1 || o > 1) { tmin = 1; tmax = -1; break; } }
+        else {
+          let t1 = (-1 - o) / d, t2 = (1 - o) / d;
+          if (t1 > t2) { const tmp = t1; t1 = t2; t2 = tmp; }
+          if (t1 > tmin) tmin = t1;
+          if (t2 < tmax) tmax = t2;
+        }
+      }
+
+      const off = 4 * (py * N + px);
+      if (tmax <= Math.max(0, tmin)) {
+        img.data[off] = 252; img.data[off+1] = 251; img.data[off+2] = 248; img.data[off+3] = 255;
+        continue;
+      }
+      const t0 = Math.max(0, tmin), dt = (tmax - t0) / STEPS;
+      let accR = 0, accG = 0, accB = 0, accA = 0;
+
+      // Optional crisp interior k-slice plane intersection
+      let tSlice = -1;
+      if (showCut && Math.abs(dz) > 1e-6) {
+        const ts = (slDepth - cam[2]) / dz;
+        if (ts >= t0 && ts <= tmax) tSlice = ts;
+      }
+
+      for (let s = 0; s < STEPS && accA < 0.96; s++) {
+        const tm = t0 + (s + 0.5) * dt;
+        const x = cam[0] + tm * dx, y = cam[1] + tm * dy, z = cam[2] + tm * dz;
+        const val = sampleNorm(x, y, z);
+        const [cr, cg, cb] = transferRGB(val);
+        // Emphasize iso-bands & high/low soliton ridges
+        const ridge = 0.08 + 0.92 * Math.pow(Math.abs(2 * val - 1), 1.4);
+        let alpha = (1 - Math.exp(-slDens * ridge * dt * 2.2));
+        // Boost crisp slice plane when ray crosses z = slDepth
+        if (tSlice > 0 && Math.abs(tm - tSlice) <= dt * 0.55) {
+          alpha = Math.min(0.92, alpha + 0.72);
+        }
+        const rem = 1 - accA;
+        accR += rem * alpha * cr;
+        accG += rem * alpha * cg;
+        accB += rem * alpha * cb;
+        accA += rem * alpha;
+      }
+      const bg = 1 - accA;
+      img.data[off]   = Math.min(255, Math.round(accR + bg * 252));
+      img.data[off+1] = Math.min(255, Math.round(accG + bg * 251));
+      img.data[off+2] = Math.min(255, Math.round(accB + bg * 248));
+      img.data[off+3] = 255;
+    }
   }
-  // Slice j = j0 (XZ plane inside 3D cube)
-  const yj = toN(j0);
-  for (let i = 0; i < G - 1; i++) for (let k = 0; k < G - 1; k++) {
-    const x = toN(i), z = toN(k);
-    pushQuad([[x,yj,z],[x+step,yj,z],[x+step,yj,z+step],[x,yj,z+step]], vol3D[idx(i,j0,k)]);
-  }
-  // Slice i = i0 (YZ plane inside 3D cube)
-  const xi = toN(i0);
-  for (let j = 0; j < G - 1; j++) for (let k = 0; k < G - 1; k++) {
-    const y = toN(j), z = toN(k);
-    pushQuad([[xi,y,z],[xi,y+step,z],[xi,y+step,z+step],[xi,y,z+step]], vol3D[idx(i0,j,k)]);
-  }
-  quads.sort((a, b) => a.depth - b.depth);
-  for (const q of quads) {
-    ctx.fillStyle = q.col;
-    ctx.beginPath();
-    ctx.moveTo(q.p2[0][0], q.p2[0][1]);
-    ctx.lineTo(q.p2[1][0], q.p2[1][1]);
-    ctx.lineTo(q.p2[2][0], q.p2[2][1]);
-    ctx.lineTo(q.p2[3][0], q.p2[3][1]);
-    ctx.closePath();
-    ctx.fill();
-  }
-  // Wireframe bounding 3D cube
-  const corners = [];
-  for (let m = 0; m < 8; m++) corners.push(proj3((m&1)?1:-1, (m&2)?1:-1, (m&4)?1:-1, cx, cy, sc));
-  ctx.strokeStyle = 'rgba(30,58,95,0.45)'; ctx.lineWidth = 1.2;
-  for (let m = 0; m < 8; m++) for (const b of [1,2,4]) if ((m & b) === 0) {
-    const a = corners[m], c = corners[m | b];
-    ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke();
-  }
+  ctx.putImageData(img, 0, 0);
   document.getElementById('lat-meta').textContent =
-    `3D ${G}³ ${fam.name} solution (3 orthogonal interior slices, k=${kSlice}) · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
-  if (slSpin && !slDrag) slYaw += 0.006;
+    `3D ray-marched ${G}³ ${fam.name} volume${showCut ? ` + k-slice (z=${slDepth.toFixed(2)})` : ''} · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
+  if (slSpin && !slDrag) slYaw += 0.012;
   requestAnimationFrame(renderSlice);
 }
 
@@ -220,16 +262,17 @@ window.addEventListener('DOMContentLoaded', () => {
   };
   const spinBtn = document.getElementById('sl-spin');
   spinBtn.onclick = () => { slSpin = !slSpin; spinBtn.classList.toggle('active', slSpin); };
-  document.getElementById('sl-depth').addEventListener('input', e => {
-    kSlice = parseInt(e.target.value, 10);
-  });
+  const cutBtn = document.getElementById('sl-cut');
+  cutBtn.onclick = () => { showCut = !showCut; cutBtn.classList.toggle('active', showCut); };
+  document.getElementById('sl-depth').addEventListener('input', e => { slDepth = parseFloat(e.target.value); });
+  document.getElementById('sl-dens').addEventListener('input', e => { slDens = parseFloat(e.target.value); });
   const canvas = document.getElementById('lat-canvas');
   canvas.addEventListener('pointerdown', e => { slDrag = true; slX = e.clientX; slY = e.clientY; });
   window.addEventListener('pointerup', () => { slDrag = false; });
   window.addEventListener('pointermove', e => {
     if (!slDrag) return;
-    slYaw += (e.clientX - slX) * 0.012;
-    slPitch += (e.clientY - slY) * 0.012;
+    slYaw += (e.clientX - slX) * 0.014;
+    slPitch = Math.max(-1.4, Math.min(1.4, slPitch + (e.clientY - slY) * 0.014));
     slX = e.clientX; slY = e.clientY;
   });
   runC4();

@@ -86,12 +86,14 @@ theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
     <div id="c4-out" class="viz-meta"></div>
   </div>
   <div class="viz-card">
-    <h3>3D Solution-Theory Lattice (drag to rotate in 3D)</h3>
+    <h3>3D Volumetric Solution Renderer (drag to rotate)</h3>
     <div class="viz-controls">
       <button type="button" id="sl-spin" class="active">Auto-rotate</button>
-      <label style="font-size:0.8rem;">k-slice <input id="sl-depth" type="range" min="1" max="19" step="1" value="10" style="width:85px;vertical-align:middle;"></label>
+      <button type="button" id="sl-cut" class="active">Slice plane</button>
+      <label style="font-size:0.8rem;">k-slice <input id="sl-depth" type="range" min="-0.9" max="0.9" step="0.04" value="0" style="width:72px;vertical-align:middle;"></label>
+      <label style="font-size:0.8rem;">density <input id="sl-dens" type="range" min="0.15" max="1.6" step="0.05" value="0.75" style="width:72px;vertical-align:middle;"></label>
     </div>
-    <canvas id="lat-canvas" class="lat-canvas" width="480" height="270" style="cursor:grab;" aria-label="Interactive 3D lattice solution cube"></canvas>
+    <canvas id="lat-canvas" class="lat-canvas" width="160" height="160" style="cursor:grab;image-rendering:auto;" aria-label="Interactive 3D ray-marched volumetric lattice solution"></canvas>
     <div id="lat-meta" class="viz-meta"></div>
   </div>
 </div>
