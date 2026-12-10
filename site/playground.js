@@ -50,8 +50,8 @@ const FAMILIES = [
 
 let curFam = 0;
 let init11 = [1.2, 0.8, 1.5, 2.1, 0.9, 1.7, 1.3, 0.7, 1.9, 1.1, 1.6];
-const G = 40; // 40^3 = 64,000 sites uploaded to GPU TEXTURE_3D for 60fps hardware trilinear ray marching
-let vol3D = new Float64Array(G * G * G);
+const G = 128; // 128^3 = 2,097,152 sites uploaded to GPU 3D texture
+let vol3D = new Float32Array(G * G * G);
 let volTexData = new Uint8Array(G * G * G);
 let volLo = 0, volHi = 1, volLabel = '';
 let camYaw = 0.68, camPitch = 0.42, slTheta = 0.0, slPhi = 0.0, slDepth = 0.0, slDens = 0.85, showCut = true;
@@ -87,7 +87,7 @@ vec3 colormap(float t) {
 }
 
 vec3 gradVol(vec3 uvw) {
-  float h = 0.025;
+  float h = 0.012;
   float gx = texture(uVol, uvw + vec3(h,0,0)).r - texture(uVol, uvw - vec3(h,0,0)).r;
   float gy = texture(uVol, uvw + vec3(0,h,0)).r - texture(uVol, uvw - vec3(0,h,0)).r;
   float gz = texture(uVol, uvw + vec3(0,0,h)).r - texture(uVol, uvw - vec3(0,0,h)).r;
@@ -116,7 +116,7 @@ void main() {
   if (tmax <= max(0.0, tmin)) { fragColor = vec4(bg, 1.0); return; }
 
   float t0 = max(0.0, tmin);
-  const int STEPS = 80;
+  const int STEPS = 128;
   float dt = (tmax - t0) / float(STEPS);
   vec3 acc = vec3(0.0);
   float alpha = 0.0;
@@ -224,8 +224,8 @@ function evolveVolume() {
   const idx = (i, j, k) => (k * G + j) * G + i;
 
   if (fam.id === 'miwa') {
-    const a1 = 0.22 + 0.06*p1, a2 = 0.18 + 0.06*p2, a3 = 0.25 + 0.05*p3;
-    const b1 = -0.2 - 0.05*p2, b2 = 0.22 + 0.05*p4, b3 = -0.18 - 0.04*p1;
+    const a1 = 0.07 + 0.02*p1, a2 = 0.06 + 0.02*p2, a3 = 0.08 + 0.015*p3;
+    const b1 = -0.065 - 0.015*p2, b2 = 0.07 + 0.015*p4, b3 = -0.06 - 0.012*p1;
     for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
       const e1 = Math.exp(a1*(i - G/2) + a2*(j - G/2) + a3*(k - G/2));
       const e2 = Math.exp(b1*(i - G/2) + b2*(j - G/2) + b3*(k - G/2));
@@ -234,23 +234,23 @@ function evolveVolume() {
     volLabel = 'log τ (2-soliton BKP τ-function)';
   } else if (fam.id === 'sbkp') {
     for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
-      const s = 0.09*(i - G/2)*p1 + 0.08*(j - G/2)*p2 + 0.09*(k - G/2)*p3;
-      const t = 0.07*(i - G/2)*p4 - 0.09*(j - G/2)*p1 + 0.07*(k - G/2)*p2;
+      const s = 0.03*(i - G/2)*p1 + 0.026*(j - G/2)*p2 + 0.028*(k - G/2)*p3;
+      const t = 0.024*(i - G/2)*p4 - 0.028*(j - G/2)*p1 + 0.024*(k - G/2)*p2;
       vol3D[idx(i,j,k)] = Math.tanh(s) + 0.45 * Math.tanh(t) - 0.2 * Math.tanh(s - t);
     }
     volLabel = 'sBKP cross-ratio soliton potential';
   } else if (fam.id === 'affine') {
     for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
-      const s1 = (i % 2 === 0 ? 1 : -1) * Math.sin(0.2*p1*j + 0.18*p2*k);
-      const s2 = (j % 2 === 0 ? 1 : -1) * Math.cos(0.19*p3*i - 0.16*p4*k);
-      const s3 = (k % 2 === 0 ? 1 : -1) * Math.sin(0.16*p2*i + 0.2*p1*j);
+      const s1 = (i % 2 === 0 ? 1 : -1) * Math.sin(0.065*p1*j + 0.058*p2*k);
+      const s2 = (j % 2 === 0 ? 1 : -1) * Math.cos(0.06*p3*i - 0.052*p4*k);
+      const s3 = (k % 2 === 0 ? 1 : -1) * Math.sin(0.05*p2*i + 0.064*p1*j);
       vol3D[idx(i,j,k)] = s1 + s2 + s3;
     }
     volLabel = 'alternating plane-wave superposition (AffineSolutions)';
   } else if (fam.id === 'edge') {
     for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
       if (i === 0 || j === 0 || k === 0)
-        vol3D[idx(i,j,k)] = 1.5 + 0.4*Math.sin(0.18*p1*i + 0.16*p2*j + 0.17*p3*k);
+        vol3D[idx(i,j,k)] = 1.5 + 0.4*Math.sin(0.06*p1*i + 0.052*p2*j + 0.056*p3*k);
     }
     for (let k = 1; k < G; k++) for (let j = 1; j < G; j++) for (let i = 1; i < G; i++) {
       const val = fam.solve([
@@ -262,7 +262,7 @@ function evolveVolume() {
     volLabel = 'direct 3D evolution (EdgeQuadricSolutions)';
   } else {
     for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
-      vol3D[idx(i,j,k)] = Math.sin(0.2*p1*(i - j) + p4) + 0.65*Math.cos(0.18*p2*(j + k) - 0.15*p3*i);
+      vol3D[idx(i,j,k)] = Math.sin(0.065*p1*(i - j) + p4) + 0.65*Math.cos(0.06*p2*(j + k) - 0.05*p3*i);
     }
     volLabel = 'log x (log-linear wave, BinomialSolutions)';
   }
@@ -308,9 +308,10 @@ function renderGL() {
   gl.uniform3f(glU.uSliceN, nx, ny, nz);
   gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   document.getElementById('lat-meta').textContent =
-    `WebGL2 ${G}³ ${volLabel}${showCut ? ` · slice n=(${nx.toFixed(2)},${ny.toFixed(2)},${nz.toFixed(2)}), d=${slDepth.toFixed(2)}` : ''} · [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
+    `${G}³ ${volLabel}${showCut ? ` · slice n=(${nx.toFixed(2)},${ny.toFixed(2)},${nz.toFixed(2)}), d=${slDepth.toFixed(2)}` : ''} · [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
 }
 
+let regenToken = 0;
 function runC4() {
   const fam = FAMILIES[curFam];
   document.getElementById('eq-formula').textContent = fam.formula;
@@ -328,8 +329,13 @@ function runC4() {
     `init₁₁ = [${init11.map(v => v.toFixed(2)).join(', ')}]<br>` +
     `top₁ = ${t1.toFixed(8)}<br>top₂ = ${t2.toFixed(8)}<br>top₃ = ${t3.toFixed(8)}<br>top₄ = ${t4.toFixed(8)}<br>` +
     `max |topᵢ − topⱼ| = <strong>${spread.toExponential(2)}</strong>`;
-  evolveVolume();
-  scheduleRender();
+  const tok = ++regenToken;
+  document.getElementById('lat-meta').textContent = `Computing ${G}³ ${fam.name} volume…`;
+  setTimeout(() => {
+    if (tok !== regenToken) return;
+    evolveVolume();
+    scheduleRender();
+  }, 0);
 }
 
 window.addEventListener('DOMContentLoaded', () => {
@@ -362,9 +368,17 @@ window.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('pointerup', () => { slDrag = false; });
   window.addEventListener('pointermove', e => {
     if (!slDrag) return;
-    camYaw += (e.clientX - slX) * 0.012;
-    camPitch = Math.max(-1.4, Math.min(1.4, camPitch + (e.clientY - slY) * 0.012));
+    const dx = e.clientX - slX, dy = e.clientY - slY;
     slX = e.clientX; slY = e.clientY;
+    if (e.shiftKey) {
+      slTheta = (slTheta + dx * 0.015 + Math.PI * 2) % (Math.PI * 2);
+      slPhi = Math.max(0, Math.min(Math.PI, slPhi + dy * 0.015));
+      document.getElementById('sl-theta').value = slTheta.toFixed(2);
+      document.getElementById('sl-phi').value = slPhi.toFixed(2);
+    } else {
+      camYaw += dx * 0.012;
+      camPitch = Math.max(-1.4, Math.min(1.4, camPitch + dy * 0.012));
+    }
     scheduleRender();
   });
   runC4();
