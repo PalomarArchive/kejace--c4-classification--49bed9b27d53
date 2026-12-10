@@ -77,15 +77,17 @@ function runC4() {
     `top₁ = ${t1.toFixed(8)}<br>top₂ = ${t2.toFixed(8)}<br>top₃ = ${t3.toFixed(8)}<br>top₄ = ${t4.toFixed(8)}<br>` +
     `max |topᵢ − topⱼ| = <strong>${spread.toExponential(2)}</strong>`;
 
-  // Evolve a 12x12x6 3D lattice seeded by init11 and render k=5 slice
-  const N = 12, K = 6;
+  // Evolve a 128x128x6 3D lattice seeded by init11 and render k=5 slice
+  const N = 128, K = 6;
   const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
   const u = Array.from({length: N}, (_, i) =>
-    Array.from({length: N}, (_, j) =>
-      Array.from({length: K}, (_, k) =>
-        1 + 0.35*Math.sin(0.5*p1*i + 0.4*p2*j + 0.5*k + p3) + 0.2*Math.cos(0.7*p4*i - 0.6*p2*j + p1)
-      )
-    )
+    Array.from({length: N}, (_, j) => {
+      const col = new Float64Array(K);
+      for (let k = 0; k < K; k++) {
+        col[k] = 1 + 0.35*Math.sin(0.12*p1*i + 0.1*p2*j + 0.5*k + p3) + 0.2*Math.cos(0.15*p4*i - 0.11*p2*j + p1);
+      }
+      return col;
+    })
   );
   for (let i = 1; i < N; i++)
     for (let j = 1; j < N; j++)
@@ -97,21 +99,30 @@ function runC4() {
         u[i][j][k] = Number.isFinite(val) ? Math.max(-20, Math.min(20, val)) : 0;
       }
   const canvas = document.getElementById('lat-canvas');
+  canvas.width = N; canvas.height = N;
   const ctx = canvas.getContext('2d');
-  const cw = canvas.width / N, ch = canvas.height / N;
-  const slice = [];
-  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) slice.push(u[i][j][K-1]);
-  const lo = Math.min(...slice), hi = Math.max(...slice), span = (hi - lo) || 1;
+  const img = ctx.createImageData(N, N);
+  const slice = new Float64Array(N * N);
+  let lo = Infinity, hi = -Infinity;
   for (let i = 0; i < N; i++) {
     for (let j = 0; j < N; j++) {
-      const t = (u[i][j][K-1] - lo) / span;
-      const r = Math.round(30 + 210 * t), g = Math.round(60 + 130 * (1 - Math.abs(2*t-1))), b = Math.round(160 * (1 - t) + 50);
-      ctx.fillStyle = `rgb(${r},${g},${b})`;
-      ctx.fillRect(i * cw, j * ch, cw + 0.5, ch + 0.5);
+      const v = u[i][j][K-1];
+      slice[j * N + i] = v;
+      if (v < lo) lo = v;
+      if (v > hi) hi = v;
     }
   }
+  const span = (hi - lo) || 1;
+  for (let idx = 0; idx < N * N; idx++) {
+    const t = (slice[idx] - lo) / span;
+    img.data[4*idx]     = Math.round(30 + 210 * t);
+    img.data[4*idx + 1] = Math.round(60 + 130 * (1 - Math.abs(2*t - 1)));
+    img.data[4*idx + 2] = Math.round(160 * (1 - t) + 50);
+    img.data[4*idx + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
   document.getElementById('lat-meta').textContent =
-    `12×12 slice at k = ${K-1} evolved via ${fam.name} (range [${lo.toFixed(2)}, ${hi.toFixed(2)}])`;
+    `128×128 slice at k = ${K-1} evolved via ${fam.name} (range [${lo.toFixed(2)}, ${hi.toFixed(2)}])`;
 }
 
 window.addEventListener('DOMContentLoaded', () => {
