@@ -73,14 +73,18 @@ function runC4() {
   const t4 = fam.solve([x4, x14, x24, x34, x124, x134, x234, 0]);
   const spread = Math.max(Math.abs(t1-t2), Math.abs(t1-t3), Math.abs(t1-t4));
   document.getElementById('c4-out').innerHTML =
+    `init₁₁ = [${init11.map(v => v.toFixed(2)).join(', ')}]<br>` +
     `top₁ = ${t1.toFixed(8)}<br>top₂ = ${t2.toFixed(8)}<br>top₃ = ${t3.toFixed(8)}<br>top₄ = ${t4.toFixed(8)}<br>` +
     `max |topᵢ − topⱼ| = <strong>${spread.toExponential(2)}</strong>`;
 
-  // Evolve a 12x12x6 3D lattice from smooth positive boundary data and render k=5 slice
+  // Evolve a 12x12x6 3D lattice seeded by init11 and render k=5 slice
   const N = 12, K = 6;
+  const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
   const u = Array.from({length: N}, (_, i) =>
     Array.from({length: N}, (_, j) =>
-      Array.from({length: K}, (_, k) => 1 + 0.35*Math.sin(0.6*i + 0.4*j + 0.5*k) + 0.15*Math.cos(0.9*i - 0.7*j))
+      Array.from({length: K}, (_, k) =>
+        1 + 0.35*Math.sin(0.5*p1*i + 0.4*p2*j + 0.5*k + p3) + 0.2*Math.cos(0.7*p4*i - 0.6*p2*j + p1)
+      )
     )
   );
   for (let i = 1; i < N; i++)
