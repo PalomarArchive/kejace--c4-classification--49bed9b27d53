@@ -58,6 +58,85 @@ const FAMILIES = [
 
 let curFam = 0;
 let init11 = [1.2, 0.8, 1.5, 2.1, 0.9, 1.7, 1.3, 0.7, 1.9, 1.1, 1.6];
+const G = 48; // 48^3 = 110,592 3D lattice sites (fast re-evolution, smooth 128x128 oblique slicing)
+let vol3D = new Float64Array(G * G * G);
+let volLo = 0, volHi = 1;
+let slYaw = 0.65, slPitch = 0.55, slDepth = 0, slDrag = false, slX = 0, slY = 0;
+
+function evolveVolume() {
+  const fam = FAMILIES[curFam];
+  const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
+  const idx = (i, j, k) => (i * G + j) * G + k;
+  for (let i = 0; i < G; i++)
+    for (let j = 0; j < G; j++)
+      for (let k = 0; k < G; k++) {
+        if (i === 0 || j === 0 || k === 0) {
+          vol3D[idx(i, j, k)] =
+            1 + 0.35*Math.sin(0.22*p1*i + 0.18*p2*j + 0.2*p3*k + p4)
+              + 0.2*Math.cos(0.25*p4*i - 0.2*p2*j + 0.17*p1*k);
+        }
+      }
+  for (let i = 1; i < G; i++)
+    for (let j = 1; j < G; j++)
+      for (let k = 1; k < G; k++) {
+        const val = fam.solve([
+          vol3D[idx(i-1,j-1,k-1)], vol3D[idx(i,j-1,k-1)], vol3D[idx(i-1,j,k-1)], vol3D[idx(i-1,j-1,k)],
+          vol3D[idx(i,j,k-1)], vol3D[idx(i,j-1,k)], vol3D[idx(i-1,j,k)], 0
+        ]);
+        vol3D[idx(i, j, k)] = Number.isFinite(val) ? Math.max(-20, Math.min(20, val)) : 0;
+      }
+  let lo = Infinity, hi = -Infinity;
+  for (let m = 0; m < vol3D.length; m++) {
+    const v = vol3D[m];
+    if (v < lo) lo = v;
+    if (v > hi) hi = v;
+  }
+  volLo = lo; volHi = hi;
+}
+
+function renderSlice() {
+  const fam = FAMILIES[curFam];
+  const N = 128;
+  const canvas = document.getElementById('lat-canvas');
+  if (!canvas) return;
+  canvas.width = N; canvas.height = N;
+  const ctx = canvas.getContext('2d');
+  const img = ctx.createImageData(N, N);
+  const cy = Math.cos(slYaw), sy = Math.sin(slYaw);
+  const cp = Math.cos(slPitch), sp = Math.sin(slPitch);
+  // Orthonormal basis (uVec, vVec, nVec) for the rotated 2D slicing plane in R^3
+  const uVec = [cy, sy, 0];
+  const vVec = [-sy * cp, cy * cp, sp];
+  const nVec = [sy * sp, -cy * sp, cp];
+  const half = (G - 1) / 2;
+  const span = (volHi - volLo) || 1;
+  const idx = (i, j, k) => (i * G + j) * G + k;
+
+  for (let py = 0; py < N; py++) {
+    const tv = ((py / (N - 1)) * 2 - 1) * half;
+    for (let px = 0; px < N; px++) {
+      const tu = ((px / (N - 1)) * 2 - 1) * half;
+      const td = slDepth * half;
+      const fx = half + tu * uVec[0] + tv * vVec[0] + td * nVec[0];
+      const fy = half + tu * uVec[1] + tv * vVec[1] + td * nVec[1];
+      const fz = half + tu * uVec[2] + tv * vVec[2] + td * nVec[2];
+      const off = 4 * (py * N + px);
+      if (fx < 0 || fx > G - 1 || fy < 0 || fy > G - 1 || fz < 0 || fz > G - 1) {
+        img.data[off] = 247; img.data[off+1] = 245; img.data[off+2] = 240; img.data[off+3] = 255;
+      } else {
+        const v = vol3D[idx(Math.round(fx), Math.round(fy), Math.round(fz))];
+        const t = Math.max(0, Math.min(1, (v - volLo) / span));
+        img.data[off]   = Math.round(30 + 210 * t);
+        img.data[off+1] = Math.round(60 + 130 * (1 - Math.abs(2*t - 1)));
+        img.data[off+2] = Math.round(160 * (1 - t) + 50);
+        img.data[off+3] = 255;
+      }
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+  document.getElementById('lat-meta').textContent =
+    `128×128 slice of ${G}³ ${fam.name} lattice · θ=${(slYaw*57.3).toFixed(0)}°, φ=${(slPitch*57.3).toFixed(0)}°, d=${slDepth.toFixed(2)} · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
+}
 
 function runC4() {
   const fam = FAMILIES[curFam];
@@ -76,53 +155,8 @@ function runC4() {
     `init₁₁ = [${init11.map(v => v.toFixed(2)).join(', ')}]<br>` +
     `top₁ = ${t1.toFixed(8)}<br>top₂ = ${t2.toFixed(8)}<br>top₃ = ${t3.toFixed(8)}<br>top₄ = ${t4.toFixed(8)}<br>` +
     `max |topᵢ − topⱼ| = <strong>${spread.toExponential(2)}</strong>`;
-
-  // Evolve a 128x128x6 3D lattice seeded by init11 and render k=5 slice
-  const N = 128, K = 6;
-  const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
-  const u = Array.from({length: N}, (_, i) =>
-    Array.from({length: N}, (_, j) => {
-      const col = new Float64Array(K);
-      for (let k = 0; k < K; k++) {
-        col[k] = 1 + 0.35*Math.sin(0.12*p1*i + 0.1*p2*j + 0.5*k + p3) + 0.2*Math.cos(0.15*p4*i - 0.11*p2*j + p1);
-      }
-      return col;
-    })
-  );
-  for (let i = 1; i < N; i++)
-    for (let j = 1; j < N; j++)
-      for (let k = 1; k < K; k++) {
-        const val = fam.solve([
-          u[i-1][j-1][k-1], u[i][j-1][k-1], u[i-1][j][k-1], u[i-1][j-1][k],
-          u[i][j][k-1], u[i][j-1][k], u[i-1][j][k], 0
-        ]);
-        u[i][j][k] = Number.isFinite(val) ? Math.max(-20, Math.min(20, val)) : 0;
-      }
-  const canvas = document.getElementById('lat-canvas');
-  canvas.width = N; canvas.height = N;
-  const ctx = canvas.getContext('2d');
-  const img = ctx.createImageData(N, N);
-  const slice = new Float64Array(N * N);
-  let lo = Infinity, hi = -Infinity;
-  for (let i = 0; i < N; i++) {
-    for (let j = 0; j < N; j++) {
-      const v = u[i][j][K-1];
-      slice[j * N + i] = v;
-      if (v < lo) lo = v;
-      if (v > hi) hi = v;
-    }
-  }
-  const span = (hi - lo) || 1;
-  for (let idx = 0; idx < N * N; idx++) {
-    const t = (slice[idx] - lo) / span;
-    img.data[4*idx]     = Math.round(30 + 210 * t);
-    img.data[4*idx + 1] = Math.round(60 + 130 * (1 - Math.abs(2*t - 1)));
-    img.data[4*idx + 2] = Math.round(160 * (1 - t) + 50);
-    img.data[4*idx + 3] = 255;
-  }
-  ctx.putImageData(img, 0, 0);
-  document.getElementById('lat-meta').textContent =
-    `128×128 slice at k = ${K-1} evolved via ${fam.name} (range [${lo.toFixed(2)}, ${hi.toFixed(2)}])`;
+  evolveVolume();
+  renderSlice();
 }
 
 window.addEventListener('DOMContentLoaded', () => {
@@ -142,5 +176,28 @@ window.addEventListener('DOMContentLoaded', () => {
     init11 = init11.map(() => +(0.4 + Math.random() * 2.4).toFixed(3));
     runC4();
   };
+  const setPreset = (id, y, p) => {
+    slYaw = y; slPitch = p;
+    ['sl-xy','sl-xz','sl-yz','sl-diag'].forEach(k => document.getElementById(k).classList.toggle('active', k === id));
+    renderSlice();
+  };
+  document.getElementById('sl-xy').onclick = () => setPreset('sl-xy', 0, 0);
+  document.getElementById('sl-xz').onclick = () => setPreset('sl-xz', 0, Math.PI/2);
+  document.getElementById('sl-yz').onclick = () => setPreset('sl-yz', Math.PI/2, Math.PI/2);
+  document.getElementById('sl-diag').onclick = () => setPreset('sl-diag', 0.65, 0.55);
+  document.getElementById('sl-depth').addEventListener('input', e => {
+    slDepth = parseFloat(e.target.value); renderSlice();
+  });
+  const canvas = document.getElementById('lat-canvas');
+  canvas.addEventListener('pointerdown', e => { slDrag = true; slX = e.clientX; slY = e.clientY; });
+  window.addEventListener('pointerup', () => { slDrag = false; });
+  window.addEventListener('pointermove', e => {
+    if (!slDrag) return;
+    slYaw += (e.clientX - slX) * 0.015;
+    slPitch += (e.clientY - slY) * 0.015;
+    slX = e.clientX; slY = e.clientY;
+    ['sl-xy','sl-xz','sl-yz','sl-diag'].forEach(k => document.getElementById(k).classList.remove('active'));
+    renderSlice();
+  });
   runC4();
 });

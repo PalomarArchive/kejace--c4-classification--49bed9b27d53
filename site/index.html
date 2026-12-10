@@ -66,8 +66,15 @@
     <div id="c4-out" class="viz-meta"></div>
   </div>
   <div class="viz-card">
-    <h3>3D Solution-Theory Lattice Slice (<em>t</em> = <em>k</em>)</h3>
-    <canvas id="lat-canvas" class="lat-canvas" width="480" height="250" aria-label="2D slice of 3D lattice evolution"></canvas>
+    <h3>3D Solution-Theory Lattice Slice (drag to rotate plane)</h3>
+    <div class="viz-controls">
+      <button type="button" id="sl-xy">XY</button>
+      <button type="button" id="sl-xz">XZ</button>
+      <button type="button" id="sl-yz">YZ</button>
+      <button type="button" id="sl-diag" class="active">Oblique</button>
+      <label style="font-size:0.8rem;">depth <input id="sl-depth" type="range" min="-0.8" max="0.8" step="0.02" value="0" style="width:80px;vertical-align:middle;"></label>
+    </div>
+    <canvas id="lat-canvas" class="lat-canvas" width="128" height="128" style="cursor:grab;" aria-label="Rotatable 2D slice of 3D lattice evolution"></canvas>
     <div id="lat-meta" class="viz-meta"></div>
   </div>
 </div>
