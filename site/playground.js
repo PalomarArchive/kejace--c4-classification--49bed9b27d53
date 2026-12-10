@@ -50,10 +50,163 @@ const FAMILIES = [
 
 let curFam = 0;
 let init11 = [1.2, 0.8, 1.5, 2.1, 0.9, 1.7, 1.3, 0.7, 1.9, 1.1, 1.6];
-const G = 24;
+const G = 40; // 40^3 = 64,000 sites uploaded to GPU TEXTURE_3D for 60fps hardware trilinear ray marching
 let vol3D = new Float64Array(G * G * G);
+let volTexData = new Uint8Array(G * G * G);
 let volLo = 0, volHi = 1, volLabel = '';
-let slYaw = 0.65, slPitch = 0.42, slDepth = 0.0, slDens = 0.75, showCut = true, slDrag = false, slX = 0, slY = 0;
+let camYaw = 0.68, camPitch = 0.42, slTheta = 0.0, slPhi = 0.0, slDepth = 0.0, slDens = 0.85, showCut = true;
+let slDrag = false, slX = 0, slY = 0;
+
+let gl = null, glProg = null, glTex = null, glU = {};
+
+const VS_SRC = `#version 300 es
+in vec2 aPos;
+out vec2 vUv;
+void main() { vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }`;
+
+const FS_SRC = `#version 300 es
+precision highp float;
+precision highp sampler3D;
+in vec2 vUv;
+out vec4 fragColor;
+
+uniform sampler3D uVol;
+uniform vec2 uRes;
+uniform float uYaw, uPitch, uDens, uSliceD, uShowCut;
+uniform vec3 uSliceN;
+
+vec3 colormap(float t) {
+  // Perceptually rich scientific palette: deep navy -> teal -> warm amber -> crimson
+  vec3 c0 = vec3(0.09, 0.17, 0.36);
+  vec3 c1 = vec3(0.12, 0.56, 0.62);
+  vec3 c2 = vec3(0.92, 0.72, 0.24);
+  vec3 c3 = vec3(0.78, 0.18, 0.16);
+  if (t < 0.33) return mix(c0, c1, t / 0.33);
+  if (t < 0.66) return mix(c1, c2, (t - 0.33) / 0.33);
+  return mix(c2, c3, (t - 0.66) / 0.34);
+}
+
+vec3 gradVol(vec3 uvw) {
+  float h = 0.025;
+  float gx = texture(uVol, uvw + vec3(h,0,0)).r - texture(uVol, uvw - vec3(h,0,0)).r;
+  float gy = texture(uVol, uvw + vec3(0,h,0)).r - texture(uVol, uvw - vec3(0,h,0)).r;
+  float gz = texture(uVol, uvw + vec3(0,0,h)).r - texture(uVol, uvw - vec3(0,0,h)).r;
+  return vec3(gx, gy, gz);
+}
+
+void main() {
+  float aspect = uRes.x / uRes.y;
+  vec2 ndc = (vUv * 2.0 - 1.0) * vec2(aspect, 1.0) * 0.58;
+  float cy = cos(uYaw), sy = sin(uYaw), cp = cos(uPitch), sp = sin(uPitch);
+  vec3 cam = 3.25 * vec3(cp * cy, cp * sy, sp);
+  vec3 fwd = normalize(-cam);
+  vec3 right = normalize(vec3(-sy, cy, 0.0));
+  vec3 up = cross(right, fwd);
+  vec3 rd = normalize(fwd + ndc.x * right + ndc.y * up);
+
+  // Ray-box intersection with [-1, 1]^3
+  vec3 invD = 1.0 / (rd + vec3(1e-7));
+  vec3 t1 = (-1.0 - cam) * invD;
+  vec3 t2 = ( 1.0 - cam) * invD;
+  vec3 tminV = min(t1, t2), tmaxV = max(t1, t2);
+  float tmin = max(max(tminV.x, tminV.y), tminV.z);
+  float tmax = min(min(tmaxV.x, tmaxV.y), tmaxV.z);
+
+  vec3 bg = vec3(0.988, 0.984, 0.973);
+  if (tmax <= max(0.0, tmin)) { fragColor = vec4(bg, 1.0); return; }
+
+  float t0 = max(0.0, tmin);
+  const int STEPS = 80;
+  float dt = (tmax - t0) / float(STEPS);
+  vec3 acc = vec3(0.0);
+  float alpha = 0.0;
+  vec3 lightDir = normalize(vec3(0.6, 0.4, 0.85));
+
+  // Ray-slice intersection: dot(cam + t*rd, uSliceN) = uSliceD
+  float denom = dot(rd, uSliceN);
+  float tSlice = -1.0;
+  if (uShowCut > 0.5 && abs(denom) > 1e-5) {
+    float ts = (uSliceD - dot(cam, uSliceN)) / denom;
+    if (ts >= t0 && ts <= tmax) tSlice = ts;
+  }
+
+  for (int i = 0; i < STEPS; i++) {
+    if (alpha > 0.97) break;
+    float tm = t0 + (float(i) + 0.5) * dt;
+    vec3 p = cam + tm * rd;
+    vec3 uvw = p * 0.5 + 0.5;
+    float val = texture(uVol, uvw).r;
+    vec3 col = colormap(val);
+
+    // Subtle gradient shading for crisp 3D depth perception
+    vec3 g = gradVol(uvw);
+    float gLen = length(g);
+    if (gLen > 0.005) {
+      vec3 n = g / gLen;
+      float diff = 0.55 + 0.45 * abs(dot(n, lightDir));
+      col *= diff;
+    }
+
+    // Subtle cube wireframe edges
+    vec3 aP = abs(p);
+    float edge = step(0.975, aP.x) * step(0.975, aP.y) + step(0.975, aP.y) * step(0.975, aP.z) + step(0.975, aP.x) * step(0.975, aP.z);
+
+    float ridge = 0.06 + 0.94 * pow(abs(2.0 * val - 1.0), 1.35);
+    float a = 1.0 - exp(-uDens * ridge * dt * 2.1);
+
+    // Highlight rotatable interior slice plane + crisp border where it meets the cube faces
+    if (tSlice > 0.0 && abs(tm - tSlice) <= dt * 0.55) {
+      float border = step(0.955, max(max(aP.x, aP.y), aP.z));
+      col = mix(colormap(val), vec3(0.12, 0.22, 0.37), border * 0.85);
+      a = max(a, 0.86);
+    }
+    if (edge > 0.5) { col = vec3(0.18, 0.28, 0.44); a = max(a, 0.35); }
+
+    float rem = 1.0 - alpha;
+    acc += rem * a * col;
+    alpha += rem * a;
+  }
+  fragColor = vec4(acc + (1.0 - alpha) * bg, 1.0);
+}`;
+
+function initWebGL() {
+  const canvas = document.getElementById('lat-canvas');
+  gl = canvas.getContext('webgl2', { antialias: true, preserveDrawingBuffer: false });
+  if (!gl) return false;
+  const compile = (type, src) => {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  };
+  glProg = gl.createProgram();
+  gl.attachShader(glProg, compile(gl.VERTEX_SHADER, VS_SRC));
+  gl.attachShader(glProg, compile(gl.FRAGMENT_SHADER, FS_SRC));
+  gl.linkProgram(glProg);
+  gl.useProgram(glProg);
+
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(glProg, 'aPos');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+  glTex = gl.createTexture();
+  gl.activeTexture(gl.TEXTURE0);
+  gl.bindTexture(gl.TEXTURE_3D, glTex);
+  gl.texParameteri(gl.TEXTURE_3D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_3D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_3D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_3D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_3D, gl.TEXTURE_WRAP_R, gl.CLAMP_TO_EDGE);
+
+  for (const name of ['uVol','uRes','uYaw','uPitch','uDens','uSliceD','uShowCut','uSliceN']) {
+    glU[name] = gl.getUniformLocation(glProg, name);
+  }
+  gl.uniform1i(glU.uVol, 0);
+  return true;
+}
 
 function highlightLean() {
   document.querySelectorAll('pre.lean-stmt code').forEach(el => {
@@ -68,38 +221,38 @@ function highlightLean() {
 function evolveVolume() {
   const fam = FAMILIES[curFam];
   const p1 = init11[0], p2 = init11[1], p3 = init11[2], p4 = init11[3];
-  const idx = (i, j, k) => (i * G + j) * G + k;
+  const idx = (i, j, k) => (k * G + j) * G + i;
 
   if (fam.id === 'miwa') {
-    const a1 = 0.35 + 0.1*p1, a2 = 0.25 + 0.1*p2, a3 = 0.4 + 0.08*p3;
-    const b1 = -0.3 - 0.08*p2, b2 = 0.32 + 0.08*p4, b3 = -0.28 - 0.06*p1;
-    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+    const a1 = 0.22 + 0.06*p1, a2 = 0.18 + 0.06*p2, a3 = 0.25 + 0.05*p3;
+    const b1 = -0.2 - 0.05*p2, b2 = 0.22 + 0.05*p4, b3 = -0.18 - 0.04*p1;
+    for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
       const e1 = Math.exp(a1*(i - G/2) + a2*(j - G/2) + a3*(k - G/2));
       const e2 = Math.exp(b1*(i - G/2) + b2*(j - G/2) + b3*(k - G/2));
       vol3D[idx(i,j,k)] = Math.log(1 + e1 + e2 + 0.35 * e1 * e2);
     }
-    volLabel = 'log τ (exact 2-soliton BKP τ-function)';
+    volLabel = 'log τ (2-soliton BKP τ-function)';
   } else if (fam.id === 'sbkp') {
-    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
-      const s = 0.14*(i - G/2)*p1 + 0.12*(j - G/2)*p2 + 0.13*(k - G/2)*p3;
-      const t = 0.11*(i - G/2)*p4 - 0.13*(j - G/2)*p1 + 0.10*(k - G/2)*p2;
+    for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
+      const s = 0.09*(i - G/2)*p1 + 0.08*(j - G/2)*p2 + 0.09*(k - G/2)*p3;
+      const t = 0.07*(i - G/2)*p4 - 0.09*(j - G/2)*p1 + 0.07*(k - G/2)*p2;
       vol3D[idx(i,j,k)] = Math.tanh(s) + 0.45 * Math.tanh(t) - 0.2 * Math.tanh(s - t);
     }
-    volLabel = 'smooth sBKP cross-ratio soliton potential';
+    volLabel = 'sBKP cross-ratio soliton potential';
   } else if (fam.id === 'affine') {
-    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
-      const s1 = (i % 2 === 0 ? 1 : -1) * Math.sin(0.32*p1*j + 0.28*p2*k);
-      const s2 = (j % 2 === 0 ? 1 : -1) * Math.cos(0.29*p3*i - 0.25*p4*k);
-      const s3 = (k % 2 === 0 ? 1 : -1) * Math.sin(0.24*p2*i + 0.31*p1*j);
+    for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
+      const s1 = (i % 2 === 0 ? 1 : -1) * Math.sin(0.2*p1*j + 0.18*p2*k);
+      const s2 = (j % 2 === 0 ? 1 : -1) * Math.cos(0.19*p3*i - 0.16*p4*k);
+      const s3 = (k % 2 === 0 ? 1 : -1) * Math.sin(0.16*p2*i + 0.2*p1*j);
       vol3D[idx(i,j,k)] = s1 + s2 + s3;
     }
-    volLabel = 'exact alternating plane-wave superposition (AffineSolutions)';
+    volLabel = 'alternating plane-wave superposition (AffineSolutions)';
   } else if (fam.id === 'edge') {
-    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
+    for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
       if (i === 0 || j === 0 || k === 0)
-        vol3D[idx(i,j,k)] = 1.5 + 0.4*Math.sin(0.28*p1*i + 0.24*p2*j + 0.26*p3*k);
+        vol3D[idx(i,j,k)] = 1.5 + 0.4*Math.sin(0.18*p1*i + 0.16*p2*j + 0.17*p3*k);
     }
-    for (let i = 1; i < G; i++) for (let j = 1; j < G; j++) for (let k = 1; k < G; k++) {
+    for (let k = 1; k < G; k++) for (let j = 1; j < G; j++) for (let i = 1; i < G; i++) {
       const val = fam.solve([
         vol3D[idx(i-1,j-1,k-1)], vol3D[idx(i,j-1,k-1)], vol3D[idx(i-1,j,k-1)], vol3D[idx(i-1,j-1,k)],
         vol3D[idx(i,j,k-1)], vol3D[idx(i,j-1,k)], vol3D[idx(i-1,j,k)], 0
@@ -108,128 +261,54 @@ function evolveVolume() {
     }
     volLabel = 'direct 3D evolution (EdgeQuadricSolutions)';
   } else {
-    for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) for (let k = 0; k < G; k++) {
-      vol3D[idx(i,j,k)] = Math.sin(0.3*p1*(i - j) + p4) + 0.65*Math.cos(0.28*p2*(j + k) - 0.22*p3*i);
+    for (let k = 0; k < G; k++) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) {
+      vol3D[idx(i,j,k)] = Math.sin(0.2*p1*(i - j) + p4) + 0.65*Math.cos(0.18*p2*(j + k) - 0.15*p3*i);
     }
-    volLabel = 'log x (exact log-linear wave, BinomialSolutions)';
+    volLabel = 'log x (log-linear wave, BinomialSolutions)';
   }
 
   let lo = Infinity, hi = -Infinity;
   for (let m = 0; m < vol3D.length; m++) {
-    const v = vol3D[m];
-    if (v < lo) lo = v;
-    if (v > hi) hi = v;
+    const v = vol3D[m]; if (v < lo) lo = v; if (v > hi) hi = v;
   }
   volLo = lo; volHi = hi;
-}
-
-function sampleNorm(x, y, z) {
-  const gx = (x + 1) * 0.5 * (G - 1);
-  const gy = (y + 1) * 0.5 * (G - 1);
-  const gz = (z + 1) * 0.5 * (G - 1);
-  const i0 = Math.max(0, Math.min(G - 2, gx | 0));
-  const j0 = Math.max(0, Math.min(G - 2, gy | 0));
-  const k0 = Math.max(0, Math.min(G - 2, gz | 0));
-  const fx = gx - i0, fy = gy - j0, fz = gz - k0;
-  const idx = (i, j, k) => (i * G + j) * G + k;
-  const c000 = vol3D[idx(i0,j0,k0)],     c100 = vol3D[idx(i0+1,j0,k0)];
-  const c010 = vol3D[idx(i0,j0+1,k0)],   c110 = vol3D[idx(i0+1,j0+1,k0)];
-  const c001 = vol3D[idx(i0,j0,k0+1)],   c101 = vol3D[idx(i0+1,j0,k0+1)];
-  const c011 = vol3D[idx(i0,j0+1,k0+1)], c111 = vol3D[idx(i0+1,j0+1,k0+1)];
-  const c00 = c000 + (c100 - c000) * fx, c10 = c010 + (c110 - c010) * fx;
-  const c01 = c001 + (c101 - c001) * fx, c11 = c011 + (c111 - c011) * fx;
-  const v = (c00 + (c10 - c00) * fy) * (1 - fz) + (c01 + (c11 - c01) * fy) * fz;
-  return Math.max(0, Math.min(1, (v - volLo) / ((volHi - volLo) || 1)));
-}
-
-function transferRGB(t) {
-  return [24 + 225 * Math.pow(t, 1.15), 55 + 150 * Math.sin(Math.PI * t), 175 * (1 - t) + 45];
+  const span = (hi - lo) || 1;
+  for (let m = 0; m < vol3D.length; m++) {
+    volTexData[m] = Math.max(0, Math.min(255, Math.round(255 * (vol3D[m] - lo) / span)));
+  }
+  if (gl && glTex) {
+    gl.bindTexture(gl.TEXTURE_3D, glTex);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage3D(gl.TEXTURE_3D, 0, gl.R8, G, G, G, 0, gl.RED, gl.UNSIGNED_BYTE, volTexData);
+  }
 }
 
 let renderQueued = false;
 function scheduleRender() {
   if (renderQueued) return;
   renderQueued = true;
-  requestAnimationFrame(() => { renderQueued = false; renderSlice(); });
+  requestAnimationFrame(() => { renderQueued = false; renderGL(); });
 }
 
-function renderSlice() {
+function renderGL() {
   const canvas = document.getElementById('lat-canvas');
-  if (!canvas) return;
-  const N = 96;
-  if (canvas.width !== N) { canvas.width = N; canvas.height = N; }
-  const ctx = canvas.getContext('2d');
-  const img = ctx.createImageData(N, N);
-
-  const R = 3.2;
-  const cy = Math.cos(slYaw), sy = Math.sin(slYaw);
-  const cp = Math.cos(slPitch), sp = Math.sin(slPitch);
-  const cam = [R * cp * cy, R * cp * sy, R * sp];
-  const fwd = [-cp * cy, -cp * sy, -sp];
-  const right = [-sy, cy, 0];
-  const up = [-sp * cy, -sp * sy, cp];
-  const fov = 0.62;
-  const STEPS = 24;
-
-  for (let py = 0; py < N; py++) {
-    const ny = (1 - (2 * py + 1) / N) * fov;
-    for (let px = 0; px < N; px++) {
-      const nx = ((2 * px + 1) / N - 1) * fov;
-      let dx = fwd[0] + nx * right[0] + ny * up[0];
-      let dy = fwd[1] + nx * right[1] + ny * up[1];
-      let dz = fwd[2] + nx * right[2] + ny * up[2];
-      const invLen = 1 / Math.hypot(dx, dy, dz);
-      dx *= invLen; dy *= invLen; dz *= invLen;
-
-      let tmin = -1e9, tmax = 1e9;
-      for (const [o, d] of [[cam[0], dx], [cam[1], dy], [cam[2], dz]]) {
-        if (Math.abs(d) < 1e-8) { if (o < -1 || o > 1) { tmin = 1; tmax = -1; break; } }
-        else {
-          let t1 = (-1 - o) / d, t2 = (1 - o) / d;
-          if (t1 > t2) { const tmp = t1; t1 = t2; t2 = tmp; }
-          if (t1 > tmin) tmin = t1;
-          if (t2 < tmax) tmax = t2;
-        }
-      }
-
-      const off = 4 * (py * N + px);
-      if (tmax <= Math.max(0, tmin)) {
-        img.data[off] = 252; img.data[off+1] = 251; img.data[off+2] = 248; img.data[off+3] = 255;
-        continue;
-      }
-      const t0 = Math.max(0, tmin), dt = (tmax - t0) / STEPS;
-      let accR = 0, accG = 0, accB = 0, accA = 0;
-      let tSlice = -1;
-      if (showCut && Math.abs(dz) > 1e-6) {
-        const ts = (slDepth - cam[2]) / dz;
-        if (ts >= t0 && ts <= tmax) tSlice = ts;
-      }
-
-      for (let s = 0; s < STEPS && accA < 0.96; s++) {
-        const tm = t0 + (s + 0.5) * dt;
-        const val = sampleNorm(cam[0] + tm*dx, cam[1] + tm*dy, cam[2] + tm*dz);
-        const [cr, cg, cb] = transferRGB(val);
-        const ridge = 0.08 + 0.92 * Math.pow(Math.abs(2 * val - 1), 1.4);
-        let alpha = 1 - Math.exp(-slDens * ridge * dt * 2.4);
-        if (tSlice > 0 && Math.abs(tm - tSlice) <= dt * 0.55) {
-          alpha = Math.min(0.92, alpha + 0.72);
-        }
-        const rem = 1 - accA;
-        accR += rem * alpha * cr;
-        accG += rem * alpha * cg;
-        accB += rem * alpha * cb;
-        accA += rem * alpha;
-      }
-      const bg = 1 - accA;
-      img.data[off]   = Math.min(255, Math.round(accR + bg * 252));
-      img.data[off+1] = Math.min(255, Math.round(accG + bg * 251));
-      img.data[off+2] = Math.min(255, Math.round(accB + bg * 248));
-      img.data[off+3] = 255;
-    }
-  }
-  ctx.putImageData(img, 0, 0);
+  if (!canvas || !gl) return;
+  gl.viewport(0, 0, canvas.width, canvas.height);
+  gl.useProgram(glProg);
+  // Slice plane normal in 3D from (slTheta, slPhi): (0,0) -> z-axis (0,0,1)
+  const nx = Math.sin(slPhi) * Math.cos(slTheta);
+  const ny = Math.sin(slPhi) * Math.sin(slTheta);
+  const nz = Math.cos(slPhi);
+  gl.uniform2f(glU.uRes, canvas.width, canvas.height);
+  gl.uniform1f(glU.uYaw, camYaw);
+  gl.uniform1f(glU.uPitch, camPitch);
+  gl.uniform1f(glU.uDens, slDens);
+  gl.uniform1f(glU.uSliceD, slDepth);
+  gl.uniform1f(glU.uShowCut, showCut ? 1.0 : 0.0);
+  gl.uniform3f(glU.uSliceN, nx, ny, nz);
+  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   document.getElementById('lat-meta').textContent =
-    `${G}³ ${volLabel}${showCut ? ` · k-slice z=${slDepth.toFixed(2)}` : ''} · range [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
+    `WebGL2 ${G}³ ${volLabel}${showCut ? ` · slice n=(${nx.toFixed(2)},${ny.toFixed(2)},${nz.toFixed(2)}), d=${slDepth.toFixed(2)}` : ''} · [${volLo.toFixed(2)}, ${volHi.toFixed(2)}]`;
 }
 
 function runC4() {
@@ -255,6 +334,7 @@ function runC4() {
 
 window.addEventListener('DOMContentLoaded', () => {
   highlightLean();
+  initWebGL();
   const btns = document.getElementById('fam-buttons');
   FAMILIES.forEach((f, idx) => {
     const b = document.createElement('button');
@@ -273,6 +353,8 @@ window.addEventListener('DOMContentLoaded', () => {
   };
   const cutBtn = document.getElementById('sl-cut');
   cutBtn.onclick = () => { showCut = !showCut; cutBtn.classList.toggle('active', showCut); scheduleRender(); };
+  document.getElementById('sl-theta').addEventListener('input', e => { slTheta = parseFloat(e.target.value); scheduleRender(); });
+  document.getElementById('sl-phi').addEventListener('input', e => { slPhi = parseFloat(e.target.value); scheduleRender(); });
   document.getElementById('sl-depth').addEventListener('input', e => { slDepth = parseFloat(e.target.value); scheduleRender(); });
   document.getElementById('sl-dens').addEventListener('input', e => { slDens = parseFloat(e.target.value); scheduleRender(); });
   const canvas = document.getElementById('lat-canvas');
@@ -280,8 +362,8 @@ window.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('pointerup', () => { slDrag = false; });
   window.addEventListener('pointermove', e => {
     if (!slDrag) return;
-    slYaw += (e.clientX - slX) * 0.015;
-    slPitch = Math.max(-1.4, Math.min(1.4, slPitch + (e.clientY - slY) * 0.015));
+    camYaw += (e.clientX - slX) * 0.012;
+    camPitch = Math.max(-1.4, Math.min(1.4, camPitch + (e.clientY - slY) * 0.012));
     slX = e.clientX; slY = e.clientY;
     scheduleRender();
   });
