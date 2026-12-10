@@ -20,7 +20,8 @@
   table.fam-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 1rem 0; }
   table.fam-table th, table.fam-table td { border: 1px solid #ddd7cc; padding: 0.4rem 0.6rem; text-align: left; }
   table.fam-table th { background: #f3efe6; }
-  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.45; margin: 0.6rem 0 1rem; }
+  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.48; margin: 0.6rem 0 1rem; color: #1f2937; }
+  .lk { color: #8b2252; font-weight: 600; } .lt { color: #1e4e8c; } .ls { color: #5b21b6; }
 </style>
 <script type="module" src="/web/playground.js"></script>
 </head>
@@ -43,11 +44,30 @@
 <li>Full O2-decl classification &amp; separation: <code>IntegrableSystems.CubeType.O2MainProof.o2_main_decl</code></li>
 <li>Complete 3D solution theory: <code>IntegrableSystems.CubeType.O2SolutionTheory.o2_solution_theory_summary</code></li>
 </ul>
-<pre class="lean-stmt"><code>theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
+<pre class="lean-stmt"><code>def PolyMA (P : MvPolynomial (Fin 8) K) : Prop :=
+  ∀ v, P.degreeOf v ≤ 1
+
+def GenericAgree (Q : (Fin 8 → K) → K) : Prop :=
+  ∃ g : MvPolynomial (Fin 11) K, g ≠ 0 ∧ ∀ z : Fin 11 → K, eval z g ≠ 0 →
+    (initialOfCoords z).EightSlopeRegular Q ∧ (initialOfCoords z).Agree Q
+
+def IrrClass (R : MvPolynomial (Fin 8) K) : Prop :=
+  ∃ a : IrrRep K, a.Valid ∧ U0DeclEquiv (evalP R) (evalP (irrPoly a))
+
+theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
     {K : Type*} [Field K] [IsAlgClosed K] [CharZero K] :
     ∀ R : MvPolynomial (Fin 8) K,
       PolyMA R → Irreducible R → R.vars = Finset.univ →
       GenericAgree (evalP R) → IrrClass R</code></pre>
+<details style="margin:-0.4rem 0 1rem;font-size:0.86rem;">
+<summary style="cursor:pointer;color:#1e3a5f;font-weight:600;">Show <code>IrrRep</code> normal-form constructors (from <code>Challenge.lean</code>)</summary>
+<pre class="lean-stmt"><code>inductive IrrRep (K : Type*)
+  | hom (a : HomDeclRep K)          -- Miwa, Edge-Quadric, or Affine
+  | ess (p q r : K)                 -- Essential inhomogeneous affine
+  | excEdge                         -- Exceptional edge-quadric
+  | binom (i : Fin 35) (κ : K)      -- 7 agreeing quartic binomials
+  | sbkp (γ : K × K × K × K)        -- Schwarzian BKP + Möbius twist</code></pre>
+</details>
 
 <hr>
 <section id="playground" aria-labelledby="playground-title">
@@ -66,15 +86,12 @@
     <div id="c4-out" class="viz-meta"></div>
   </div>
   <div class="viz-card">
-    <h3>3D Solution-Theory Lattice Slice (drag to rotate plane)</h3>
+    <h3>3D Solution-Theory Lattice (drag to rotate in 3D)</h3>
     <div class="viz-controls">
-      <button type="button" id="sl-xy">XY</button>
-      <button type="button" id="sl-xz">XZ</button>
-      <button type="button" id="sl-yz">YZ</button>
-      <button type="button" id="sl-diag" class="active">Oblique</button>
-      <label style="font-size:0.8rem;">depth <input id="sl-depth" type="range" min="-0.8" max="0.8" step="0.02" value="0" style="width:80px;vertical-align:middle;"></label>
+      <button type="button" id="sl-spin" class="active">Auto-rotate</button>
+      <label style="font-size:0.8rem;">k-slice <input id="sl-depth" type="range" min="1" max="19" step="1" value="10" style="width:85px;vertical-align:middle;"></label>
     </div>
-    <canvas id="lat-canvas" class="lat-canvas" width="128" height="128" style="cursor:grab;" aria-label="Rotatable 2D slice of 3D lattice evolution"></canvas>
+    <canvas id="lat-canvas" class="lat-canvas" width="480" height="270" style="cursor:grab;" aria-label="Interactive 3D lattice solution cube"></canvas>
     <div id="lat-meta" class="viz-meta"></div>
   </div>
 </div>
@@ -91,5 +108,16 @@
 </tbody>
 </table>
 </section>
+<section class="footnotes" aria-label="References"><hr>
+<h2>References</h2>
+<ol>
+<li>V. E. Adler, A. I. Bobenko, and Yu. B. Suris, <i>Classification of integrable equations on quad-graphs. The consistency approach</i>, Commun. Math. Phys. <b>233</b> (2003), 513&ndash;543; <a href="https://arxiv.org/abs/nlin/0202024">nlin/0202024</a>.</li>
+<li>V. E. Adler, A. I. Bobenko, and Yu. B. Suris, <i>Discrete nonlinear hyperbolic equations: classification of integrable cases</i>, Funct. Anal. Appl. <b>43</b> (2009), 3&ndash;17; <a href="https://arxiv.org/abs/0705.1663">arXiv:0705.1663</a>.</li>
+<li>R. Boll, <i>Classification of 3D consistent quad-equations</i>, J. Nonlinear Math. Phys. <b>18</b> (2011), 337&ndash;365; <a href="https://arxiv.org/abs/1009.4007">arXiv:1009.4007</a>.</li>
+<li>A. I. Bobenko and Yu. B. Suris, <i>Discrete Differential Geometry: Integrable Structure</i>, Graduate Studies in Mathematics <b>98</b>, AMS (2008).</li>
+<li>T. Miwa, <i>On Hirota&rsquo;s difference equations</i>, Proc. Japan Acad. Ser. A <b>58</b> (1982), 9&ndash;12.</li>
+</ol>
+</section>
 </main>
+<footer class="site-bottom"><hr><address>Kristoffer Josefsson &middot; source at <a href="https://github.com/kejace/c4-classification">github.com/kejace/c4-classification</a></address></footer>
 </body></html>
