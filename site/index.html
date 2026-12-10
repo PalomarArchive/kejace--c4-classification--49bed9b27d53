@@ -20,6 +20,7 @@
   table.fam-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 1rem 0; }
   table.fam-table th, table.fam-table td { border: 1px solid #ddd7cc; padding: 0.4rem 0.6rem; text-align: left; }
   table.fam-table th { background: #f3efe6; }
+  pre.lean-stmt { background: #f7f5f0; border: 1px solid #ddd7cc; border-radius: 5px; padding: 0.75rem 0.9rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.45; margin: 0.6rem 0 1rem; }
 </style>
 <script type="module" src="/web/playground.js"></script>
 </head>
@@ -42,6 +43,11 @@
 <li>Full O2-decl classification &amp; separation: <code>IntegrableSystems.CubeType.O2MainProof.o2_main_decl</code></li>
 <li>Complete 3D solution theory: <code>IntegrableSystems.CubeType.O2SolutionTheory.o2_solution_theory_summary</code></li>
 </ul>
+<pre class="lean-stmt"><code>theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
+    {K : Type*} [Field K] [IsAlgClosed K] [CharZero K] :
+    ∀ R : MvPolynomial (Fin 8) K,
+      PolyMA R → Irreducible R → R.vars = Finset.univ →
+      GenericAgree (evalP R) → IrrClass R</code></pre>
 
 <hr>
 <section id="playground" aria-labelledby="playground-title">
