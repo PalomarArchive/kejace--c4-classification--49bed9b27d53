@@ -19,7 +19,7 @@ namespace Multiaffine
 
 abbrev Coefficients (Site K : Type*) := Finset Site → K
 
-noncomputable def polynomial {Site K : Type*} [Fintype Site] [CommSemiring K]
+noncomputable def polynomial {Site K : Type*} [CommRing K] [Fintype Site]
     (c : Coefficients Site K) : MvPolynomial Site K :=
   ∑ s : Finset Site, MvPolynomial.C (c s) * ∏ v ∈ s, MvPolynomial.X v
 
