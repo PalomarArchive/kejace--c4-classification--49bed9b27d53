@@ -56,8 +56,8 @@
 \IfFileExists{gitrev.tex}{\input{gitrev.tex}}{\def\gitrev{unknown}}
 \title{Multiaffine cube equations consistent around the four-cube:\\
 complete symmetry-free classification and solution theory}
-\author{Kristoffer Josefsson}
-\date{9 December 2026\\ {\small commit \gitrev}}
+\author{Kristoffer Josefsson\thanks{Email: \href{mailto:kejace@gmail.com}{\texttt{kejace@gmail.com}}. Website: \url{https://kejace.github.io}. Lean~4 formalization: \url{https://github.com/kejace/c4-classification}.}}
+\date{11 December 2026\\ {\small commit \gitrev}}
 
 \begin{document}
 \maketitle
@@ -89,6 +89,10 @@ spaces of every family, establishing an exact linearizability dichotomy
 separating five linearizable families from discrete and Schwarzian BKP. All
 principal classification, quotient, and solution-theory theorems have been
 formally verified in Lean~4.
+
+\medskip
+\noindent\textbf{MSC 2020:} 39A36 (Primary); 37K10, 37K60, 14E05, 68V20 (Secondary).\\
+\noindent\textbf{Keywords:} four-cube consistency, multiaffine cube equations, discrete BKP, Schwarzian BKP, linearizability dichotomy, Lean~4 formalization.
 \end{abstract}
 
 % =====================================================================
@@ -290,8 +294,9 @@ solution theory, including the exact linearizability dichotomy.
 All theorems, propositions, and lemmas in this paper have been formally
 verified in Lean~4 using only the three standard axioms (propositional
 extensionality, classical choice, and quotient soundness), with no unproved
-placeholders or custom axioms; the full formal development is available in the
-accompanying repository.
+placeholders or custom axioms; the standalone formal development is available at
+\url{https://github.com/kejace/c4-classification} (main target
+\texttt{lake build IntegrableSystems.Classification.CubeTypeO2MainProof}).
 
 % =====================================================================
 \section{Setting, consistency criterion, and equivalences}\label{sec:setting}
