@@ -31,16 +31,21 @@ sources:
   - title: "Multiaffine cube equations consistent around the four-cube: complete symmetry-free classification and solution theory"
     authors: ["Kristoffer Josefsson"]
     id: "paper/o2-cube-classification.tex (this repository)"
-    type: "original-proof"
-    location: "Theorem 1.1"
-    relationship: "other"
+    type: "preprint"
+    location: "Theorem 1.2 (thm:irr-class), coverage direction"
+    relationship: "formalizes"
     note: >-
-      The formalization and companion manuscript were developed together;
-      Theorem 1.1 (the irreducible full-support classification) is checked by
-      Comparator as O2Challenge.o2_irrClass_unconditional in Challenge.lean
-      (backed by IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional),
-      with the reducible, point-quotient, and solution-theory theorems also
-      verified in the library.
+      The formalization and companion manuscript were developed together.
+      Comparator checks O2Challenge.o2_irrClass_unconditional in Challenge.lean
+      (backed by IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional),
+      which verifies the coverage (completeness) direction of Theorem 1.2
+      (every irreducible, full-support, multiaffine four-cube-consistent rule
+      over an algebraically closed char-0 field is declared-equivalent to a valid
+      IrrRep normal form). The converse (soundness/realization), family separation,
+      and full-space Theorem 1.1 (including reducible/non-full-support rules),
+      point-quotient, and solution-theory theorems are proved in the surrounding
+      Lean 4 library (O2MainProof.o2_main_decl, O2Pt.PtMain, O2SolutionTheory.Summary)
+      outside comparator.json.
     author_endorsement: "participated"
   - title: "Classification of integrable equations on quad-graphs. The consistency approach"
     authors: ["V. E. Adler", "A. I. Bobenko", "Yu. B. Suris"]
@@ -82,13 +87,17 @@ related_formalizations: []
 
 status:
   scope: >-
-    Complete unconditional proof of the irreducible full-support four-cube
-    classification (O2Challenge.o2_irrClass_unconditional in Challenge.lean),
-    together with the reducible classification, coarser point-transformation
-    quotient, and global lattice solution theory in the library modules. Zero
-    sorry, zero custom axioms, and zero trusted external evaluation (no
-    native_decide). Non-autonomous eight-face cube systems are outside this
-    autonomous edition.
+    Comparator (comparator.json) checks the coverage (completeness) direction of
+    Theorem 1.2 (O2Challenge.o2_irrClass_unconditional in Challenge.lean, backed
+    by IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional):
+    every irreducible, full-support, multiaffine rule satisfying GenericAgree
+    over an algebraically closed field of characteristic zero is declared-equivalent
+    to a valid IrrRep representative. The converse/soundness direction, family
+    separation, full-space Theorem 1.1 (including reducible/non-full-support rules),
+    coarser point-transformation quotient, and global lattice solution theory are
+    proved in the surrounding Lean 4 library outside comparator.json. Zero sorry,
+    zero custom axioms, and zero trusted external evaluation (no native_decide).
+    Non-autonomous eight-face cube systems are outside this autonomous edition.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -122,29 +131,38 @@ automation:
 
 fidelity:
   divergences: >-
-    Challenge.lean pins the primary irreducible full-support classification
-    theorem (o2_irrClass_unconditional, matching Theorem 1.1 of
-    paper/o2-cube-classification.tex). The companion point-transformation
-    quotient (O2Pt.PtMain) and solution-theory (O2SolutionTheory.Summary)
-    theorems are proved in the same library without sorry.
+    Challenge.lean pins the coverage (completeness) direction of Theorem 1.2
+    (thm:irr-class) of paper/o2-cube-classification.tex via
+    O2Challenge.o2_irrClass_unconditional (backed in Solution.lean by
+    IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional).
+    Specifically, the Comparator-checked theorem proves that every irreducible,
+    full-support, multiaffine four-cube-consistent rule is declared-equivalent to
+    a valid IrrRep normal form; it does not state the converse (soundness that
+    every valid IrrRep generically agrees and is irreducible of full support) or
+    parameter/family separation. Those converse, separation, full-space Theorem 1.1
+    (O2MainProof.o2_main_decl), point-transformation quotient (O2Pt.PtMain), and
+    solution-theory (O2SolutionTheory.Summary) results are verified in the
+    surrounding Lean 4 library outside comparator.json without sorry.
 
 review:
   status: "self-assessed"
   reviewers: ["Kristoffer Josefsson"]
   notes: >-
-    Challenge.lean states o2_irrClass_unconditional and all supporting
-    definitions importing only Mathlib. lake comparator (comparator.json) checks
-    Solution.lean against Challenge.lean using Lean's kernel together with
-    NanoDa and con-ron under standard axioms only.
+    Challenge.lean states O2Challenge.o2_irrClass_unconditional and all
+    supporting definitions importing only Mathlib (344 lines / 13.0 KiB,
+    standalone-compiled). Full Solution closure (657 project modules) passes
+    Lean 4.36, con-ron --verified (50,779 declarations, 19.29 GiB peak RSS),
+    and nanoda_bin (52,342 declarations, 8.62 GiB peak RSS, 0 errors) under
+    standard axioms [propext, Classical.choice, Quot.sound] only.
 
 alignment:
   namespace: "O2Challenge"
   statements:
-    - source: "Theorem 1.1 (Unconditional irreducible full-support four-cube classification)"
+    - source: "Theorem 1.2 (thm:irr-class), coverage (completeness) direction: every irreducible full-support four-cube-consistent multiaffine rule belongs to the seven classified families"
       lean: "O2Challenge.o2_irrClass_unconditional"
       module: "Challenge"
       status: "proved"
-      note: "Exact match to Theorem 1.1 of paper/o2-cube-classification.tex; backed by IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional."
+      note: "Coverage direction of Theorem 1.2 of paper/o2-cube-classification.tex, backed in Solution.lean by IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional. Converse/soundness, parameter identifications/separation, and full-space Theorem 1.1 live in O2MainProof.o2_main_decl outside comparator.json."
 
 acknowledgements: >-
   Built on Lean 4 and Mathlib. Statement and axiom verification uses lake

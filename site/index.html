@@ -42,11 +42,13 @@
 <p>Read the full paper: <a href="/paper/o2-cube-classification.pdf">Multiaffine cube equations consistent around the four-cube (PDF)</a>.</p>
 
 <h2>Formalization &amp; Solution Theory</h2>
-<p>Formalized in Lean&nbsp;4 (<code>v4.36.0</code>) with Mathlib (1,879 modules, zero <code>sorry</code>, strictly standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>). Flagship statements in <a href="https://github.com/kejace/c4-classification/blob/main/Challenge.lean"><code>Challenge.lean</code></a> are audited via <code>lake comparator</code> (Lean, NanoDa, <code>con-ron</code>).</p>
+<p>Formalized in Lean&nbsp;4 (<code>v4.36.0</code>) with Mathlib (zero <code>sorry</code>, strictly standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</p>
+<p><strong>Selected Comparator target (three independent kernels):</strong> <a href="https://github.com/kejace/c4-classification/blob/main/Challenge.lean"><code>Challenge.lean</code></a> (Mathlib imports only) and <code>comparator.json</code> select <code>O2Challenge.o2_irrClass_unconditional</code> (backed in <code>Solution.lean</code> by <code>IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional</code> across 657 project modules), verifying the <strong>coverage (completeness) direction of Theorem&nbsp;1.2</strong> across Lean&nbsp;4.36, <code>con-ron</code>, and <code>nanoda</code>.</p>
+<p><strong>Surrounding Lean&nbsp;4 library (Lean kernel only, outside <code>comparator.json</code>):</strong> soundness/converse, family separation, the full-space Theorem&nbsp;1.1 including reducible/non-full-support equations, and the 3D lattice solution theory:</p>
 <ul class="theorems">
-<li>Unconditional irreducible classification: <code>IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional</code></li>
-<li>Full O2-decl classification &amp; separation: <code>IntegrableSystems.CubeType.O2MainProof.o2_main_decl</code></li>
-<li>Complete 3D solution theory: <code>IntegrableSystems.CubeType.O2SolutionTheory.o2_solution_theory_summary</code></li>
+<li>Comparator coverage theorem (Theorem&nbsp;1.2, coverage direction): <code>O2Challenge.o2_irrClass_unconditional</code> (backed by <code>IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional</code>)</li>
+<li>Full O2-decl classification, soundness &amp; separation (Theorem&nbsp;1.1, Lean kernel): <code>IntegrableSystems.CubeType.O2MainProof.o2_main_decl</code></li>
+<li>Complete 3D solution theory (Lean kernel): <code>IntegrableSystems.CubeType.O2SolutionTheory.o2_solution_theory_summary</code></li>
 </ul>
 <pre class="lean-stmt"><code>def PolyMA (P : MvPolynomial (Fin 8) K) : Prop :=
   ∀ v, P.degreeOf v ≤ 1
@@ -58,7 +60,7 @@ def GenericAgree (Q : (Fin 8 → K) → K) : Prop :=
 def IrrClass (R : MvPolynomial (Fin 8) K) : Prop :=
   ∃ a : IrrRep K, a.Valid ∧ U0DeclEquiv (evalP R) (evalP (irrPoly a))
 
-theorem IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional
+theorem O2Challenge.o2_irrClass_unconditional
     {K : Type*} [Field K] [IsAlgClosed K] [CharZero K] :
     ∀ R : MvPolynomial (Fin 8) K,
       PolyMA R → Irreducible R → R.vars = Finset.univ →
