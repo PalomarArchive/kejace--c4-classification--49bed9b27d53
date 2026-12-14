@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # S1: the pair bridge for Theorem 48.2 (O2F-73, partial)
@@ -15,6 +17,8 @@ Infrastructure for the pair technique of §§48, 55 of the jet tower (shared wit
 
 `Thm48_2` itself is proved in `CubeTypeO2ConjS1Thm48Proof` (`thm48_2`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

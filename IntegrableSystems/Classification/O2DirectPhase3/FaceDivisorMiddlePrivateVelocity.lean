@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleRatioPullback
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateVelocity
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleRatioPullback
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateVelocity
 
 /-!
 # Private velocities on the reduced middle face
@@ -14,6 +16,8 @@ Since it belongs to K(raw8,root0), comparison of derivations forces both
 private lower velocities to be nonzero. These are the two nonzero velocities
 used in the middle-face derivative elimination.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # N2: content factors, the tangent rung, degree-two families and product criteria
@@ -17,6 +19,8 @@ Forward test only (vertex `7` solved).
 
 Scope: explicit N2 strata only; not an N2 cover or classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

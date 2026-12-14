@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
 
 /-!
 # Theorem 10 (e): evaluating stage-table entries under linear relations (ticket O2F-23)
@@ -12,6 +14,8 @@ entry reduces to the expected normal form are then kernel computations (`decide 
 * `cf_low_eq_rel`: the version of `PairSign.cf_low_eq` with the table entries compared after
   substitution of the relations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairESub
 

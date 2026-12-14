@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondForm
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondForm
 
 /-!
 # S1.8, second pair, constant exit: the three-infinite configurations (O2F-86c)
@@ -13,6 +15,8 @@ the three upper faces through `F` the homogenized upper values are `M·(c_s, a_s
 pair identities then give linear equations in `β` (`sp2cfgF`), and the slope of face `0` is
 nonzero (`sp2cfgF_A0`, `F ≠ 3`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

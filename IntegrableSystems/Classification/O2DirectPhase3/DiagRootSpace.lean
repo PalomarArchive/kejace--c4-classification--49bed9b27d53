@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSections
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSections
 
 /-!
 # The linear space of diagonal-root sections
@@ -12,6 +14,8 @@ three such submodules with the odd multi-affine block makes the remaining
 dimension question precise. The rank bound itself is an explicit hypothesis;
 this file does not prove diagonal-root closure.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootLinear
 

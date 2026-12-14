@@ -1,7 +1,9 @@
-import Mathlib.Algebra.MvPolynomial.Division
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.Coprime.Lemmas
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
+module
+
+public import Mathlib.Algebra.MvPolynomial.Division
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.Coprime.Lemmas
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 
 /-!
 # Relatively prime factors and degree bookkeeping in `MvPolynomial σ K`
@@ -23,6 +25,8 @@ arbitrary index type `σ` over a field `K`. "Free of `i`" means `p.degreeOf i = 
 
 Scope: no Boll-specific content; relative primality is `IsRelPrime` (not `IsCoprime`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Residual
-import IntegrableSystems.Classification.CubeTypeTwistCharacters
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Residual
+public import IntegrableSystems.Classification.CubeTypeTwistCharacters
 
 /-!
 # N2 support `{1, …, 7}`: top slopes in slots 2 and 5
@@ -20,6 +22,8 @@ Scope: exclusion over infinite fields for irreducible multi-affine `R` with supp
 `{1, …, 7}` and top slope in `X₂, X₅` only; slopes involving `X₁, X₃, X₄, X₆` stay open. Not
 an N2 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 
@@ -495,7 +499,7 @@ section RigidData
 /-- Coefficient data: `A₀ = α0 + α1 y`, `A₁ = γ + δ y`, `U = u0 + u1 X₆`, `V = v0 + v1 X₄`,
 `∂₆H = q00 + q10 X₄ + q01 X₅ + q11 X₄X₅`, `H|_{X₆ = 0} = h00 + h10 X₄ + h01 X₅ + h11 X₄X₅`,
 each coefficient `w = w·0 + w·1 y` affine in `y = X₂`. -/
-private structure RD (S : Type*) where
+structure RD (S : Type*) where
   α0 : S
   α1 : S
   γ : S
@@ -529,32 +533,32 @@ namespace RD
 
 variable {S : Type*} [CommRing S] (c : RD S)
 
-private def A0 (y : S) : S := c.α0 + c.α1 * y
-private def A1 (y : S) : S := c.γ + c.δ * y
-private def A (y z : S) : S := c.A0 y + c.A1 y * z
-private def u0 (y : S) : S := c.u00 + c.u01 * y
-private def u1 (y : S) : S := c.u10 + c.u11 * y
-private def U (y f : S) : S := c.u0 y + c.u1 y * f
-private def v0 (y : S) : S := c.v00 + c.v01 * y
-private def v1 (y : S) : S := c.v10 + c.v11 * y
-private def V (y x : S) : S := c.v0 y + c.v1 y * x
-private def q00 (y : S) : S := c.q000 + c.q001 * y
-private def q10 (y : S) : S := c.q100 + c.q101 * y
-private def q01 (y : S) : S := c.q010 + c.q011 * y
-private def q11 (y : S) : S := c.q110 + c.q111 * y
-private def h00 (y : S) : S := c.h000 + c.h001 * y
-private def h10 (y : S) : S := c.h100 + c.h101 * y
-private def h01 (y : S) : S := c.h010 + c.h011 * y
-private def h11 (y : S) : S := c.h110 + c.h111 * y
-private def H6 (y x4 x5 : S) : S := c.q00 y + c.q10 y * x4 + c.q01 y * x5 + c.q11 y * x4 * x5
-private def H0 (y x4 x5 : S) : S := c.h00 y + c.h10 y * x4 + c.h01 y * x5 + c.h11 y * x4 * x5
-private def H (y x4 x5 x6 : S) : S := c.H0 y x4 x5 + x6 * c.H6 y x4 x5
+def A0 (y : S) : S := c.α0 + c.α1 * y
+def A1 (y : S) : S := c.γ + c.δ * y
+def A (y z : S) : S := c.A0 y + c.A1 y * z
+def u0 (y : S) : S := c.u00 + c.u01 * y
+def u1 (y : S) : S := c.u10 + c.u11 * y
+def U (y f : S) : S := c.u0 y + c.u1 y * f
+def v0 (y : S) : S := c.v00 + c.v01 * y
+def v1 (y : S) : S := c.v10 + c.v11 * y
+def V (y x : S) : S := c.v0 y + c.v1 y * x
+def q00 (y : S) : S := c.q000 + c.q001 * y
+def q10 (y : S) : S := c.q100 + c.q101 * y
+def q01 (y : S) : S := c.q010 + c.q011 * y
+def q11 (y : S) : S := c.q110 + c.q111 * y
+def h00 (y : S) : S := c.h000 + c.h001 * y
+def h10 (y : S) : S := c.h100 + c.h101 * y
+def h01 (y : S) : S := c.h010 + c.h011 * y
+def h11 (y : S) : S := c.h110 + c.h111 * y
+def H6 (y x4 x5 : S) : S := c.q00 y + c.q10 y * x4 + c.q01 y * x5 + c.q11 y * x4 * x5
+def H0 (y x4 x5 : S) : S := c.h00 y + c.h10 y * x4 + c.h01 y * x5 + c.h11 y * x4 * x5
+def H (y x4 x5 x6 : S) : S := c.H0 y x4 x5 + x6 * c.H6 y x4 x5
 /-- The cleared lower value `N = H(b, d, y, y) + a (d - y) U(b, y)`. -/
-private def N (a b d y : S) : S := c.H b d y y + a * (d - y) * c.U b y
+def N (a b d y : S) : S := c.H b d y y + a * (d - y) * c.U b y
 /-- The cleared slope factor `F = A₀(e) D_g + A₁(e) N₂`. -/
-private def F (a b d e g : S) : S := c.A0 e * c.A b g + c.A1 e * c.N a b d g
+def F (a b d e g : S) : S := c.A0 e * c.A b g + c.A1 e * c.N a b d g
 /-- The cleared bracket `E` of the coincidence determinant. -/
-private def E (a b d e g : S) : S :=
+def E (a b d e g : S) : S :=
   c.q00 e * c.A b e * c.A b g + c.q10 e * c.N a b d e * c.A b g +
     c.q01 e * c.N a b d g * c.A b e + c.q11 e * c.N a b d e * c.N a b d g +
     d * c.u1 e * (c.N a b d e * c.A b g - c.N a b d g * c.A b e) -
@@ -892,7 +896,7 @@ private theorem rigid_core [Infinite K] (c : RD K) (hE : ∀ a b d e g, c.E a b 
   linear_combination this
 
 /-- Transport of coefficient data along a ring homomorphism. -/
-private def map {S T : Type*} [CommRing S] [CommRing T] (φ : S →+* T) (c : RD S) : RD T :=
+def map {S T : Type*} [CommRing S] [CommRing T] (φ : S →+* T) (c : RD S) : RD T :=
   ⟨φ c.α0, φ c.α1, φ c.γ, φ c.δ, φ c.u00, φ c.u01, φ c.u10, φ c.u11, φ c.v00, φ c.v01,
     φ c.v10, φ c.v11, φ c.q000, φ c.q001, φ c.q100, φ c.q101, φ c.q010, φ c.q011, φ c.q110,
     φ c.q111, φ c.h000, φ c.h001, φ c.h100, φ c.h101, φ c.h010, φ c.h011, φ c.h110, φ c.h111⟩

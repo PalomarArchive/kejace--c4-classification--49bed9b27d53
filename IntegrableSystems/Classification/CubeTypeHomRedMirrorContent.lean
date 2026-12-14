@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinMir
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinMir
 
 /-!
 # Reconstruction of homogeneous content on a mirror square
@@ -7,6 +9,8 @@ import IntegrableSystems.Classification.CubeTypeHomRedSqLinMir
 Shared coefficient bridges for the face-linear and cubic-face branches of Q18. These statements
 make no irreducibility assumption and concern polynomial reconstruction, not declared equivalence.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedMirrorContent
 

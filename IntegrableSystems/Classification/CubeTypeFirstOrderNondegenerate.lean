@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeFirstOrder
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
-import IntegrableSystems.Classification.CubeTypeN2Coincide
+module
+
+public import IntegrableSystems.Classification.CubeTypeFirstOrder
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
+public import IntegrableSystems.Classification.CubeTypeN2Coincide
 
 /-!
 # A nonzero first-order vector for irreducible cube equations
@@ -10,6 +12,8 @@ Its precise relation with the new first-order determinant makes every admissible
 twelve-row minor vanish for an originally agreeing irreducible equation with an
 essential sixth slot. No homogeneity or symmetry is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.FirstOrderNondegenerate
 

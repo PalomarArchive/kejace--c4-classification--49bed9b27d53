@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.CubeTypeO2MainProof
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.CubeTypeO2MainProof
 
 /-!
 # O2-P: Polynomial-Parameter Specialization Bridge to the Unconditional O2 Classification
@@ -27,6 +29,8 @@ Consequently, over any infinite field `K`:
   `paramPoly_pointwise_diag_o2List`)**: direct corollaries of `genericAgree_diag_of_mem` and
   `O2MainProof`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

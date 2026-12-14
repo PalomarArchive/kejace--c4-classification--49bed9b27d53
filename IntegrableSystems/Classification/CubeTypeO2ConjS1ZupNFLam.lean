@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Main
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Main
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
 
 /-!
 # S1.8: Lemma 65.1 (2), the factorisation `λ_v = N(a₀, a₂)·w_v` (O2F-83c)
@@ -13,6 +15,8 @@ Ticket `docs/formalization/o2-conjS-S18-tickets.md` §2 (83c). Jet tower
 * `lgrad_degreeOf_one_le`: `H_j` mirror, `G_j` (`j = 1, 2, 3`) is affine in `a₁`.
 * **`lemma65_1b`**: `Lemma65_1b`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

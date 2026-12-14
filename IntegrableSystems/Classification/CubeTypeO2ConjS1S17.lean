@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
 
 /-!
 # S1.7 (Theorem 64.5): named steps and the assembly (O2F-82)
@@ -21,6 +23,8 @@ Lemma 64.1, Propositions 64.2–64.4, Theorem 64.5). Setting `S16Setting` with `
 
 Not claimed: the named steps.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

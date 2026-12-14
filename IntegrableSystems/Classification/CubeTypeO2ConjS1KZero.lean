@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
-import IntegrableSystems.Classification.CubeTypeO2ConjS2L182
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2L182
 
 /-!
 # `K ≡ 0` gives the factor `X₇ − y*` (O2F-86i), part 1: the derivative characterisation of order three
@@ -12,6 +14,8 @@ hypotheses).
 
 Not claimed: anything else.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRegular
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRegular
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
 
 /-!
 # Finite upper slopes on a face divisor
@@ -16,6 +18,8 @@ excludes this.
 
 This does not prove face-root descent or `BranchBFaceTypeProp`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

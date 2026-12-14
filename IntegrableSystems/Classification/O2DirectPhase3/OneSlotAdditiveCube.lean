@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveForm
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveForm
 
 /-!
 # Cleared cube equations for the additive normal form
@@ -12,6 +14,8 @@ lower denominators remain explicit polynomials, so the identities can be
 specialized at their roots without pretending that a fraction field admits
 such a specialization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditiveCube
 

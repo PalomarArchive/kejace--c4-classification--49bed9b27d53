@@ -1,11 +1,13 @@
-import Mathlib.RingTheory.Derivation.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.Algebra.TrivSqZeroExt.Basic
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.CharP.Algebra
-import IntegrableSystems.Classification.CubeTypeCertificates
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+module
+
+public import Mathlib.RingTheory.Derivation.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.CharP.Algebra
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
 
 /-!
 # Root calculus and the dense-image lemma (ticket O2F-33, with O2F-76)
@@ -51,6 +53,8 @@ do not" is the same condition with the list reversed.
 Scope: infrastructure only; no claim of the jet tower is proved here.
 -/
 
+@[expose] public section
+
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 
 open MvPolynomial
@@ -66,7 +70,7 @@ variable {R A : Type*} [CommRing R] [CommRing A] [IsDomain A] [Algebra R A]
 local notation "F" => FractionRing A
 
 /-- The dual-number lift `a ↦ a + ε D a` of a derivation, into `F[ε]`. -/
-private def dualOf (D : Derivation R A A) : A →+* TrivSqZeroExt F F where
+def dualOf (D : Derivation R A A) : A →+* TrivSqZeroExt F F where
   toFun a := TrivSqZeroExt.inl (algebraMap A F a) + TrivSqZeroExt.inr (algebraMap A F (D a))
   map_one' := by
     ext
@@ -108,13 +112,13 @@ private theorem dualOf_snd (D : Derivation R A A) (a : A) :
   simp only [dualOf, RingHom.coe_mk, MonoidHom.coe_mk, OneHom.coe_mk, TrivSqZeroExt.snd_add,
     TrivSqZeroExt.snd_inl, TrivSqZeroExt.snd_inr, zero_add]
 
-private theorem dualOf_isUnit (D : Derivation R A A) (s : nonZeroDivisors A) :
+theorem dualOf_isUnit (D : Derivation R A A) (s : nonZeroDivisors A) :
     IsUnit (dualOf D s) := by
   rw [TrivSqZeroExt.isUnit_iff_isUnit_fst, dualOf_fst, isUnit_iff_ne_zero]
   exact IsFractionRing.to_map_ne_zero_of_mem_nonZeroDivisors s.2
 
 /-- The lift of `dualOf D` to the fraction field. -/
-private def dualLift (D : Derivation R A A) : F →+* TrivSqZeroExt F F :=
+def dualLift (D : Derivation R A A) : F →+* TrivSqZeroExt F F :=
   IsLocalization.lift (M := nonZeroDivisors A) (dualOf_isUnit D)
 
 private theorem dualLift_algebraMap (D : Derivation R A A) (a : A) :

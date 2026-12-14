@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsProps
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsProps
 
 /-!
 # S1.8: configuration N2 of the cross-ratio family (`v = 2`, `ρ∂₇Q⁴ ≠ 0`; lane L25, O2F-86n)
@@ -13,6 +15,8 @@ Their slopes are `ρ∂₇(Q⁴ + Q⁵)·γ(x₁)·(y₁₂₃ − ψ(x₁))(ψ(
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2T0Global
-import IntegrableSystems.Classification.CubeTypeN2MoveTwo
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T0Global
+public import IntegrableSystems.Classification.CubeTypeN2MoveTwo
 
 /-!
 # N2 supports: the remaining cover rules and the support reduction
@@ -25,6 +27,8 @@ Blueprint chapter `Classification_CubeTypeN2SupportRules`.
 Scope: cover rules and the support reduction only. No stratum is classified; T1, the N2 cover,
 O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.BollReversalOpen
-import IntegrableSystems.Classification.BollCornerDet
-import IntegrableSystems.Classification.BollLemma36
+module
+
+public import IntegrableSystems.Classification.BollReversalOpen
+public import IntegrableSystems.Classification.BollCornerDet
+public import IntegrableSystems.Classification.BollLemma36
 
 /-!
 # S3.N2-CAC (ii), even half: reversal from three corner determinants
@@ -22,6 +24,8 @@ Scope: reversal of consistency for `Δ₀₃, Δ₁₃, Δ₂₃ ≠ 0`. No tetr
 and no existence of a quad satisfying the hypotheses is claimed. Not an N2, O2 or CAC
 classification result; BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

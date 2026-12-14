@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollSystems
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import IntegrableSystems.Classification.BollSystems
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # S3.N2-CAC: the diagonal slope of a consistent oriented quad equation
@@ -29,6 +31,8 @@ Scope: a necessary condition for oriented single-equation CAC (no irreducibility
 explicit consistent non-tetrahedron family. Not a classification; N2-CAC (ii), N2, O2 and BHCC
 stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

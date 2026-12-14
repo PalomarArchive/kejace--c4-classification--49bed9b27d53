@@ -1,6 +1,8 @@
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import IntegrableSystems.Classification.CubeTypeParityPencil
+module
+
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import IntegrableSystems.Classification.CubeTypeParityPencil
 
 /-!
 # Purely algebraic classification of Möbius-invariant rational 1-forms on `ℙ¹`
@@ -24,6 +26,8 @@ or ODEs**:
 
 Shared by `(T0)` (`ZeroFirstOrderType.lean`) and `O2-PAR2` (`ParityRank2Alternating.lean`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

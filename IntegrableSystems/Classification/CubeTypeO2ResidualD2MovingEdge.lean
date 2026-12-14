@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 
 /-!
 # Edge-Jet Exclusions for Nonconstant-Exit D2 Shapes (`docs/conjectures/o2-rds-astra.md` §10 & §18.1)
@@ -20,6 +22,8 @@ This module proves two core edge-jet results unconditionally:
    to `X₄`. Both pivot cases (§10.3 nonzero hypersurface pivots and §10.4 vanishing hypersurface
    pivots) are proved directly, yielding `W = 0` and contradicting `Irreducible R ∧ R.vars = univ`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

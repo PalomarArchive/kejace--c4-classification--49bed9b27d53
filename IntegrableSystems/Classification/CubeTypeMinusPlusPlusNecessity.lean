@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeGauge
+module
+
+public import IntegrableSystems.Classification.CubeTypeGauge
 
 /-!
 # The class `(−++)`: cross-only exclusion of the homogeneous quadratic, cubic and quartic slices
@@ -26,6 +28,8 @@ algebraically closed field of characteristic `0`, `GenericAgree (residual c)` if
 `c ≠ 0`). It is not the O2 classification, and not a BHCC result. No generic agreement is
 transported along any gauge.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

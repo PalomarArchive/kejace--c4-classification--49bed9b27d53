@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
 
 /-!
 # S1.8, Möbius exit, `Z_lo = {1,2,3,4}`: the second pair of a type-(L) rule at one point (lane L49)
@@ -19,6 +21,8 @@ Without `K̇₀₁ = 0` the second claim fails: `c = (0, c₁)` with `c₁ ∉ {
 equations (family (d) of §86.5). The witnesses were found and the claims checked with `sympy` and `Singular`
 (saturation of the coefficient ideal of all `relM`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

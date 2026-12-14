@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2MiddlePencil
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
-import IntegrableSystems.Classification.CubeTypeN2Linear
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2MiddlePencil
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+public import IntegrableSystems.Classification.CubeTypeN2Linear
 
 /-!
 # N2 middle square: the converse (normal forms have generic agreement)
@@ -22,6 +24,8 @@ Blueprint chapter `Classification_CubeTypeN2MiddleConverse`.
 Scope: the middle square stratum (`u = 2`) only. No separation of the normal forms; the middle
 stratum is not classified up to moduli, and N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

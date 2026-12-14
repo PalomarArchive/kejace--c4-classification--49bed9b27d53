@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Couple
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Couple
 
 /-!
 # Phase 3 (`FaceRank2SingleCube`): Single-Cube Pullback & 4-Variable Slope / Frobenius Engine
@@ -24,6 +26,8 @@ Provides the shared algebraic engine for BOTH `FaceRank2_13` and `FaceRank2_12`:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

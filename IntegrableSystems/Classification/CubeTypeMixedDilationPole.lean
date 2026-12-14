@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
-import IntegrableSystems.Classification.CubeTypeMixedCubQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
+public import IntegrableSystems.Classification.CubeTypeMixedCubQuotient
 
 /-!
 # Pole-rich kernels: the declared quotient on every stratum of the edge, pairing and cubic-face
@@ -19,6 +21,8 @@ times each kernel is its twisted class, including on the strata `p = ±1`, `l = 
 
 The reached odd data `TwReach` are not computed here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedDilationPole
 

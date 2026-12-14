@@ -1,7 +1,9 @@
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Geometry.Configuration
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Geometry.Configuration
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
 
 /-!
 # Local consistency for scalar quad update rules
@@ -10,6 +12,8 @@ Parameters label coordinate directions. Four freely chosen initial fields determ
 lower faces; the three upper faces must then agree. `ConsistentOn` exposes the admissible domain
 rather than silently treating division by zero as a geometric solution.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems
 

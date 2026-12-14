@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
-import IntegrableSystems.Classification.CubeTypeO2ProdMerge
-import IntegrableSystems.Classification.CubeTypeU0R2
-import IntegrableSystems.Classification.CubeTypeFirstOrder
-import IntegrableSystems.Classification.CubeTypeParityPencil
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import IntegrableSystems.Classification.CubeTypeFirstOrder
+public import IntegrableSystems.Classification.CubeTypeParityPencil
 
 /-!
 # Direct `IrrClass` transport helpers (no jet-tower or `ConjS` dependency)
@@ -22,6 +24,8 @@ Purely direct bridges to `IrrClass` for the four parity-rank-2 / zero-first-orde
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

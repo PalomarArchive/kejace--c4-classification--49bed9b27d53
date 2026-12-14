@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3a
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsProps
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3a
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsProps
 
 /-!
 # S1.8: Proposition 87.3 (`v = 3`, `λ₄ ≡ 0`; lane L53, O2F-86s)
@@ -30,6 +32,8 @@ The hypothesis `ρQ⁴ = 0` itself is not used: the proof only needs `Q⁴ ≠ 0
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

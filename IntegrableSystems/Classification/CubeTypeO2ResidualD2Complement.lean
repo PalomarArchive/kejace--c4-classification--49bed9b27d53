@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
 
 /-!
 # Vertex Complementation for Constant-Exit D2 Shapes (`docs/conjectures/o2-rds-astra.md` Cor 18.4)
@@ -15,6 +17,8 @@ This module proves **Corollary 18.4** unconditionally from any nonconstant-exit 
   split `GoodRule R` with `¬ TypeAlpha R` reduces via an invertible common Möbius map to either
   a `(D1)` normal shape or a constant-exit `(D2)` shape `(0,0)`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

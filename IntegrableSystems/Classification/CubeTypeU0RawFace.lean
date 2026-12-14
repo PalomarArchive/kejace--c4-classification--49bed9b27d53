@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0BaseSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0BaseSlope
 
 /-!
 # Slope reduction, raw case I: upper face `1` with pivot `x₁₂`
@@ -19,6 +21,8 @@ to `slopePoly R = S = C s₀ * X 0 + X 1 + C s₂ * X 2 + C s₃ * X 3 + C s₇`
 Scope: necessary conditions for a generically agreeing `R` in the raw case. Nothing here
 classifies `U₀`, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

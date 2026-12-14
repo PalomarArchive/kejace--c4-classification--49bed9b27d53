@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
-import IntegrableSystems.Classification.CubeTypeO2ProdMerge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
+public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
 
 /-!
 # The closing step of Theorem 12: reduction to level twists (T12.12)
@@ -20,6 +22,8 @@ step `μ₀` is then a declared step, witnessed by pole-richness (`thm12Close_of
 
 Not claimed here: `LevSymTwist` for any representative (see `CubeTypeO2Thm12LevSym`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12Close
 

@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateDescent
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairPolynomials
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBoundedQuotient
-import IntegrableSystems.Classification.O2DirectPhase3.ReducedPolynomialPair
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairPolynomials
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBoundedQuotient
+public import IntegrableSystems.Classification.O2DirectPhase3.ReducedPolynomialPair
 
 /-!
 # Separate degree bounds in the actual private-root descent
@@ -16,6 +18,8 @@ preserves their cross relation and the pair's monomial supports. This yields
 an actual separately affine pair over K, without assuming any coprimality
 statement after extending coefficients.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

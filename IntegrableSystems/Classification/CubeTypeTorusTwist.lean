@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The lattice torus preserves generic agreement of homogeneous rules
@@ -20,6 +22,8 @@ The torus is **not** part of the declared relation `U0DeclEquiv` (except `μ = -
 checkerboard twist). Scope: a GA symmetry of homogeneous rules; no classification, no O2 or
 BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

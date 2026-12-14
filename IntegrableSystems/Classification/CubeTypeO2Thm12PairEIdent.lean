@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairEGauge
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEGauge
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
 
 /-!
 # Theorem 10 (e): the exceptional edge pullback (ticket O2F-23)
@@ -8,6 +10,8 @@ import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
 the exceptional edge quadric `E_{1,−1,1}` by the constant datum `(−β, 0, 0, 1)`; hence the edge
 candidate of the `β ≠ 0` branch is of the form required by `Thm12PairOn`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairEIdent
 

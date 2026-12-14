@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePair
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPolynomial
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePair
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPolynomial
 
 /-!
 # The polynomial representation in the additive infinity frame
@@ -13,6 +15,8 @@ three coefficients are parallel forms in slot 7. This module extracts all
 coefficients in the four base variables. The GA pole argument that removes
 the common output-dependent factor is a separate next step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditiveForm
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Geometry.Problem
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Tactic.LinearCombination
+module
+
+public import IntegrableSystems.Geometry.Problem
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # Completion at an arbitrary missing site
@@ -10,6 +12,8 @@ residual affine in that missing value, the nonzero coefficient is exactly the do
 of unique completion. A zero coefficient leaves either every value or no value as a
 solution. These local statements do not assert multidimensional consistency or genericity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.SingleSite
 

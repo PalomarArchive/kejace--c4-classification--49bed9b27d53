@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphRelabel
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorTwoTerm
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphRelabel
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorTwoTerm
 
 /-!
 # Algebraic cycles of the middle graphs
@@ -12,6 +14,8 @@ The existing polynomial graph arguments are transported from04/37 to05/27.
 The actual determinant is D6, with degree at most two in slot5. No
 cube-agreement transport is used or required by these implications.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleGraphOrbit
 open Function Finset MvPolynomial O2Direct FaceLemmaAux

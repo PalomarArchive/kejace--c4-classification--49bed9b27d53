@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
 
 /-!
 # Higher-Order Taylor Reductions for Affine-Binary D1 (`docs/conjectures/o2-rds-astra.md` §§21.2–21.4)
@@ -35,6 +37,8 @@ truncated jet ring `Jet3 L ≅ L[ε]/(ε⁴)` lifted to `Localization.Away h`:
 Not claimed here: Theorem 99.5's D1 prime list or §§23–26 higher-order Taylor reductions from
 `G = ![κ, -κ, κ, 0, 0, 0]` to `AlternatingD1AlignedJet`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

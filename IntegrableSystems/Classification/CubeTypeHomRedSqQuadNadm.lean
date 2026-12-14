@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuadInv
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuadRes
-import IntegrableSystems.Classification.CubeTypeHomRedSqStab
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuadInv
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuadRes
+public import IntegrableSystems.Classification.CubeTypeHomRedSqStab
 
 /-!
 # Face pairings with quadratic content: assembly and the exceptional stratum
@@ -22,6 +24,8 @@ zero). (F) Section `RowBC` (iter 1050): rows B and aligned C: the upper bound by
 orbits of the datum and of its `ζ`-partners (characteristic zero, no witness). Not a
 classification of reducible forms, not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqQuadNadm
 

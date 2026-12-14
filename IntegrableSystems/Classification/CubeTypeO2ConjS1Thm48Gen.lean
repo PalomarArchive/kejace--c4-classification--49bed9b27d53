@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
 
 /-!
 # S1: generic points for §48 (O2F-73)
@@ -14,6 +16,8 @@ coordinates are `0` or the three variables; the lower tops are quotients `N/D` o
 
 Theorem 48.2 itself: `CubeTypeO2ConjS1Thm48Proof`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

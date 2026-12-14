@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
 
 /-!
 # Homogeneous GA forms of any degree: the `X₇`-factor split
@@ -24,6 +26,8 @@ reducible forms of degree `m ≥ 5` is not stated here. Not proved here: any cla
 full-support irreducible forms (`U₀`, any degree), any statement modulo the declared relation,
 N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

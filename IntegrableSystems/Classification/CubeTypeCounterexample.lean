@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeTop
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Classification.CubeTypeTop
+public import Mathlib.Tactic.NormNum
 
 /-!
 # No tetrahedron-type independence for cube-type equations
@@ -18,6 +20,8 @@ values differ.
 These are exact evaluations at two data points. They are not a proof that the
 Schwarzian BKP equation is consistent for all data.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

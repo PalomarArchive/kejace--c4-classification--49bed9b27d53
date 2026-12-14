@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeLowestCoefficient
+module
+
+public import IntegrableSystems.Classification.CubeTypeLowestCoefficient
 
 /-!
 # Computable arithmetic for lowest-coefficient certificates
@@ -12,6 +14,8 @@ evaluation transports the certificates without expanding full polynomials.
 This module is infrastructure over an arbitrary commutative ring. It does not
 assert a cube classification or generic agreement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.LowestCoefficient
 

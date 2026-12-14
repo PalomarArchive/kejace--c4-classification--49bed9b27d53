@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2Direct.RationalSupport
+module
+
+public import IntegrableSystems.Classification.O2Direct.RationalSupport
 
 /-!
 # The multiplicative coefficient cocycle
@@ -11,6 +13,8 @@ Rational-function algebra for the reviewed one-slot argument, dossier §10.8.
 The identity `R(s,t) S(x,s) = S(u,t) R(x,u)` is studied independently of the
 cube equations that supply it.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotCocycle
 

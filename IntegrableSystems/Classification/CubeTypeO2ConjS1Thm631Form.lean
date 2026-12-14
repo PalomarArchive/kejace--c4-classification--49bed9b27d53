@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631
 
 /-!
 # Theorem 63.1: the slot form of Lemma 56.4 (`WSlotForm`, O2F-80)
@@ -13,6 +15,8 @@ and have vanishing jets under the collapse of `X₁, X₂ ↦ X₃`, so they van
 
 * `wSlotForm` (proved, any field): `WSlotForm`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

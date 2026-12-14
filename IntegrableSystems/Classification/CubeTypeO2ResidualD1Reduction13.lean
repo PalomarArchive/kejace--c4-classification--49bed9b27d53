@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Zero
-import IntegrableSystems.Classification.CubeTypeO2Residual
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Zero
+public import IntegrableSystems.Classification.CubeTypeO2Residual
 
 /-!
 # Global 13-coefficient alternating D1 normal form and unconditional exclusion (§§27–28.1)
@@ -30,6 +32,8 @@ This module proves two completely unconditional results (no unproved hypotheses,
    * `alternating_d1_jet_false`: `[CharZero K]`, `κ ≠ 0`, `GoodRule R`, `levelPoly R ≠ 0`,
      `AlternatingD1AlignedJet (alignEquiv κ c R)` → `False`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

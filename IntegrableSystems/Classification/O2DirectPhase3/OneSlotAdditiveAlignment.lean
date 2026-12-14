@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveConflict
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairTypes
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveConflict
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairTypes
 
 /-!
 # The all-additive one-slot factors share one double root
@@ -12,6 +14,8 @@ This closes reviewed §10.5(b). Actual Y identities first reduce the high
 factors to two root classes. If distinct, a common frame gives a forbidden
 Frobenius pattern. Consequently the common additive endgame applies.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditiveAlignment
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphReflection
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphDiagonal
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphReflection
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphDiagonal
 
 /-!
 # The paired diagonal of the middle fixed-graph reflection
@@ -13,6 +15,8 @@ surface. The nonzero scalar reflection identity therefore forces the
 original paired diagonal restriction to vanish. Every denominator is
 checked in the formal rational-function field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleFixedGraphReflection
 noncomputable section

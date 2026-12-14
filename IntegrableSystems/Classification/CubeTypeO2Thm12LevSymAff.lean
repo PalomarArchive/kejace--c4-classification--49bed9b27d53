@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymBase
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymBase
 
 /-!
 # Level symmetries of the affine rank-one rules (T12.10, T12.11, kinds `.hom (.affine …)`, `.ess`)
@@ -14,6 +16,8 @@ For `A = A_{1,p,q,r,c} = c + X₀ + pX₁ + … + pqrX₇` (`pqr ≠ 0`, any `c`
 * the twist `A^σ` is `A_{1,λp,λq,λr,c'}`, an affine rank-one rule, so it is in `IrrClass` and
   pole-rich: **`levSymTwist_u0AffPoly`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperPairField
-import IntegrableSystems.Classification.O2DirectPhase3.UpperPairPolynomials
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperPairField
+public import IntegrableSystems.Classification.O2DirectPhase3.UpperPairPolynomials
 
 /-!
 # A reduced separately affine pair for the actual common upper output
@@ -13,6 +15,8 @@ bounds give a separately affine pair over K. Coefficient specialization
 precedes gcd reduction, avoiding any claim that multivariate coprimality
 is a Bezout identity or is preserved under arbitrary specialization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

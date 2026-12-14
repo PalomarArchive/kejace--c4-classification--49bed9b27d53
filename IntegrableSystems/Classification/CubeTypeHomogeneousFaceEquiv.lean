@@ -1,5 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeU0SeparateMain
-import IntegrableSystems.Classification.CubeTypeN2HomQuad
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+public import IntegrableSystems.Classification.CubeTypeN2HomQuad
+
 /-!
 # One Möbius class for the nine homogeneous face pairings
 
@@ -13,6 +16,8 @@ This does not identify the nine placements under `U0DeclEquiv`, separate
 the face family from all other homogeneous families, classify cubic or
 quartic full-support forms, or complete O2/BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open Finset MvPolynomial

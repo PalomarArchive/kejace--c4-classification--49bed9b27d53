@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part1
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part2
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part3
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part4
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part5
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part1
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part2
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part3
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part4
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part5
 
 /-!
 # O2-PAR2 Case 2 (`s₀ = 2` ⇒ `False`)

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateQuadratic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateQuadratic
 
 /-!
 # Projective fibres of the irreducible output pencil
@@ -11,6 +13,8 @@ A nonconstant linear fractional ratio has two coprime fibres. Separability
 forces constant private-coordinate preimages; irreducibility separates them.
 These are parts of the reviewed zero/pole argument (dossier Lemma 10.3).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotProjectiveFibres
 

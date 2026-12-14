@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
 
 /-!
 # O2-P Half 2: `SL₂`-Invariant Multiaffine Space & Unconditional Schwarzian BKP Rigidity
@@ -34,6 +36,8 @@ Under the cube reflection group `(ℤ/2)³` (`reflPerm 0, 1, 2`), the 14-dimensi
   dimension `≤ 1` (proved for `(+, +, -)` and `(+, -, -)` and transported to all six mixed
   characters via `S₃`-conjugation `permCoeff`, alongside `(-, -, -)`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSlopes
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSlopes
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
 
 /-!
 # The actual finite middle-face chart
@@ -12,6 +14,8 @@ All four lower pivots and the middle two upper pivots survive. GenericAgree
 then supplies the common finite upper value in the original coordinate chart.
 No regularity of the first or fourth upper pencil is assumed or asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

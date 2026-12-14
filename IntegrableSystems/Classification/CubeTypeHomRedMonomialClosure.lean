@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomRedDecl
-import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
-import IntegrableSystems.Classification.CubeTypeDeclSound
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedDecl
+public import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
+public import IntegrableSystems.Classification.CubeTypeDeclSound
 
 /-!
 # Homogeneous-target closure of vertex monomials
@@ -10,6 +12,8 @@ is a nonzero multiple of the same monomial or its declared reflection. Target mu
 and generic agreement are consequences, rather than additional assumptions. This includes
 the bare vertex `X 7` and does not assert the complete homogeneous declared quotient.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedMonomialClosure
 

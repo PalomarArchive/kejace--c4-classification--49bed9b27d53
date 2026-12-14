@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotBinomial
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotBinomial
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 
 /-!
 # Factors of the full squarefree coordinate product
@@ -11,6 +13,8 @@ import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 The final algebraic step of §10.6 uses Mathlib's divisor-of-a-monomial
 theorem. No symbolic factorization oracle or coefficient search is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotComplementaryFactors
 

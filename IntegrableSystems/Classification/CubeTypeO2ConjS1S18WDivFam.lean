@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivGA
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivGA
 
 /-!
 # Proposition 86.11, GA step: the two coefficients and the data on `{x₁ = x₄}` (O2F-86r)
@@ -16,6 +18,8 @@ On the hyperplane `{x₁ = x₄}` (data `z14`, for `v = 1, 3`): the cubes `124`,
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Cocycle1
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Cocycle1
 
 /-!
 # O2 Direct-Proof Phase 3 — orbit 1: the cocycle Lemma 6.3 (lane P4)
@@ -25,6 +27,8 @@ Proved: `e2Orbit1Lemma63 : E2Orbit1Lemma63 K`, hence `e2Orbit1Wronsk`, `e2Orbit1
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

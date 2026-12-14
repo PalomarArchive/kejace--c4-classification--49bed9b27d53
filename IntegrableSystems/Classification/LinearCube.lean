@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeTop
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Classification.CubeTypeTop
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Classification of linear cube-type equations
@@ -20,6 +22,8 @@ infinite field). A scaling of the lattice values onto the mixed-difference equat
 Necessity uses four unit-vector data points. Linear equations need no regularity
 beyond `b₇ ≠ 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

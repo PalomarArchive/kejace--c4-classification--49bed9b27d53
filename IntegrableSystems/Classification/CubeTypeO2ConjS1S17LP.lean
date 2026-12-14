@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LK
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LK
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
 
 /-!
 # S1.7: Proposition 45.2 (2) in the form `Prop45_2U` (O2F-82, lane L34)
@@ -11,6 +13,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` Proposition 45.2 (2), first half.
 * **`s1_7_of_steps''`**: `S1_7` from the remaining named steps (`Prop45_2U` and `Lemma45_1R`
   discharged).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

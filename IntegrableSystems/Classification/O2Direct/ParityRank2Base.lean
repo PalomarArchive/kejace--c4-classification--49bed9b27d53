@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.O2Direct.FourCubeRat
-import IntegrableSystems.Classification.O2Direct.MobiusOneForm
-import IntegrableSystems.Classification.CubeTypeParityPencil
-import IntegrableSystems.Classification.CubeTypeCornerReversal
-import IntegrableSystems.Classification.CubeTypeU0R2
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import IntegrableSystems.Classification.O2Direct.FourCubeRat
+public import IntegrableSystems.Classification.O2Direct.MobiusOneForm
+public import IntegrableSystems.Classification.CubeTypeParityPencil
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # O2-PAR2 Foundation: Parity-Rank-2 Pencils on the 4-Cube
@@ -31,6 +33,8 @@ Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residua
   `s₀(Φ) ∈ {1, 2, 3}`), with the exact algebraic trichotomy `s₀ = 3`, `s₀ = 2`, `s₀ = 1`.
 * The `4 × 7` lower-cube Jacobian of `(φ₀, φ₁, φ₂, φ₃)` and its rank dichotomy `r₁ ∈ {3, 4}`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

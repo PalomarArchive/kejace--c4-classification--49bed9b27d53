@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2SBKPFinish
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2SBKPFinish
 
 /-!
 # O2-PAR2 Case 3 (`s₀ = 3` ⇒ `sBKP^γ` ⇒ `IrrClass`)
@@ -27,6 +29,8 @@ for some `g ∈ GL₂(K)`, hence lies in `IrrClass`.
    `sBKPγ_of_cr_pencil` yields `P = C κ * sBKPγ g₀'`, hence `IrrClass P`!
 -/
 
+@[expose] public section
+
 namespace IntegrableSystems.CubeType.O2Direct
 
 open Function Finset MvPolynomial Matrix
@@ -38,7 +42,7 @@ variable {K : Type*} [Field K]
 
 /-! ## 1. Variable permutations on `RatF (Fin 8) K` -/
 
-private def ratPermHom (σ : Fin 8 ≃ Fin 8) : RatF (Fin 8) K →+* RatF (Fin 8) K :=
+def ratPermHom (σ : Fin 8 ≃ Fin 8) : RatF (Fin 8) K →+* RatF (Fin 8) K :=
   IsFractionRing.lift (g := (algebraMap (MvPolynomial (Fin 8) K) (RatF (Fin 8) K)).comp (rename σ).toRingHom)
     (toRat_injective.comp (rename_injective σ σ.injective))
 

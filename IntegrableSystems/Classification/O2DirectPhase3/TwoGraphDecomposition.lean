@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.GraphOrbitAlgebra
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.GraphOrbitAlgebra
 
 /-!
 # Polynomial decomposition along two distinct graph factors
@@ -16,6 +18,8 @@ separately affine coefficients on slots 1, 2, 5 and 6.
 The argument works over an infinite field once the two supported normal
 forms are given. It does not assume generic agreement in this algebraic step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoGraphDecomposition
 open Function Finset MvPolynomial O2Direct FaceLemmaAux MobiusGraphFactor GraphOrbitAlgebra

@@ -1,4 +1,6 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-!
 # Definitions for the Schwarzian BKP consistency proof
@@ -11,6 +13,8 @@ of three arguments, written through the values of `G` at `0` and `1`. The common
 of the four-cube is `topNum / topDen`. The factor `pathFactor l` is a product of
 differences of base values `xᵢ - xₗ` and of values `xᵢₗ - xⱼₗ`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SchwarzianBKP
 

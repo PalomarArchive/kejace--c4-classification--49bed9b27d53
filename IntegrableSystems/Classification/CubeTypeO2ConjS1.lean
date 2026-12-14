@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitData
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitData
 
 /-!
 # S1 (`ConjS1`): the named Props (O2F-60)
@@ -12,6 +14,8 @@ reversal for sub-case (C)). `s1NoB_of` (O2F-87) assembles `S1NoB` from `S1_6`, `
 
 Not claimed: any of these propositions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

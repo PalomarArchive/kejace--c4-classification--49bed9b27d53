@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphActivity
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinates
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphActivity
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinates
 
 /-!
 # The same private pair on the first two lower cubes
@@ -13,6 +15,8 @@ checked y124=phi(x4,x24), with the same reduced separately affine pair.
 The primitive graph on (0,2,4) uses both its first and output slots.
 This prepares the comparison step; second-stage descent is not asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -1,4 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondConst
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondConst
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

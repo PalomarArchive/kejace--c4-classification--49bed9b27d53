@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin
 
 /-!
 # S1 sub-case (B): linear lower rules, Lemmas 56.1 and 56.4 (O2F-80)
@@ -11,6 +13,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §56.
 
 Not claimed: the other statements of §56.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

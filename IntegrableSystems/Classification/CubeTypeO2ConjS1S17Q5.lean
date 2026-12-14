@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q4
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q4
 
 /-!
 # S1.7, case (L), `c_s ≢ 0`: `Prop64_4R` from the `κ`-branch (O2F-82, lane L52)
@@ -28,6 +30,8 @@ The analytic part is the named Prop `Prop64_4K` (Proposition 64.4: then `κ ≡ 
 
 Not claimed: `Prop64_4K`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

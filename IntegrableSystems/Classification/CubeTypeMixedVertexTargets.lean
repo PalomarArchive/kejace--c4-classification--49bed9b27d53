@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeOddSupportMixedTargets
-import IntegrableSystems.Classification.CubeTypeHomRedVertexQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeOddSupportMixedTargets
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexQuotient
 
 /-!
 # Arbitrary declared targets of vertex content with an absent lower slot
@@ -21,6 +23,8 @@ is sign-homogeneous (`NoSignHomPoint`), the class is exactly the common orbit wi
 numerator coefficient. Vertex content using all seven lower slots and having a sign-homogeneous
 projective point is not covered. This is one mixed-content sector, not an exhaustion of O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedVertexTargets
 

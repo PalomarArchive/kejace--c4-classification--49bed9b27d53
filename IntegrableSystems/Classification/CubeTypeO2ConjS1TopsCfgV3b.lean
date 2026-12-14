@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3a
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3a
 
 /-!
 # S1.8: configuration V3b of the cross-ratio family (`v = 3`, `ρ∂₇Q⁴, ρ∂₇(Q⁴+Q⁵) ≠ 0`; lane L25, O2F-86n)
@@ -13,6 +15,8 @@ Configuration (`scripts/cas/o2-conjS1/s18/tops_config.py 3 Q4,Q4+Q5`): `x₁ = x
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

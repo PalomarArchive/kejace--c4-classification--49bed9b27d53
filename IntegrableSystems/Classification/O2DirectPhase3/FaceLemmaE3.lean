@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaE7
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaE7
 
 /-!
 # O2 Direct-Proof Phase 3 — `FaceLemmaE3`: the E3 step (Lemma 7 of draft 1)
@@ -21,6 +23,8 @@ substitution, and evaluating at further free coordinates shows `Δ_{4s}(A) = 0` 
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceLemmaAux
 

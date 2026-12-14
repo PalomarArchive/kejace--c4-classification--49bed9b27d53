@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
-import IntegrableSystems.Classification.CubeTypeSymmetry
+module
+
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+public import IntegrableSystems.Classification.CubeTypeSymmetry
 
 /-!
 # Value twists by local sign characters
@@ -26,6 +28,8 @@ Scope: the exclusions are over `ℚ`, witnessed by the two named equations. Noth
 about twists of a `(+++)` equation of one parity, about non-character sign vectors, or about
 characteristic `2`. This is not an O2 classification and not a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

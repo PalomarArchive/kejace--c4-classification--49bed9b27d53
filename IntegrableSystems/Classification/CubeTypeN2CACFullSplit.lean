@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeN2CACLeaves
-import IntegrableSystems.Classification.CubeTypeN2CACX2
-import IntegrableSystems.Classification.CubeTypeN2CACDiffLeaves
-import IntegrableSystems.Classification.CubeTypeN2CACT1Placement
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
-import IntegrableSystems.Classification.CubeTypeN2CACCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACLeaves
+public import IntegrableSystems.Classification.CubeTypeN2CACX2
+public import IntegrableSystems.Classification.CubeTypeN2CACDiffLeaves
+public import IntegrableSystems.Classification.CubeTypeN2CACT1Placement
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+public import IntegrableSystems.Classification.CubeTypeN2CACCover
 
 /-!
 # S3.N2-CAC (f): fully split slices — the B-pattern leaf and placements
@@ -31,6 +33,8 @@ Scope: one explicit leaf family, placement lemmas, the case-I leaves of the full
 coefficient form, the coefficient forms and (M); the fully split assembly
 `cacLeaf_of_fullSplit` is NOT proved here. Not a CAC, N2 or O2 classification; not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

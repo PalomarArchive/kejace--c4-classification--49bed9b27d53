@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivFam
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivFam
 
 /-!
 # Proposition 86.11, GA step for `v = 1, 3`: the hyperplane `{x₁ = x₄}` (O2F-86r)
@@ -14,6 +16,8 @@ x₂₃, x₂₄, x₁₄, x₃₄)` the engine gives `N(X₀, X₅) ∣ a` (`dv
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

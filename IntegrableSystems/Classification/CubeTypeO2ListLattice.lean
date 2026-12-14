@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ListPoleRich
-import IntegrableSystems.Classification.CubeTypeLatticeStep
-import IntegrableSystems.Classification.CubeTypeU0PtEquiv
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListPoleRich
+public import IntegrableSystems.Classification.CubeTypeLatticeStep
+public import IntegrableSystems.Classification.CubeTypeU0PtEquiv
 
 /-!
 # Lattice steps preserve pole-richness; `BKP_μ` and `sBKP_c`
@@ -17,6 +19,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §12.
 
 Not claimed: Miwa_r, linear, edge quadrics, affine rules, `sBKP^γ` as polynomials, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListLattice
 

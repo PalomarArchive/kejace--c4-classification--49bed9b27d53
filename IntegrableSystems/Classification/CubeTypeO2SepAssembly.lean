@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2GuardPoleEdge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2GuardPoleEdge
 
 /-!
 # Separation inputs for the whole O2 list, and the main theorems with them discharged
@@ -24,6 +26,8 @@ forms are `O2GuardPoleSquare.separationInputs_o2List'` and `O2GuardPoleSquare.o2
 
 Not claimed: the completeness inputs (Conjecture L), O2-pt separation, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepAssembly
 

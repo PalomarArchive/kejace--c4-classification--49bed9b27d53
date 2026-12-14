@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
 
 /-!
 # S3.N2-CAC (f), node T1: a constant top slice (Lemma G)
@@ -27,6 +29,8 @@ off-diagonal slice here) and `not_single_consistent_of_dSplit_inf` (top root at 
 multi-affine, irreducible, in all four variables, with a consistent single system and
 `l₀ l₃ - l₁ l₂ ≠ 0`. Not a CAC, N2 or O2 classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

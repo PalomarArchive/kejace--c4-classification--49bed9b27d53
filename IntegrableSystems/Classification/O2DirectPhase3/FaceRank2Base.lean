@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
 
 /-!
 # Phase 3 (`FaceRank2Base`): Face-Flattening Rank `≤ 2` and Constant-Möbius Coupling
@@ -23,6 +25,8 @@ Proves:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

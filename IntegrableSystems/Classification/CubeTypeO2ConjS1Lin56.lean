@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin
-import Mathlib.RingTheory.MvPolynomial.Ideal
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin
+public import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-!
 # S1 sub-case (B): linear lower rules, Lemma 56.3 (O2F-80)
@@ -23,6 +25,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §56. Statement `Lemma56_3` is in
 
 Not claimed: Lemma 56.2 (not stated), `Lemma56_5Mob`, `Thm56_6`, `Thm63_1`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Family
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Family
 
 /-!
 # Theorem 5 (a), (b): kernel certificates for first jets with symbolic coefficients
@@ -26,6 +28,8 @@ cases (a), (b) the first jet is `L_{p,q,r}` with `p, q, r` free. Here:
 
 Scope: infrastructure; no case of Theorem 5 is proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Param
 

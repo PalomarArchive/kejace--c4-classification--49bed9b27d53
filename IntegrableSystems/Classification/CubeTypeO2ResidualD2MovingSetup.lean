@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualFrame
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectBridge
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegUnconditional
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualFrame
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectBridge
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegUnconditional
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Setup for Nonconstant-Exit D2 Exclusion (`docs/conjectures/o2-rds-astra.md` §§9, 13–18)
@@ -40,6 +42,8 @@ consequence (`Corollary 18.4`):
      where `κ ≠ 0`, `M ≠ 0`, and `M.degreeOf 2 = 0` (covering both `M(x,p) = λ(p - Y(x))` and
      `M(x,p) = λ S₀(x) S₀(p)`, including when `M` becomes a nonzero constant, as in Lemma 18.2).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
-import Mathlib.Algebra.DualNumber
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # Transverse-pivot obstruction (Lemma 19.1) and upstream D1 jet reductions (§§19–21, 23)
@@ -38,6 +40,8 @@ theorems used in §§20.1–20.4, §§21.1–21.3, and §23.1:
    For `G = κ(1, -1, 1; 0, 0, 0)` (`κ ≠ 0`), any linear form `P` on `H` with zero left and right
    coefficient sums whose four upper pullbacks are pairwise proportional must vanish identically.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

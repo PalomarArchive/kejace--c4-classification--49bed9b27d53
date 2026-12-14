@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LA
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LB
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LA
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LB
 
 /-!
 # S1.6, case (L): the nine equations at a point (O2F-81, lane L50)
@@ -15,6 +17,8 @@ with all six pair equations (`PairConsAll`).
 * **`pointS`** (`c_v = 0`, `c_s ≠ 0`): outside the pointwise classes `ε′₀ = 0` (faces 1, 2 regular by
   `sing_s4`, `sing_s5`, `sing_s6`, then Lemma 56.2).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

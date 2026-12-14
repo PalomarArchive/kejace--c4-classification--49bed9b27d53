@@ -1,10 +1,12 @@
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Finite Orbit Certificate for Lemma 15.1 (`docs/conjectures/o2-rds-astra.md` §15.1)
@@ -25,6 +27,8 @@ four explicit linear combinations of at most 9 orbit equations each force `∑ m
 3. Line `w = u` (`v = 1 - 2u`, `3u ≠ 1`): 5 orbit equations (4 length-1 + `T_0(T_0(e_0))`).
 4. Point `u = w = v = 1/3`: 6 orbit equations (including `T_2(T_1(T_0(e_0)))`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Moving
 

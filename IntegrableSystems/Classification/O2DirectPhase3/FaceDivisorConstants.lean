@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMoving
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMoving
 
 /-!
 # Differential constants on a first-face divisor
@@ -12,6 +14,8 @@ The Jacobian contradiction in Lemma 8 of the reviewed round
 derivation fixing the four raw entries of `u₄` kills its slot-4 lower root.
 This does not yet identify the common field of differential constants.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

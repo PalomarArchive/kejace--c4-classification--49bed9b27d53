@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidBase
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidBase
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
 
 /-!
 # Upper coefficients and rational gradients
@@ -12,6 +14,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
 These identities keep the polynomial upper coefficients visible when the
 two-path relations are used at a coordinate slice (§10.3 and §10.6).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotUpperCoefficients
 

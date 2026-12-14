@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollReversalAssembly
-import IntegrableSystems.Classification.BollEvenWitness
+module
+
+public import IntegrableSystems.Classification.BollReversalAssembly
+public import IntegrableSystems.Classification.BollEvenWitness
 
 /-!
 # S3.N2-CAC (ii), Boll Lemma 3.6 assembled: tetrahedron property under four conditions
@@ -19,6 +21,8 @@ reversed ones are not derived from the forward ones, and the four may be jointly
 for consistent `single q` (no example is known), so the theorem may be vacuous. This is not an
 N2, O2 or CAC classification result, and BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

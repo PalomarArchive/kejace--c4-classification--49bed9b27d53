@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotBinomial
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotBinomial
 
 /-!
 # Pulling back the binomial coordinate ratio
@@ -12,6 +14,8 @@ numerator and one denominator factor in each coordinate under a common
 Mobius map. This supplies the original-frame E2 certificate for a binomial
 frame, as required in dossier §10.6.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.SplitDetCoordinateMobius
 

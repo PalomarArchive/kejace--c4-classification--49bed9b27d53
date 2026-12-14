@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeMixedContentCover
-import IntegrableSystems.Classification.BollPrimitive
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedContentCover
+public import IntegrableSystems.Classification.BollPrimitive
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
 
 /-!
 # The explicit content guard of square and vertex kernels, any degree
@@ -19,6 +21,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §3.
 
 Not claimed: the Möbius-edge guard, anything modulo the declared relation, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedSquareGuard
 

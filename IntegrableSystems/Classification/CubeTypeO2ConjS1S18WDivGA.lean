@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivAlg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDivAlg
 
 /-!
 # Proposition 86.11, GA step: the comparison engine (O2F-86r)
@@ -18,6 +20,8 @@ pivot of cube `i` to vanish (`cross_sep`); then its constant term vanishes too.
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

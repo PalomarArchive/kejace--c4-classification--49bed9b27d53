@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
 
 /-!
 # The normalized multiplicative determinant frame
@@ -11,6 +13,8 @@ In the common frame with roots `0, ∞`, the three high-slot determinants
 are scalar multiples of the products of their six remaining coordinates.
 The actual determinant equations imply opposite-corner support (§10.6).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeFrame
 

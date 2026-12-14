@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Squares
-import IntegrableSystems.Classification.MultiaffineInterpolation
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Squares
+public import IntegrableSystems.Classification.MultiaffineInterpolation
 
 /-!
 # Boll's face systems: setting, the single-equation bridge and a descent counterexample
@@ -33,6 +35,8 @@ Blueprint chapter `Classification_BollSystems`.
 Scope: setting, bridge and a counterexample to descent. No Boll list is transcribed and no quad
 equation is classified; N2-CAC, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

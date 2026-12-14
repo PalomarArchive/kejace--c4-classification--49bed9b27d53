@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondForm
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondForm
 
 /-!
 # S1.8, second pair, Möbius exit: the cross polynomial as homogenized tops (O2F-86d infra)
@@ -19,6 +21,8 @@ written exactly through homogenized upper values on the upper faces:
 
 Not claimed: `SecondPairMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Pair
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18RMob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Pair
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18RMob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
 
 /-!
 # S1.8: case (L) with `g′ ≡ 0` gives `K′ = 0` (lane L32; Propositions 86.5, 86.8, 87.2 Step 1)
@@ -30,6 +32,8 @@ and 87.2 Step 1 (Möbius exit, `{1,2,3,4}`), proved at the rule from `UpNF` (O2F
 Only open input: `UpNF` (O2F-83e; only its second half, the `X₇`-slope `aForm` of the upper 3-jet, is used beyond
 `LowNF`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

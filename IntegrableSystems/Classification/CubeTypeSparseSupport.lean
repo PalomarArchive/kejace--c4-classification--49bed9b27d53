@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeCrossInitialArithmetic
+module
+
+public import IntegrableSystems.Classification.CubeTypeCrossInitialArithmetic
 
 /-!
 # Restriction of sparse equations to coefficient supports
@@ -9,6 +11,8 @@ and permits repeated vertex supports. Erasing one coefficient preserves the
 explicit outside-zero invariant. These are certificate transport lemmas, not
 a classification or an assertion that any sparse equation agrees generically.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CubicFamilies
 

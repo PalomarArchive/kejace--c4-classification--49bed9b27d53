@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2W2Mob
-import IntegrableSystems.Classification.CubeTypeO2W2Linear
-import IntegrableSystems.Classification.CubeTypeO2CommonMob
-import IntegrableSystems.Classification.CubeTypeO2ConjS2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2W2Mob
+public import IntegrableSystems.Classification.CubeTypeO2W2Linear
+public import IntegrableSystems.Classification.CubeTypeO2CommonMob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2
 
 /-!
 # Case Σ with a constant exit (Corollary 110.4; ticket O2F-48)
@@ -17,6 +19,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS2
 
 Scope: conditional on `Thm1102`, `Thm1103`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

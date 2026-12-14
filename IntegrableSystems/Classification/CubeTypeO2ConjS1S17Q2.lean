@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
 
 /-!
 # S1.7, case (L), `c_s ≡ 0`: `Thm64L1Reg` (O2F-82, lane L52)
@@ -25,6 +27,8 @@ Lemma 64.1, Theorem 64.5 (L), the part `c_s ≡ 0`).
 The case split is on polynomials: `ZcPoly R E v` (both `hqLo` at `e_v + e₄`, `e_v + e₅` are zero, i.e.
 `c_v ≡ 0`), `E.ZUp 4`, `E.ZUp 6` (not both, since `λ ≢ 0` on the upper points).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

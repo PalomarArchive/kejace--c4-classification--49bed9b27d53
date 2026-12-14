@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticTwo
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootPermute
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticReduction
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticTwo
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootPermute
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticReduction
 
 /-!
 # Closure of the diagonal-root algebra
@@ -13,6 +15,8 @@ The argument uses gcd normalization, the constant and affine cases, and the
 quadratic two-surface argument. Slot permutations and an explicit reversed
 Möbius root cover all three locations of a quadratic root.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootClosure
 

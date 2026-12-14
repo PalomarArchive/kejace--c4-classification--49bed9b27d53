@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.MultiaffineInterpolation
-import IntegrableSystems.Classification.CubeTypeCertificates
-import IntegrableSystems.Classification.SchwarzianBKP.Consistency
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.Algebra.CharZero.Infinite
+module
+
+public import IntegrableSystems.Classification.MultiaffineInterpolation
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import IntegrableSystems.Classification.SchwarzianBKP.Consistency
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.Algebra.CharZero.Infinite
 
 /-!
 # Symmetry classes of multi-affine cube equations (Tsarev–Wolf, Theorem 1, `n = 3`)
@@ -39,6 +41,8 @@ Scope: the dimensions of the signed coefficient spaces (Tsarev–Wolf, Table 1, 
 Not Theorem 2 for `(−++)` or `(+++)`, not the `SL₂` column, and nothing here is a
 statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.Symmetry
 

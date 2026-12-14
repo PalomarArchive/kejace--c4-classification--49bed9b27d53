@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousCubicMobClasses
-import IntegrableSystems.Classification.CubeTypeHomogeneousSexticMobClasses
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousCubicMobClasses
+public import IntegrableSystems.Classification.CubeTypeHomogeneousSexticMobClasses
 
 /-!
 # Separating the homogeneous face-cubic class from Miwa, edge and sextics
@@ -19,6 +21,8 @@ face-quadratic and septic classes, the full-support cubic gap, the full quartic
 classification, O2 and BHCC are not settled here. No invariance of degree,
 raw variable support or generic agreement under arbitrary Möbius maps is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open MvPolynomial

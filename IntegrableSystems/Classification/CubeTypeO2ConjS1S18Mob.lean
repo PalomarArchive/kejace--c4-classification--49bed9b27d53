@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobPatA
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobPatB
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobPatA
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobPatB
 
 /-!
 # S1.8, O2F-86d `SecondPairMob`: assembly from the zero patterns
@@ -24,6 +26,8 @@ The lower zero pattern `(Z⁽¹⁾, Z⁽²⁾)` of `λ` is decided by `λ₁, λ
 The generated parts come from `scripts/cas/o2-conjS1/s18/sp2mob/` (`genmobcfg.py`, `genmobpat.py`,
 `genmobdep.py`, `genmobasm.py`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

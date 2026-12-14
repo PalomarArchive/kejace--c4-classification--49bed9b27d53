@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Symmetry
-import IntegrableSystems.Classification.CubeTypeTwistCharacters
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Symmetry
+public import IntegrableSystems.Classification.CubeTypeTwistCharacters
 
 /-!
 # Direction-dependent face systems: candidate predicates for S3.N3
@@ -29,6 +31,8 @@ Scope: forward test on the 4-cube for direction-dependent face systems; every pr
 candidate definition, not the project's chosen definition. No classification of any variant,
 not O2-F, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

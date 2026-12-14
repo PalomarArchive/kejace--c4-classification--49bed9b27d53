@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN1Class
+module
+
+public import IntegrableSystems.Classification.CubeTypeN1Class
 
 /-!
 # Quadratic members of N1: the edge-sum combinations `τ ± D₁₃`
@@ -18,6 +20,8 @@ Vertices of the 3-cube in weight order `0 = ∅, 1, 2, 3, 12, 13, 23, 123`; `n1L
 Scope: explicit members only. Nothing here classifies the quadratic slice of N1, the class N1,
 the stratum `U₀`, N2 or O2, and nothing here is a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

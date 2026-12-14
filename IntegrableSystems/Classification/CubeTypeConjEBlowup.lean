@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeConjELemmaB
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.Polynomial.Inductions
+module
+
+public import IntegrableSystems.Classification.CubeTypeConjELemmaB
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.Polynomial.Inductions
 
 /-!
 # Conjecture E, Lemma C: the blow-up lemma, first-Taylor-coefficient form
@@ -35,6 +37,8 @@ may move all eleven coordinates, not only the seven of cube `ℓ`.
 
 Scope: Lemma C only. Nothing here is a classification, O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

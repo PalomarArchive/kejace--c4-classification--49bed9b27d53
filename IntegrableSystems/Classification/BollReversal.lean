@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.BollSystemClear
+module
+
+public import IntegrableSystems.Classification.BollSystemClear
 
 /-!
 # S3.N2-CAC (ii), even half: cube reversal of a single quad
@@ -32,6 +34,8 @@ or nondegenerate quads. The bridge is conditional on the stated density hypothes
 nondegeneracy condition (e.g. the BollLemma36 `NondegIn` hypotheses) implies it is open. Not an
 N2, O2 or CAC classification result; BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

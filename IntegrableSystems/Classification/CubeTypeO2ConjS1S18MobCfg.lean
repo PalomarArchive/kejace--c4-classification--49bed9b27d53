@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobForm
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobForm
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
 
 /-!
 # S1.8, second pair, Möbius exit: the three-infinite configurations (O2F-86d)
@@ -13,6 +15,8 @@ three upper faces through the finite lower face `F` the homogenized upper values
 for `F` in slot `4, 5, 6` (`X₃` the face's fourth coordinate). The pair identities give equations that
 are affine in `Kd` with a `p₂` term (`spmcfgF_fg`); `spmcfgF_A0`: the slope of face `0` is nonzero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

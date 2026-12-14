@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqMono
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqMono
 
 /-!
 # The square kernel with cubic content and its inversion partner
@@ -26,6 +28,8 @@ Scope: one kind of the reducible quartic list (square kernel × cubic content on
 square, and its common inversion partner), characteristic zero where stated. Not a
 classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqLinCub
 

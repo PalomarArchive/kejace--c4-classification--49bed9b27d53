@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
 
 /-!
 # S3.N2-CAC (c), (e): explicit leaves of the split-slice case tree
@@ -17,6 +19,8 @@ equations in the parameters.
 Scope: each theorem concerns its displayed family only; the case analyses that lead to these
 families are not formalized. Not a CAC, N2 or O2 classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

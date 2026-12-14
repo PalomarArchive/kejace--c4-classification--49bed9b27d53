@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACMobius
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACMobius
 
 /-!
 # The terminal step of the `d`-split slice (T1)
@@ -21,6 +23,8 @@ Scope: the terminal situation of T1 only (hypothesis `hQ`); the T1 branch analys
 is not formalized, and nothing here excludes T1 in general. Not a CAC classification (no N2, O2
 or CAC result); BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

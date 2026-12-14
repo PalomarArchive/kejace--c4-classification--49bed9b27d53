@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2SquareInv
-import IntegrableSystems.Classification.CubeTypeN2EdgeDecl
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SquareInv
+public import IntegrableSystems.Classification.CubeTypeN2EdgeDecl
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
 
 /-!
 # Outer square strata: the admitted checkerboard twist
@@ -23,6 +25,8 @@ Scope: forward invariance of `sqInvCube` up to the involution `twistJ` only, on 
 square leaves. No completeness, no classification, not the middle square `u = 2`, not the content
 `A`, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

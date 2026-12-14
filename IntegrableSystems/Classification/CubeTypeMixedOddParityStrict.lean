@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexQuotient
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexQuotient
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!
 # A strict parity orbit that contains no homogeneous declared representative
@@ -8,6 +10,8 @@ The three shifted odd lower slots and the top vertex have a parity-wise projecti
 normalization to `X 7`. The original declared relation is strictly smaller: a common-orbit
 barrier and three distinct roots obstruct every homogeneous declared target.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedOddParityStrict
 

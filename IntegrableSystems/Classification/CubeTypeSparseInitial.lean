@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
-import IntegrableSystems.Classification.CubeTypeLowestCoefficient
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
+public import IntegrableSystems.Classification.CubeTypeLowestCoefficient
 
 /-!
 # Lowest-coefficient rules for sparse cube forms
@@ -8,6 +10,8 @@ The finite coefficient list is unrestricted. A unique minimum among the integer
 term weights supplies a coefficient identity, without assuming that any leading
 coefficient is nonzero. This is certificate infrastructure, not a classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CubicFamilies
 

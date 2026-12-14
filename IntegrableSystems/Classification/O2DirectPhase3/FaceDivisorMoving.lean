@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
 
 /-!
 # The moving-entry equation on a first-face divisor
@@ -15,6 +17,8 @@ The second upper slope is an explicit hypothesis here. The exceptional branches
 where its whole coefficient vector vanishes are not discarded. No face-type
 closure or excluded O2 classification result is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleConstants
+module
 
-import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleConstants
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
 
 /-!
 # The actual middle private pair over its coefficient field
@@ -14,6 +16,8 @@ retained pair raw3,6 is algebraically independent over this field, and
 the actual lower2 root is a rational function of that pair over it.
 No first-face field, divisor parametrization, or nonzero slope is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor.Context
 

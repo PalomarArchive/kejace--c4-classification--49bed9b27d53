@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermCoordinates
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermPaths
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermCoordinates
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermPaths
 
 /-!
 # The literal C two-cycle four-path identity
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.TwoTermPaths
 The lower124/134 and upper2/3 equations give the coefficient cross.
 Generic agreement is used only on the original ordered cube tuples.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleTwoTermPaths
 noncomputable section

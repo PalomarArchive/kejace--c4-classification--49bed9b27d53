@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2SBKP
-import IntegrableSystems.Classification.O2Direct.MobiusOneForm
-import IntegrableSystems.Classification.CubeTypeConjEBlowup
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2SBKP
+public import IntegrableSystems.Classification.O2Direct.MobiusOneForm
+public import IntegrableSystems.Classification.CubeTypeConjEBlowup
 
 /-!
 # O2-PAR2 Case 3 Completion (`ParityRank2SBKPFinish`)
@@ -19,6 +21,8 @@ Zero-Singular, purely algebraic completion of Theorem 4.1 (`IsPivotRank3 d → P
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0BaseSlope
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0BaseSlope
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # Pole evaluation of the cross polynomials
@@ -21,6 +23,8 @@ cleared upper polynomials become `-B_ℓ` times differences of the upper-face fu
 
 Scope: identities only. Nothing here classifies `U₀`, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

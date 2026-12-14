@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBase
 
 /-!
 # Phase 3 (`W2BlowupCaseJ`): Zero-Singular Classification of the 16-Dimensional Case-J Space
@@ -27,6 +29,8 @@ satisfies `ParityRankLE2 P` (and hence `IrrClass P` via `O2Direct.irrClass_of_pa
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

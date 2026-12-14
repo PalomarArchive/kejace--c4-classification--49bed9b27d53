@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Residual
-import IntegrableSystems.Classification.CubeTypeO2RootCalc
-import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Residual
+public import IntegrableSystems.Classification.CubeTypeO2RootCalc
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
 
 /-!
 # Theorem 84.1 (`R84`): a non-split level polynomial gives `LevelReg`
@@ -25,6 +27,8 @@ datum, the pair tower vanishes (`O2PairTower.pairTower_level`), so the lower and
 
 Proved here: `r84 : O2Residual.R84 (K := K)` over any characteristic-zero field `K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualR84
 

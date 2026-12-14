@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot2
-import IntegrableSystems.Classification.O2Direct.ParityRank2Sep
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot2
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Sep
 
 /-!
 # O2-PAR2 Case 0 Base (`r₁ = 3`): Reversal Invariance & Alternating Normal Forms
@@ -21,6 +23,8 @@ Purely algebraic foundation (ZERO Singular, ZERO ODEs, ZERO `log`/`exp`) for Cas
    - When `q = X`: after a `GL₂` pencil change, `(A, B)` has form `(A3)`
      (`A = (a₀ X₀ + b₀) X₄ X₆`, `B = (c₀ X₀ + d₀) X₅`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

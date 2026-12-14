@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEndpoint
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEndpoint
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphSupport
 
 /-!
 # Univariate private map on the original middle endpoint
@@ -12,6 +14,8 @@ The derivative D4 of the original cube contracts to the second private
 input. Its vanishing removes that input from both members of any reduced
 separately affine pair representing the actual root.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 open Function Finset MvPolynomial O2Direct O2DirectPhase2 FaceLemmaAux DiagTypeAux

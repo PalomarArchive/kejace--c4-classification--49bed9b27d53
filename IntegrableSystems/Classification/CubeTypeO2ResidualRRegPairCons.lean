@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPair
 
 /-!
 # Formal pair consistency, first deviation, and compatibility (`CubeTypeO2ResidualRRegPairCons`)
@@ -17,6 +19,8 @@ Paper: `docs/conjectures/o2-jet-tower.md` §90 (Lemmas 90.1, 90.3 (1)–(3)).
   `solvedPS P - solvedPS P|_F` has degree `≤ 1` in every `v ∉ F` and degree `≤ 2` in every `v ∈ F`;
   for `F = ∅`, the lowest nonzero component of `solvedPS P` is multiaffine.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

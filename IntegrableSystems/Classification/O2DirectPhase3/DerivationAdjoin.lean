@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagTypeAlg
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagTypeAlg
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 
 /-!
 # Jacobian arguments over an explicitly generated coefficient field
@@ -13,6 +15,8 @@ A derivation that kills a set kills its generated intermediate field.
 It can therefore be regarded as a derivation over that field, so the
 existing triangular Jacobian criterion proves relative independence.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DerivationAdjoin
 

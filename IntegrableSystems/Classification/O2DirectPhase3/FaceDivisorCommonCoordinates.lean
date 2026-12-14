@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorComparisonField
-import IntegrableSystems.Classification.O2DirectPhase3.RationalCopySeparationEval
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorComparisonField
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalCopySeparationEval
 
 /-!
 # Separating the actual upper-cube private coordinates
@@ -14,6 +16,8 @@ rational expression with common-coordinate coefficients have value in
 K(x34,y234). Constructing that expression from the actual cube polynomial,
 including removal of its fifth slot, remains an explicit further step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

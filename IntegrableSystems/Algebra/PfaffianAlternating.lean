@@ -1,6 +1,8 @@
-import IntegrableSystems.Algebra.PfaffianDerivation
-import Mathlib.GroupTheory.Perm.Sign
-import Mathlib.Data.Fin.Parity
+module
+
+public import IntegrableSystems.Algebra.PfaffianDerivation
+public import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.Data.Fin.Parity
 
 /-!
 # Alternation of recursive Pfaffians
@@ -13,6 +15,8 @@ Signed deletion pairs the two removal orders directly, so repeated-label vanishi
 does not cancel a factor of two. Adjacent swaps are proved from the recursion and
 then extended to arbitrary permutations using mathlib's finite permutation generators.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Pfaffian
 

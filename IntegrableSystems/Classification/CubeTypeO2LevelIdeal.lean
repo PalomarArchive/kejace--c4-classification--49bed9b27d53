@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2MainConditional
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2MainConditional
 
 /-!
 # The level ideal, and Theorem 13 of the jet tower
@@ -23,6 +25,8 @@ of an ideal by one (`pderiv_mem_pow`).
 Not claimed: uniqueness of the normal form (the 64-dimensionality of `W₂`), Theorem 13 (3),
 Conjecture S, O2.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

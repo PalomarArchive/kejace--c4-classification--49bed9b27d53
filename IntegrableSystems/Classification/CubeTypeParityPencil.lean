@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedFactor
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedFactor
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
 
 /-!
 # Parity pencils: the two-pencil Rayleigh identity and parity rank at most two
@@ -34,6 +36,8 @@ are `{0, 4, 5, 6}`, the odd slots `{1, 2, 3, 7}`.
 Not claimed: any classification of the parity-rank-2 family, the parity flattening matrix and
 its rank under general maps, Conjecture S, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ParityPencil
 

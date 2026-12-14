@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateDiscriminant
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticProportional
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateDiscriminant
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticProportional
 
 /-!
 # Wronskian algebra for the reviewed mixed-case exclusion
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticProportio
 Implementation of the private-fibre computation in dossier §10.5(a).
 A Wronskian in another coordinate preserves the two input linear factors.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMixedSupport
 

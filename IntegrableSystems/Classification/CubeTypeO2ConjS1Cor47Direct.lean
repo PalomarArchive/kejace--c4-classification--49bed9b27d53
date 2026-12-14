@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUR
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUR
 
 /-!
 # S1: Direct Proof of Corollary 47.4 (`cor47_4_direct`) and Theorem 57.U (`thm57U_direct`)
@@ -30,6 +32,8 @@ zero hypothesis needed for `cor47_4_direct`, and no split between `det κ ≠ 0`
 * `thm57U_direct [CharZero K] : Thm57U (K := K)` — drop-in replacement for
   `CubeTypeO2ConjS1Cor47RankOne.thm57U` consumed by `CubeTypeO2ConjSProof.lean`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

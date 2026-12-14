@@ -1,12 +1,14 @@
-import Mathlib.Algebra.Divisibility.Units
-import Mathlib.RingTheory.Flat.EquationalCriterion
-import Mathlib.RingTheory.Flat.Stability
-import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
-import Mathlib.RingTheory.MvPowerSeries.Equiv
-import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.RingTheory.RingHom.Flat
-import Mathlib.RingTheory.TensorProduct.MvPolynomial
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.Divisibility.Units
+public import Mathlib.RingTheory.Flat.EquationalCriterion
+public import Mathlib.RingTheory.Flat.Stability
+public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
+public import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.RingTheory.RingHom.Flat
+public import Mathlib.RingTheory.TensorProduct.MvPolynomial
+public import Mathlib.Tactic
 
 /-!
 # Flat base change for the R-ds pivot-divisibility argument
@@ -17,6 +19,8 @@ does not require the pivot to remain prime, irreducible, or square-free after co
 
 The submersivity and flatness of the particular cube input maps are separate obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualFlat
 

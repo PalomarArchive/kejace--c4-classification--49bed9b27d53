@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeSparseSupport
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import Mathlib.Algebra.MvPolynomial.Division
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import IntegrableSystems.Classification.CubeTypeSparseSupport
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import Mathlib.Algebra.MvPolynomial.Division
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Polynomial consequences of a sparse support obstruction
@@ -12,6 +14,8 @@ two, a coefficient support that omits a vertex or has a common vertex cannot
 give an irreducible polynomial with all eight variables. This elementary bridge
 does not assume generic agreement. Repeated monomial supports are allowed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

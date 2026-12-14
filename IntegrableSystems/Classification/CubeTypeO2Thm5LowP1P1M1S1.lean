@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Family
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Family
 
 /-!
 # Generated data: low-order point-jet chain `P1P1M1S1` at `L_{1,1,-1}`, order 1
@@ -8,6 +10,8 @@ e879b863e487b35e); do not edit by hand. The family is `famOf cZ tbl` (the parts 
 solved by the earlier stages are substituted); each point check recomputes the order-1 point jets in the kernel, and the chain derives the facts `tblOut` and the
 named low relations (`O2Thm5Family.stage_facts`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Low.P1P1M1S1
 

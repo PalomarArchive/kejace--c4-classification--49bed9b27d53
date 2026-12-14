@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseC
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseD
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseC
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseD
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
 
 /-!
 # Theorem 5: the sign characters done; `thm5` from cases (a), (b)
@@ -12,6 +14,8 @@ Notes `docs/conjectures/o2-thm5-lean.md` §6.
 (c), (d), (e) are proved (`thm5CaseC`, `thm5CaseD`, `thm5CaseE`). Not claimed: cases (a), (b),
 O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5CDE
 

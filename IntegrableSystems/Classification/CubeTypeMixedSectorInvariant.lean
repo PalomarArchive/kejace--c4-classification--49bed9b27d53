@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeMixedTwistedOrbit
-import IntegrableSystems.Classification.CubeTypeHomRedFactor
-import IntegrableSystems.Classification.CubeTypeMixedContentGuard
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedTwistedOrbit
+public import IntegrableSystems.Classification.CubeTypeHomRedFactor
+public import IntegrableSystems.Classification.CubeTypeMixedContentGuard
 
 /-!
 # The irreducible full-support sector is a declared invariant, any degree
@@ -18,6 +20,8 @@ part).
 
 Not claimed: separation inside either sector, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedSectorInvariant
 

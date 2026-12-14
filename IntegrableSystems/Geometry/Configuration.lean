@@ -1,4 +1,6 @@
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Mathlib.Logic.Equiv.Basic
 
 /-!
 # Fields and parameters on indexed stencils
@@ -7,6 +9,8 @@ The index type records the sites of a stencil. A site can be a vertex, edge, fac
 or a named coordinate role. Incidence and prescribed-site information belong to a
 completion problem, rather than to the field assignment itself.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems
 

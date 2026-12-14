@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMixedSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMixedSupport
 
 /-!
 # Exclusion of mixed high-pair types
@@ -11,6 +13,8 @@ The reviewed Proposition 10.5(a) follows directly from the first Y identity
 and the private-fibre Wronskian calculation. We also record the constant-ratio
 consequence of all three Y identities in the all-additive case (§10.5(b)).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPairTypes
 

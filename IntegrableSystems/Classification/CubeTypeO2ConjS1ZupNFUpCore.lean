@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
 
 /-!
 # S1.8: the linear algebra of the upper 3-jet (O2F-83f, O2F-83g)
@@ -15,6 +17,8 @@ is `(X₇ − p₂X₃)·aForm μ p₁ J + u3Form p₁ p₂ μ J Kd` with `J = (
 (`scripts/cas/o2-conjS1/s18/upnf2_check.py`, `upnf2_cert.py`, `upnf2_gen.py`; the solution space of these relations has dimension 8, the free
 parameters being `J` and `Kd`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
 
 /-!
 # S1.6, Proposition 63.2 (`Prop63_2Sing`, lane L58/L59)
@@ -23,6 +25,8 @@ Proves **`prop63_2Sing`** (`Prop63_2Sing`):
      kills `ψ′(a₂) = 0` from `(up-1, up-3)` (`diff2` in `t`), contradicting `∂₁e ≢ 0`.
 * Mirror classes `(3, 1234)` and `(34, 1234)` follow immediately via `σ₂ = Symmetry.gen 2`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

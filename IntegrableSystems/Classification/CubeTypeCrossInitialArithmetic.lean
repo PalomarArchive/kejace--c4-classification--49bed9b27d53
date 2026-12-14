@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeSparseInitialArithmetic
+module
+
+public import IntegrableSystems.Classification.CubeTypeSparseInitialArithmetic
 
 /-!
 # Finite expression certificates for cleared cube crosses
@@ -8,6 +10,8 @@ Polynomial interpretation agrees with the existing cleared-cross formulas,
 so executable initial arithmetic can produce necessary coefficient conditions.
 No leading coefficient is assumed nonzero, and no classification is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CubicFamilies
 

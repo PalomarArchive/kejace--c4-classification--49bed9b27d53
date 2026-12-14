@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeJetCertificate
-import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeJetCertificate
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelBridge
 
 /-!
 # Jet hierarchy: the jet criterion and certificate checkers
@@ -19,6 +21,8 @@ coefficients of a rule, and checks computer-algebra certificates against them.
 
 All results are aliases of existing theorems (jet tower §11).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.JetHierarchy
 

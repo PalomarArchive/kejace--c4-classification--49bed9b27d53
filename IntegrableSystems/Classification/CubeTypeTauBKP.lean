@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.MiwaCube
-import IntegrableSystems.Classification.CubeTypeConsistentOn
-import IntegrableSystems.Classification.CubeTypeCounterexample
+module
+
+public import IntegrableSystems.Classification.MiwaCube
+public import IntegrableSystems.Classification.CubeTypeConsistentOn
+public import IntegrableSystems.Classification.CubeTypeCounterexample
 
 /-!
 # The discrete BKP equation: generic agreement and four-dimensional consistency
@@ -30,6 +32,8 @@ coefficients on all eight faces, and one Schwarzian BKP packet family. No classi
 tetrahedron-type equations, solvability at other vertices or classification of the class N1
 is claimed. Not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

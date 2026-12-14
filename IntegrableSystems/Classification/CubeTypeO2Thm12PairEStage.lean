@@ -1,11 +1,13 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairEGauge
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairESub
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S1
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S3
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S4
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S5
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S6
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEGauge
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairESub
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S1
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S3
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S4
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S5
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1M1S6
 
 /-!
 # Theorem 10 (e): the stage chain `M1M1M1S1..S6` for pairs in the stage frame (ticket O2F-23)
@@ -21,6 +23,8 @@ pivots `G5PivE` normalised) the six stages give, with `c = cfOf2 Plo Pup`:
 
 Not claimed: the identification of the candidates (see `CubeTypeO2Thm12PairE`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairEStage
 

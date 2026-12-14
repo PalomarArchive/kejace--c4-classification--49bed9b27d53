@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotNormalized
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotNormalized
 
 /-!
 # The constant-coefficient one-slot escape
@@ -11,6 +13,8 @@ This module develops dossier §10.8, case `e = 0`, for the explicit family
 `A(X₀..X₃) (X₇ - c₄ X₄ - c₅ X₅ - c₆ X₆) + B(X₀..X₃)`.
 Its reduction from the general affine case remains separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotConstant
 

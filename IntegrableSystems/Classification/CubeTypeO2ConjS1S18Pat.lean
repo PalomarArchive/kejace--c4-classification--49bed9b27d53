@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Gen
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Gen
 
 /-!
 # S1.8: shared per-pattern machinery for the pair-level Props (O2F-86a … 86d)
@@ -19,6 +21,8 @@ Tools for `FirstPairConst`, `FirstPairMob` (O2F-86a/b, lane L17) and `SecondPair
 
 Not claimed: any of the Props 86a–86d.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

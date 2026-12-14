@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairParam
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairParam
 
 /-!
 # Theorem 9: combined generators for pair kernel certificates
@@ -10,6 +12,8 @@ generators by its polynomial cofactors.
 
 Not claimed: any kernel computation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairComb
 

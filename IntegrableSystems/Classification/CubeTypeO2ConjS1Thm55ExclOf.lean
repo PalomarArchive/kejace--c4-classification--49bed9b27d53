@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassScale
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassScale
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
 
 /-!
 # `Thm55Excl` from the eight class representatives (O2F-84)
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
 two blocks `(λ₁, λ₂, λ₃)`, `(λ₄, λ₅, λ₆)` of `λ`, `λ′` (each has zero sum); in these classes each block is
 zero or has exactly one zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

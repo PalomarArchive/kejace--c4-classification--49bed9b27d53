@@ -1,4 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousFaceRank
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousFaceRank
+
 /-!
 # Homogeneous face pairings are separate from Miwa and edge forms
 
@@ -12,6 +15,8 @@ Together with the existing Miwa/edge separation, this distinguishes the
 three families in HomQuadNF. It does not classify parameters within Miwa or
 edge families, separate declared face placements, or complete O2/BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open MvPolynomial

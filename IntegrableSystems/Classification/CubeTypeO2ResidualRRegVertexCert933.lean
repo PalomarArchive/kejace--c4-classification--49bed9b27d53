@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
 
 /-!
 # Purely Algebraic Proof of Proposition 93.3 (`Prop933`)
@@ -20,6 +22,8 @@ without any external CAS certificates:
   `β = p (X₁ - X₂)(X₄ - X₅) + q (X₂ - X₃)(X₅ - X₆)` with `p = b 0 0, q = b 1 1 - b 0 0`,
   reduces to `q ≠ 0` via `rev7`, solves for `P = pderiv 6 γ`, and forces `P = 0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

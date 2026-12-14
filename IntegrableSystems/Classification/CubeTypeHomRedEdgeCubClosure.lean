@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedKindExceptional
-import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedKindExceptional
+public import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
 
 /-!
 # Homogeneous targets of the edge kernel with cubic content
@@ -8,6 +10,8 @@ Q18 family closure for homogeneous targets of arbitrary degree. The regular, str
 and exceptional content cases retain their existing coefficient orbits. These results concern
 declared equivalence; they do not assert the full reducible cover or O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeCubClosure
 

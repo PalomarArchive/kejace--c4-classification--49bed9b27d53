@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
 
 /-!
 # Solution Theory of the Edge-Quadric Family (`u0EdgeQuad a b c`)
@@ -21,6 +23,8 @@ covering both the generic branch `E(1, r, 0)` (`r ≠ 0`) and the exceptional br
 * **Explicit closed-form solution families** (zero-potential, exponential, polynomial, rational)
   for both `u0EdgeQuad 1 r 0` and `u0EdgeQuad 1 (-1) 1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

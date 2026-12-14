@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMinusPlusPlusClassification
-import IntegrableSystems.Classification.MiwaCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeMinusPlusPlusClassification
+public import IntegrableSystems.Classification.MiwaCube
 
 /-!
 # The class `(+++)`: cross-only exclusion of the homogeneous slices of degree 2, 3, 5, 6
@@ -30,6 +32,8 @@ zero-diagonal quartics only. HC4 for quartics with nonzero diagonal (the known s
 `F (∏ X + ∏ Y)` among them), the ends/root analysis, the `(+++)` cover, O2 and BHCC are open.
 No generic agreement is transported along any gauge.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

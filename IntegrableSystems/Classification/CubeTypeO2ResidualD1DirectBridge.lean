@@ -2,7 +2,9 @@
 Copyright (c) 2026. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionTaylor
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionTaylor
 
 /-!
 # O2 `(R-ds)` Direct Second-Jet Differential Bridge for Nonbinary D1
@@ -44,6 +46,8 @@ triviality at those seven points).
    - `d1NonbinaryExitExcluded_of_direct_certs`: discharges `D1NonbinaryExitExcluded K` from
      those four explicit, finite algebraic certificate hypotheses.
 -/
+
+@[expose] public section
 
 noncomputable section
 

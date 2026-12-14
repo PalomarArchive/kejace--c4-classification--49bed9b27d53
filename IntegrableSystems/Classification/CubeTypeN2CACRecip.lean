@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
 
 /-!
 # Irreducibility and full support under the reciprocal and common Möbius pullbacks
@@ -17,6 +19,8 @@ Blueprint chapter `Classification_CubeTypeN2CACRecip`.
 Scope: irreducibility/support transport only; no consistency statement, not a CAC, N2 or O2
 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

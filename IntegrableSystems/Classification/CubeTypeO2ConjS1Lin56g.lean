@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
 
 /-!
 # Lemma 56.3 with `γ ≠ 0` (O2F-80/81)
@@ -8,6 +10,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` Lemma 56.3. **`lemma56_3g`** (chara
 `γ ≠ 0`. The proof is that of `lemma56_3` (`CubeTypeO2ConjS1Lin56`, lane L16), whose `γ = eD(X₀)`
 is nonzero; only the last line differs.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

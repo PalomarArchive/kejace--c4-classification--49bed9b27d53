@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.Phase3Final
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaMain
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBSplit
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.Phase3Final
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaMain
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBSplit
 
 /-!
 # O2 Direct-Proof Phase 3 — the goal modulo the five Branch B Props only
@@ -25,6 +27,8 @@ algebra that is kernel-checked for invertible Möbius roots only.
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinLow
-import IntegrableSystems.Classification.CubeTypeHomRedDecl
-import IntegrableSystems.Classification.CubeTypeHomRedLinPull
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinLow
+public import IntegrableSystems.Classification.CubeTypeHomRedDecl
+public import IntegrableSystems.Classification.CubeTypeHomRedLinPull
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
 
 /-!
 # Square-linear kernels with full mirror content
@@ -24,6 +26,8 @@ Blueprint chapter `Classification_CubeTypeHomRedSqLinMir` (queue Q18, O2-E (b2))
 Scope: one kind of the reducible list (square-linear kernel with full mirror content).
 Not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqLinMir
 

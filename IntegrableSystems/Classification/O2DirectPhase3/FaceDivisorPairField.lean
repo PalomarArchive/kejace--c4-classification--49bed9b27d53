@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateField
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateField
 
 /-!
 # A two-variable presentation with a larger temporary coefficient field
@@ -13,6 +15,8 @@ The actual lower root then lies in a field of rational functions in only
 larger coefficient field. No derivative-kernel calculation is needed to
 remove `x14` from the final base-field expression.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor.Context
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2Squares
-import IntegrableSystems.Classification.BollSystems
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Squares
+public import IntegrableSystems.Classification.BollSystems
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
 
 /-!
 # The face polynomial of an outer square stratum
@@ -23,6 +25,8 @@ Blueprint chapter `Classification_CubeTypeN2SquareBoll`.
 
 Scope: a bridge only. No square stratum is classified; N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

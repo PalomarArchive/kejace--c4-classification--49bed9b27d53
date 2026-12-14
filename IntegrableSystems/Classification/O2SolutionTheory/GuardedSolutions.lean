@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
 
 /-!
 # Solution Theory of the Reducible / Guarded Sector (`O2GuardQuotient.GuardList`)
@@ -29,6 +31,8 @@ kernel strata, and lifts them to arbitrary guarded sources `P = A * R` in
    and `O2GuardQuotient.GuardList`, showing that every guarded source `P = A * R` inherits the
    exact 0D/1D/2D foliation solutions of its kernel `R`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

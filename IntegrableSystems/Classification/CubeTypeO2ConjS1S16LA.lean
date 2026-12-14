@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
 
 /-!
 # S1.6, case (L): the linear rules at the lower and the upper point (O2F-81, lane L50)
@@ -21,6 +23,8 @@ pairs of upper faces).
   polynomial identities in `a`, so it also holds at the upper point `a′ = (a₁, a₂, e(a))` for generic
   `a`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

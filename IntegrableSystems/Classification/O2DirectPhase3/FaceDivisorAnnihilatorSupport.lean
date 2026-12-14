@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMobius
 
 /-!
 # One-variable support for the actual annihilator pair
@@ -13,6 +15,8 @@ algebraic independence. Thus the main-branch support theorem applies
 to any reduced annihilator pair, including the upper pair retained by
 the two-stage descent.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

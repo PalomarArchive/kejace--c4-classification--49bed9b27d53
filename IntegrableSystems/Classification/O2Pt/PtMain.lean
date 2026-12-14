@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Pt.PtSepDeg2SBKP
-import IntegrableSystems.Classification.O2Pt.PtSepBinom
-import IntegrableSystems.Classification.CubeTypeO2MainProof
+module
+
+public import IntegrableSystems.Classification.O2Pt.PtSepDeg2SBKP
+public import IntegrableSystems.Classification.O2Pt.PtSepBinom
+public import IntegrableSystems.Classification.CubeTypeO2MainProof
 
 /-!
 # Unconditional `O2-pt` Classification and Separation Theorem
@@ -38,6 +40,8 @@ over every algebraically closed field `K` of characteristic zero:
   generically agreeing 3D cube equations (`O2List O2PtIrrList`), with soundness, irreducible
   separation, and cross-sector separation (`not_u0PtEquiv_guardedNF_irrFull`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Pt
 

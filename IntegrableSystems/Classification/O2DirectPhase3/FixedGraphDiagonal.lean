@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactor
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphDeterminants
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactor
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphDeterminants
 
 /-!
 # Diagonal factors from paired-diagonal vanishing
@@ -20,6 +22,8 @@ This is the support argument of Theorem 6 of the reviewed fixed-graph
 reflection round, draft 1, applied directly to D4. No fixed normal form,
 agreement or characteristic-zero assumption is needed in this final algebra.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FixedGraphDiagonal
 

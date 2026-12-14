@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSlice
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeLower
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSlice
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeLower
 
 /-!
 # The output pencil on the multiplicative slice
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeLowe
 Specialization is applied to polynomials first. The resulting lower ratios
 are formed only after their denominators have been proved nonzero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativePencil
 

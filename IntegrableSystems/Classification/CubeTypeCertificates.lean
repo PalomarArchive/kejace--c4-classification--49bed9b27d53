@@ -1,7 +1,9 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
-import Mathlib.Algebra.MvPolynomial.Funext
-import IntegrableSystems.Classification.CubeTypeTop
-import IntegrableSystems.Classification.PlusClass
+module
+
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import IntegrableSystems.Classification.CubeTypeTop
+public import IntegrableSystems.Classification.PlusClass
 
 /-!
 # From polynomial identities to agreement on a nonempty open set
@@ -44,6 +46,8 @@ Scope: an exact polynomial criterion for generic agreement only. No statement ab
 `Q` satisfy it, nothing in this file certifies any CAS output, and nothing here is a
 statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

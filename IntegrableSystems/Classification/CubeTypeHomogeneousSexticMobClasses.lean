@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
 
 /-!
 # Miwa and edge kinds for homogeneous sextics
@@ -14,6 +16,8 @@ slot transformations and arbitrary renamings. They do not classify parameters
 under the declared relation, assert that Möbius maps preserve degree or GA,
 or settle the degree-three/four/five gaps, O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open MvPolynomial

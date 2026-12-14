@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerCore
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerCore
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
 
 /-!
 # The tower step of Theorem 63.1 (`WSlotTower`, O2F-80)
@@ -21,6 +23,8 @@ vanishes with its gradient on the diagonal, and `w = 0` (`t631_diag`).
 
 Not claimed: `WSlotTower` itself (the final assembly of these pieces is not written yet).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

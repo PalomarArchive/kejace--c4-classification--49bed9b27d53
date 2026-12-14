@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperFactors
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperFactors
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
 
 /-!
 # The three actual composed-ratio conditions (Y)
@@ -12,6 +14,8 @@ These are exactly (Y1), (Y2), (Y3) in the reviewed dossier §10.3, with
 nonvanishing proved and all factor data extracted from the actual rule.
 The private-coordinate zero/pole consequence is a separate step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotComposedRatios
 

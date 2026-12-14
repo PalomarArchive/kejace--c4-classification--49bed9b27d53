@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeSymmetry
-import IntegrableSystems.Classification.CubeTypeU0DeclBridge
-import IntegrableSystems.BHCC.MultiaffineFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
+public import IntegrableSystems.BHCC.MultiaffineFactor
 
 /-!
 # The confluent Schwarzian BKP rule: definition, lattice translation, irreducibility
@@ -24,6 +26,8 @@ Scope: properties of one explicit family. Generic agreement is in `CubeTypeConfl
 the declared-class statement in `CubeTypeConfluentSBKPClass`. Not a classification of mixed
 rules, not O2-complete, no BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConfluentSBKP
 

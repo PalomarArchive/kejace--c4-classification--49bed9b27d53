@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Parameters of the Miwa and edge families modulo the declared relation: the iffs
@@ -22,6 +24,8 @@ Scope: the Miwa and edge families only. Nothing here concerns the affine family,
 classification of the (1a) strata modulo `G`, a statement in total degree `≥ 3`, N2/O2-complete,
 or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

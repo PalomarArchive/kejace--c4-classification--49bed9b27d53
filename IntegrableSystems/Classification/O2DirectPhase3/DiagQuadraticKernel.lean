@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticDegree
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticImage
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticDegree
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticImage
 
 /-!
 # A second quadratic root kills the graph kernel
@@ -13,6 +15,8 @@ section has a bilinear cofactor. A second coprime quadratic root forces that
 cofactor to vanish. The pointwise cancellations use invertible graph matrices,
 so poles do not require extra assumptions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticKernel
 

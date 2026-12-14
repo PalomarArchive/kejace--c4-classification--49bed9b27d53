@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
-import Mathlib.RingTheory.Polynomial.GaussLemma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
+public import Mathlib.RingTheory.Polynomial.GaussLemma
 
 /-!
 # S1.8: Lemma 65.1 (1), the Gauss step `M̂ ∣ λ_j` (O2F-83b, part 4)
@@ -14,6 +16,8 @@ polynomial `M̂ = γ(a₀, a₁)a₂ + δ(a₀, a₁)` divides `λ_j`".
 * **`mHat_dvd`**: the same in `K[a]`: `M̂ = D(a₀, a₁)·a₂ + N(a₀, a₁)` divides `F(a₀, a₁, a₂)`, where
   `D(a₀, a₁)`, `N(a₀, a₁)` are `D`, `N` with `a₁ ↦ a₀`, `a₂ ↦ a₁`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -2,14 +2,16 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import Mathlib.Algebra.Group.Irreducible.Lemmas
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Algebra.Polynomial.RingDivision
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
-import Mathlib.RingTheory.Ideal.Span
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
+module
+
+public import Mathlib.Algebra.Group.Irreducible.Lemmas
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Algebra.Polynomial.RingDivision
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+public import Mathlib.RingTheory.Ideal.Span
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 
 /-!
 # Kernel and irreducibility of a rational graph polynomial
@@ -29,6 +31,8 @@ We establish:
 
 No characteristic-zero, finiteness, or algebraic-closure assumption is required.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.RationalGraphKernel
 

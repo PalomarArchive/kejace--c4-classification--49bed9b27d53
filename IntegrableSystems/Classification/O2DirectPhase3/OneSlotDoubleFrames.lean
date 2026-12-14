@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticFrames
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMixedSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticFrames
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMixedSupport
 
 /-!
 # A common frame for two distinct double roots
@@ -12,6 +14,8 @@ Scalar normalization used in the reviewed additive alignment proof §10.5(b).
 Two nonproportional double-root quadratics become X² and a constant in one
 common frame. This is only the coefficient action, not a GA assertion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotDoubleFrames
 

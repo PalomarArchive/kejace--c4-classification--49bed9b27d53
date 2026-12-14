@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollCornerDet
-import IntegrableSystems.Classification.CubeTypeN2CACTetra
+module
+
+public import IntegrableSystems.Classification.BollCornerDet
+public import IntegrableSystems.Classification.CubeTypeN2CACTetra
 
 /-!
 # S3.N2-CAC necessity, first stratum: single equations with constant slope
@@ -21,6 +23,8 @@ Blueprint chapter `Classification_CubeTypeN2CACFixed`.
 Scope: necessity on the constant-slope stratum only. No claim that other consistent `q` reduce
 to it (common-Möbius cover unproved); not a CAC, N2 or O2 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

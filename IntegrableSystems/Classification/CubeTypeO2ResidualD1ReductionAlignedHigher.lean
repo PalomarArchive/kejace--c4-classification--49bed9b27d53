@@ -2,7 +2,9 @@
 Copyright (c) 2026. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAligned
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAligned
 
 /-!
 # Affine-Binary D1 Order-4 Jet Ring & Proposition 24.1 (`C₂|_H = 0`)
@@ -33,6 +35,8 @@ This module continues the unconditional affine-binary D1 reduction from
    - `affine_binary_alternating_C2_H_eq_zero`: proves `Q₀ i.succ j.succ = sgn_i * sgn_j * α₀`
      for all `i ∈ {0, 1, 2}, j ∈ {3, 4, 5}`, hence `C₂|_H = 0` identically!
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

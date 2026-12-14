@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3b
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3b
 
 /-!
 # S1.8: configurations V1a, V1b of the cross-ratio family (`v = 1`; lane L25, O2F-86n)
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV3b
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
-import IntegrableSystems.Classification.CubeTypeO2ConjSLead
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
+public import IntegrableSystems.Classification.CubeTypeO2ConjSLead
 
 /-!
 # S1.8: the pair bridges at `Z_up = {1, …, 6}` (O2F-83h, O2F-83i)
@@ -21,6 +23,8 @@ Tickets `docs/formalization/o2-conjS-S18-tickets.md` §2 (83h, 83i). Jet tower
 
 Not claimed: `FirstPairBridge` (needs `pairTower_next7` applied to the jets, O2F-83h).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

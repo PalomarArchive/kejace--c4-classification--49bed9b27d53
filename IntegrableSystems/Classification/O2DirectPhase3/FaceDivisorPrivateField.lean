@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorContext
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorContext
 
 /-!
 # The actual private-variable field on a first-face divisor
@@ -23,6 +25,8 @@ quotient pair, taking `(0, 1)` if the lower slope vanishes).
 This formalizes the field representation used in Lemmas 1 and 6 of the completed review
 `docs/research/rounds/o2-algebraic-descent-specialization-20261201`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

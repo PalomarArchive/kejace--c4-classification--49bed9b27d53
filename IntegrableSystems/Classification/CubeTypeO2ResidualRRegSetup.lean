@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2Residual
-import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Residual
+public import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
 
 /-!
 # Regular level-datum setup for `(R-reg)` (`CubeTypeO2ResidualRRegSetup`)
@@ -20,6 +22,8 @@ Given `PolyMA R`, `SplitLevel R`, and `LevelDatumReg R`:
 * `exists_generic_levelDatum`: produces a regular level datum where every nonzero `gLoPoly v`,
   `gUpPoly v` is nonzero and `PairJetOne` holds.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperFour
-import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperFour
+public import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
 
 /-!
 # Pulling an upper split-determinant ratio back to a lower cube
@@ -13,6 +15,8 @@ upper cube four, it moves only slots two and six. The resulting identity
 expresses D2/D6 there using the lower cube 234. This is the literal pullback
 used in the literal middle-face branch; variable elimination is proved separately.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

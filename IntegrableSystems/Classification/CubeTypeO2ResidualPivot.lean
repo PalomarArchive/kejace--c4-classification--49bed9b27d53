@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
 
 /-!
 # Algebraic pivot coprimality and endpoint-free normal form for R-ds
@@ -23,6 +25,8 @@ and `k ∈ R.vars`), writing `R = X k * A + B` with `A = pderiv k R` and `B = O2
   `A' ≠ 0`, `IsRelPrime A' B'`, and `∀ c, A' ∣ B' * c → A' ∣ c` in `MvPolynomial (Fin n) K`, ready
   to specialize flat base-change / power-series divisibility lemmas.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualPivot
 

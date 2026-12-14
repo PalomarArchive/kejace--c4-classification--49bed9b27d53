@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0Separate
-import IntegrableSystems.Classification.CubeTypeU0DeclBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0Separate
+public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
 
 /-!
 # The `U₀` part of tier (1b) modulo the declared group
@@ -23,6 +25,8 @@ Scope: the three degree-`≤ 2` `U₀` branch families only. Nothing here is a c
 (1a) strata modulo `G`, an identification of parameters inside a family for the declared relation,
 a statement in total degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

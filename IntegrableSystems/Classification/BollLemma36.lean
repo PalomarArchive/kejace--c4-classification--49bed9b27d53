@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollPrimitive
-import IntegrableSystems.Classification.BollTopPoly
+module
+
+public import IntegrableSystems.Classification.BollPrimitive
+public import IntegrableSystems.Classification.BollTopPoly
 
 /-!
 # Boll's Lemma 3.6 for a single quad: the odd tetrahedron witness
@@ -30,6 +32,8 @@ and the second case of the source lemma (discriminants) are not proved. Every kn
 single quad fails the nondegeneracy hypothesis, so the present use is the contrapositive. This
 is not a classification; N2-CAC (ii), N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

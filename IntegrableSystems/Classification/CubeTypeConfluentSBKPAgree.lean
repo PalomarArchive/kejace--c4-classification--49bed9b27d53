@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeConfluentSBKP
+module
+
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKP
 
 /-!
 # Lattice translations preserve generic agreement; the confluent rule agrees generically
@@ -21,6 +23,8 @@ level `k` the shift is `a(k + |v|)`, and translation invariance of `Q₀` remove
 Scope: generic agreement in the sense of `GenericAgree` only. Not a classification, not
 O2-complete, no BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConfluentSBKP
 

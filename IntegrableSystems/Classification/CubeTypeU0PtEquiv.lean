@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeLatticeStep
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
+module
+
+public import IntegrableSystems.Classification.CubeTypeLatticeStep
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
 
 /-!
 # O2-pt: the declared relation enlarged by lattice point transformations
@@ -24,6 +26,8 @@ Scope: a definition and its soundness. `U0DeclEquiv` is unchanged. Non-affine M�
 (e.g. `x ↦ ν / x`) are not generators; they are conjugate to affine maps by a common Möbius map.
 No classification, no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

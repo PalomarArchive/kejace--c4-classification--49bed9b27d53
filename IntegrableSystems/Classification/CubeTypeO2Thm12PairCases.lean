@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairA
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSym
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairA
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSym
 
 /-!
 # Theorem 10 from its cases, and the `thm12` input (T12.6–T12.8 assembly)
@@ -20,6 +22,8 @@ statements of Theorem 9 and the cases (b)–(e) (with `Thm12Close`, proved in `C
 
 Not claimed: `Thm12PairB … Thm12PairE` (named `Prop`s).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairCases
 

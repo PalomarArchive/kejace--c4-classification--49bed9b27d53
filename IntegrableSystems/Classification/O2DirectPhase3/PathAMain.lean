@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.Phase3FaceObligation
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.Phase3FaceObligation
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
 
 /-!
 # Independent O2 Path A: the full O2 statement modulo the face-type input
@@ -34,6 +36,8 @@ in terms of the `fFaces` rows `A = (D5, {0,1,2,4})`, `B = (D6, {0,1,2,4})`,
 * open: the distinguished edges (edge14 motion is checked, its descent and exclusion are not);
 * open: the inactive, bottom and full-face/full-support assembly into `BranchBFaceTypeProp`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

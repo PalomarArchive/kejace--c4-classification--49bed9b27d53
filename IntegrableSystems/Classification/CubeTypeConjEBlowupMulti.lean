@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeConjEBlowup
-import IntegrableSystems.Classification.CubeTypeConjEJacobian
+module
+
+public import IntegrableSystems.Classification.CubeTypeConjEBlowup
+public import IntegrableSystems.Classification.CubeTypeConjEJacobian
 
 /-!
 # Conjecture E, Lemma C_S: several singular lower cubes
@@ -39,6 +41,8 @@ soon as `dA_ℓ, dB_ℓ` are independent, which is the hypothesis of `crossRep_e
 
 Scope: Lemma C_S and its corollary. Not Lemma D_S, not Conjecture E, not O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

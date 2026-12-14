@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphRelabel
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSuccessor
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphRelabel
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSuccessor
 
 /-!
 # Actual middle graph normal form
@@ -12,6 +14,8 @@ The reduced pair on the original middle divisor supplies an invertible
 output graph on27. Its exact annihilator produces supported polynomial
 coefficients, and the same graph on05 remains a nonedge non-D2 divisor.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 open Function Finset MvPolynomial O2Direct FaceLemmaAux DiagTypeAux

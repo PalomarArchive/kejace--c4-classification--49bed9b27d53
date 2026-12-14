@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativePure
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocalBlocks
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativePure
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocalBlocks
 
 /-!
 # Common inversion in the multiplicative frame
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocalBlocks
 The normalized determinant equations are preserved by common inversion.
 Reciprocity transfers the already proved finite-slice purity to infinity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeInversion
 

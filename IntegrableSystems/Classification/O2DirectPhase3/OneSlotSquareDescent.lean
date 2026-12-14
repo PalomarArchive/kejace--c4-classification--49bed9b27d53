@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFactors
-import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFactors
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Descending the square identities to one-coordinate factors
@@ -13,6 +15,8 @@ Algebra for the reviewed relations (S), dossier §10.3. Integral closure
 descends a rational square to a polynomial square; specialization at a
 nonvanishing point then separates one-coordinate factors.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotSquareDescent
 

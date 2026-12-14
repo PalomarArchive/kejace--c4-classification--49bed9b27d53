@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
 
 /-!
 # Elementary interpolation on two triple diagonals
@@ -11,6 +13,8 @@ A four-variable multi-affine form that vanishes at `(a,b,a,a)` and `(a,b,b,b)`
 has an explicit five-parameter expression. This is a coefficient calculation,
 independent of cube consistency and of the remaining diagonal-root closure claim.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagTwoSlices
 

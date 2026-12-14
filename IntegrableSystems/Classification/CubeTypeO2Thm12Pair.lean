@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
 
 /-!
 # Theorem 12, layer 1: two-rule systems, level gauges, and the level dilation tower
@@ -28,6 +30,8 @@ upper cubes of a single 4-cube. Its cross value `crossG2 Hl Hu n e i j` is the c
 
 Not claimed: any classification; Theorem 8.2, 9, 10, 12 (see the notes).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12Pair
 

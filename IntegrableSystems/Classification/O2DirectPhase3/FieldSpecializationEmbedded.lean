@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRoots
-import IntegrableSystems.Classification.O2DirectPhase3.RationalFunctionRelation
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRoots
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalFunctionRelation
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 
 /-!
 # Constant-field descent inside an ambient field
@@ -14,6 +16,8 @@ The specialization theorem applies to a rational-function subfield of an
 ambient field. One needs an injective evaluation of the private variables,
 not a presentation or an isomorphism of the entire ambient field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

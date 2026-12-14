@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.BollTetraAssembly
-import IntegrableSystems.Classification.BollLemma36
-import IntegrableSystems.Classification.BollCornerDet
-import IntegrableSystems.Classification.BollBiquadratics
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import IntegrableSystems.Classification.BollTetraAssembly
+public import IntegrableSystems.Classification.BollLemma36
+public import IntegrableSystems.Classification.BollCornerDet
+public import IntegrableSystems.Classification.BollBiquadratics
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # The all-four-NondegIn branch is empty
@@ -24,6 +26,8 @@ Scope: representative-level emptiness of the all-four branch for consistent sing
 infinite field (`NondegIn` is not a Möbius invariant); not an N2, O2 or CAC classification and
 not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

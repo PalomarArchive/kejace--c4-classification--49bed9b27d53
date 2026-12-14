@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
 
 /-!
 # S1.8: the cross-ratio family, Proposition 86.11 modulo its GA step (O2F-86r)
@@ -21,6 +23,8 @@ proved here:
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 Not claimed: `Prop86_11Div`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
-import IntegrableSystems.Classification.CubeTypeReversalTransport
-import Mathlib.Algebra.DualNumber
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # First-Order Blindness & Regularity Infrastructure for Nonconstant-Exit D2
@@ -28,6 +30,8 @@ with zero CAS certificates and 100% elementary commutative algebra:
    - `h3_a_of_h3_b1` (Theorem 3.1): in nonconstant D2, `(H3)(b1)` implies `(H3)(a)`.
    - `lemma91_of_not_h3_b1`: `¬(H3)(b1) → G 2 = 0 ∧ G 3 ≠ 0`, and its mirror `¬(H1)(b1) → G 0 = 0 ∧ G 5 ≠ 0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 800000

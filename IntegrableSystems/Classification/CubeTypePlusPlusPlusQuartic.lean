@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusEnds
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusEnds
 
 /-!
 # The class `(+++)`: quartic slice with nonzero diagonal, reduction to `A = D = 0`
@@ -21,6 +23,8 @@ characteristic `0`:
 Scope: `A = 0`, `D = 0` and the branch `F = 0` only. The branch `A = D = 0`, `F ≠ 0`, the
 ends, the root patterns, the `(+++)` cover, O2 and BHCC are open. Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

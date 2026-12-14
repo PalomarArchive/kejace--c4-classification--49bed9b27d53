@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
-import IntegrableSystems.Cube.QuadCompletion
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
+public import IntegrableSystems.Cube.QuadCompletion
 
 /-!
 # N2 squares: the outer square strata and quad consistency
@@ -26,6 +28,8 @@ Blueprint chapter `Classification_CubeTypeN2Squares`.
 Scope: a reduction only. No quad equation is classified; N2-CAC, the N2 cover, O2 and BHCC stay
 open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

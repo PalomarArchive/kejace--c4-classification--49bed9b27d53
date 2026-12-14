@@ -2,11 +2,13 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePrivateDescent
-import IntegrableSystems.Classification.O2DirectPhase3.PartialPolynomialDegree
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBoundedQuotient
-import IntegrableSystems.Classification.O2DirectPhase3.ReducedPolynomialPair
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePrivateDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.PartialPolynomialDegree
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBoundedQuotient
+public import IntegrableSystems.Classification.O2DirectPhase3.ReducedPolynomialPair
 
 /-!
 # Reduced separately affine middle private roots
@@ -17,6 +19,8 @@ and reduction over the original field gives a coprime quotient with a
 nonzero evaluated denominator. The first upper slope remains explicit
 on the regular-branch endpoint; the non-D2 wrapper derives it internally.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

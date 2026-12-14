@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
-import IntegrableSystems.Classification.CubeTypeParityPencil
-import IntegrableSystems.Classification.CubeTypeCornerReversal
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeParityPencil
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
 
 /-!
 # The residual split of the O2 `thm5` input: definitions and assembly
@@ -23,6 +25,8 @@ in the four level variables `a₀, a₁, a₂, y` (indices `0..3`).
 
 Not claimed: any of the open named propositions; the O2 assembly; BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Residual
 

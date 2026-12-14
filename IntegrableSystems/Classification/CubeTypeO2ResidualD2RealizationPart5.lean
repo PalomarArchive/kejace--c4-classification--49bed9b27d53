@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart4
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart4
 
 /-!
 # Middle-edge global affine realization
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart4
 Part 5 of `CubeTypeO2ResidualD2Realization`. Transports the cleared middle-edge restrictions and
 assembles the global affine realization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Realization
 

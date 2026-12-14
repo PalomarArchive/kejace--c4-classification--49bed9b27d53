@@ -1,11 +1,13 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureSimple
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureRepeated
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingEdge
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2OuterEdge
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Realization
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderP45
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureSimple
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureRepeated
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingEdge
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2OuterEdge
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Realization
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderP45
 
 /-!
 # Master Case-Exclusion Bridge for Nonconstant-Exit D2 (`false_of_d2_firstOrder_cases`)
@@ -33,6 +35,8 @@ already-verified exclusion theorems:
 6. **Case 6 (Outer edge `e₆`)**: `outerEdge_e6_mobius_realization` +
    `mobius_of_rational_deg_le_one` + `false_of_goodRule_mobius_outerEdge`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 600000

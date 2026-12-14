@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
 
 /-!
 # Face pairings with quadratic content: inversion and the declared classes
@@ -12,6 +14,8 @@ declared step *given a Möbius pole witness for the source* (an explicit hypothe
 dropped, resonant content). Characteristic zero where stated. Not a classification of reducible
 forms, not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqQuadInv
 

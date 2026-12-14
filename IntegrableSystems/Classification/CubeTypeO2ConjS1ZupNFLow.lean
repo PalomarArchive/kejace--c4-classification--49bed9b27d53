@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
 
 /-!
 # S1.8: the lower normal form at `Z_up = {1, …, 6}` (O2F-83d) and `PolyMA` of `bRule`
@@ -9,6 +11,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
 * `lowNF` (O2F-83d): `LowNF`, the lower 2-jet is `bRule (lamAt a) (0, ψ′(a₁), 0) κ` (`hess_eq_bRule`
   of O2F-70 with `e = ψ(a₁)`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

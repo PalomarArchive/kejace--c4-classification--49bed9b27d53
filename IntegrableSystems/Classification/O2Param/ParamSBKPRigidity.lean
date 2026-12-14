@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.O2Param.ParamSL2Space
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.O2Param.ParamSL2Space
 
 /-!
 # O2-P Half 2: Unconditional 4-Face Nonlinear Rigidity of Schwarzian BKP (Without `SL₂`!)
@@ -38,6 +40,8 @@ rationality/continuity**, and **NO `S₃`-covariance** assumed!
   `ParamZariskiGenericAgree` eliminates even the sign gauge and forces **`v = -u ∧ w = u`** as
   polynomials (pure constant `sBKP` up to an overall polynomial scalar `u`)!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

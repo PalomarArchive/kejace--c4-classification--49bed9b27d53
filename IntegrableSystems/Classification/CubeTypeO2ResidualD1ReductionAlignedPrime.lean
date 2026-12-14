@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedFinal
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedFinal
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
 
 /-!
 # Unconditional Binary D1 Level-2 Vanishing (`D1BinaryLevel2VanishHyp`) and Full Binary D1 Exclusion
@@ -29,6 +31,8 @@ and without any CAS certificate**:
    - `d1BinaryAffineToAlternatingJet_unconditional : D1BinaryAffineToAlternatingJet K`
    - `d1_binary_shape_false_unconditional`: unconditionally contradicts the binary D1 shape!
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

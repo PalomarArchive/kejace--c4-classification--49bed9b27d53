@@ -1,5 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeU0SeparateClasses
-import IntegrableSystems.Classification.CubeTypeN2HomRecip
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SeparateClasses
+public import IntegrableSystems.Classification.CubeTypeN2HomRecip
+
 /-!
 # Full reciprocity and the homogeneous high-degree lists modulo `MobEquiv`
 
@@ -31,6 +34,8 @@ degree-three forms missing a slot are classified modulo `MobEquiv` by
 above; the full-support cubic and degrees four and five remain open. No
 O2-completeness or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open Function Finset MvPolynomial

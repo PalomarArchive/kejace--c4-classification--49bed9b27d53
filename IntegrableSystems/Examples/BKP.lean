@@ -1,10 +1,12 @@
-import IntegrableSystems.Cube.Basic
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.LinearCombination
+module
+
+public import IntegrableSystems.Cube.Basic
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # The bilinear cube equation (discrete BKP)
@@ -13,6 +15,8 @@ Bobenko–Suris, §6.16.2, equation (6.141), Theorem 6.45.
 This is a three-dimensional equation tested on a four-dimensional cube.
 It is not an essentially four-dimensional system.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BKP
 

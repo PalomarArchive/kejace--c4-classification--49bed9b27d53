@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R3Supp
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R3Supp
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
 
 /-!
 # S1.8, O2F-86p: Proposition 87.4 (Möbius exit, `Z_lo = {1,2,3,4}`, `K′ = 0` ⇒ case (L))
@@ -21,6 +23,8 @@ zero `J` dependence):
 * **`prop87_4_pair`**: pair-level theorem for `bRule ![0, 0, 0, c] ![0, p₁, 0] κ`.
 * **`prop87_4`**: rule-level **O2F-86p `Prop87_4`** (characteristic zero).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 800000

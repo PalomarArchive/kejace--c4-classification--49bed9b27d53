@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernAB
-import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernAB
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
 
 /-!
 # Jet hierarchy: the kernels `T_k` and Theorem 5
@@ -13,6 +15,8 @@ statements `KerA2, KerA3, KerAHi, KerB2, KerBHi` record, for the two generic cas
 checked certificate chain.  Together with the special-jet cases they give the **thm5** input of
 the O2 classification: every irreducible GA rule with a regular jet lies in `IrrClass`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.JetHierarchy
 

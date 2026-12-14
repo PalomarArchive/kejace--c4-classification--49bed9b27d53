@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.BollTetraAssembly
+module
+
+public import IntegrableSystems.Classification.BollTetraAssembly
 
 /-!
 # S3.N2-CAC (i)+(iii), reduction step: degenerate corner determinants force split slices
@@ -19,6 +21,8 @@ Blueprint chapter `Classification_CubeTypeN2CACSlice`.
 Scope: linear-algebra reduction only. No consistency is used, split slices are not excluded,
 and this is not a CAC, N2 or O2 classification; BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

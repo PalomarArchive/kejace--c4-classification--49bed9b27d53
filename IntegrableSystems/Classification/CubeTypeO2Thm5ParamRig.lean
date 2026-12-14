@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Param
-import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Param
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
 
 /-!
 # Theorem 5 (a), (b): rigidity from pivoted kernels, and the candidates
@@ -17,6 +19,8 @@ Notes `docs/conjectures/o2-thm5-lean.md` §7.
 
 Not claimed: any case of Theorem 5 (see `CubeTypeO2Thm5CaseAB`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5ParamRig
 

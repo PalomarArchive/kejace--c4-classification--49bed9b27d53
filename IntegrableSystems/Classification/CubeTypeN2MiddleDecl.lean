@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2SquareTwist
-import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SquareTwist
+public import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
 
 /-!
 # The middle square stratum modulo the declared relation
@@ -26,6 +28,8 @@ Blueprint chapter `Classification_CubeTypeN2MiddleDecl`.
 Scope: the middle square `u = 2` only; forward invariance up to `swapInv`/`twistJ` only; no
 completeness, no class table, not the content `A`, not `u = 0`, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

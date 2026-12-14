@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1P1M1S3
-import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1P1M1S3
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
 
 /-!
 # Theorem 5 (d): the sign character `(−1, 1, −1)`
@@ -19,6 +21,8 @@ of `L + a·Miwa` (`b = w = 0`), of `L + b·Q_e(1)` (`a = b`, `w = 0`) or of `odd
 (`a = b = 0`, `σ² = −w`). Each candidate is GA and in `IrrClass` (`CubeTypeO2Thm5Ident`), and
 rigidity (`O2Thm5Rigidity.eq_of_agree_m1p1m1`, zero kernels in degrees 4..8) gives equality.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5CaseD
 

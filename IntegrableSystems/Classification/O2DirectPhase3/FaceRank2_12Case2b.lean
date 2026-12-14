@@ -2,11 +2,15 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_12Case1
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_12Case1
 
 /-!
 # O2 Direct-Proof Phase 3 — `Face12RankLE2` Case 2b Frobenius & `c = 0` Kill
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

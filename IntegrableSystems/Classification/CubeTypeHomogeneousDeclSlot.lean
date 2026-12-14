@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousPencilSeparate
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousPencilSeparate
 
 /-!
 # Slot-indexed invariants of the declared relation; face placements
@@ -20,6 +22,8 @@ separated. Not proved here: whether the three pairings within one square, or two
 face parameter `λ`, are declared-equivalent; any statement about the full declared moduli of a
 kind; O2; BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

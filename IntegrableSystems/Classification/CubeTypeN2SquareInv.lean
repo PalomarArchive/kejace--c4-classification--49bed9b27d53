@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeN2SquareDecl
-import IntegrableSystems.Classification.CubeTypeN2CACListMove
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
-import IntegrableSystems.Classification.CubeTypeN2CACFullSplitII
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SquareDecl
+public import IntegrableSystems.Classification.CubeTypeN2CACListMove
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+public import IntegrableSystems.Classification.CubeTypeN2CACFullSplitII
 
 /-!
 # Outer square strata: a forward invariant under the twist-free declared relation
@@ -25,6 +27,8 @@ Scope: an invariant of content-free outer square leaves under the twist-free dec
 only. No classification, not the checkerboard twist (step (2b)), not the middle square `u = 2`, not
 the content `A`, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

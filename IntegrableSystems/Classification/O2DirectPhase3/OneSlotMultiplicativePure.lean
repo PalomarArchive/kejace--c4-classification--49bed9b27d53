@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativePencil
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativePencil
 
 /-!
 # Purity of the surviving output form
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativePenc
 The fresh x23 coordinate separates the two opposite high monomials in the
 specialized output pencil. This is the linear-independence step in §10.6.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativePure
 

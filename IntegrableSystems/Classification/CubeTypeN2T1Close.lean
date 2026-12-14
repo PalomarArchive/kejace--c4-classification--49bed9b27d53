@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2T1Exclude
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T1Exclude
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
 
 /-!
 # N2 support `{1, …, 7}`: generic agreement is impossible (T1 Case I and the support theorem)
@@ -20,6 +22,8 @@ Blueprint chapter `Classification_CubeTypeN2T1Close`.
 
 Scope: the support class `{1, …, 7}` only; the principal strata, N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

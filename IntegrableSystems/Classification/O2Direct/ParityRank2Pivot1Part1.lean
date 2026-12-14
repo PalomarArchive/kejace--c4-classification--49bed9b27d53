@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Base
-import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Base
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
 
 /-!
 # Transport and the odd-tuple PDE
@@ -7,6 +9,8 @@ import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
 Part 1 of `ParityRank2Pivot1`. Helpers live in `ParityRank2Pivot1Proof`; the original public theorem
 retains its namespace and signature.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

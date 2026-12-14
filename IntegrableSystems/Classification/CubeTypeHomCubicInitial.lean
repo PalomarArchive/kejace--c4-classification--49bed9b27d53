@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeSparseInitial
+module
+
+public import IntegrableSystems.Classification.CubeTypeSparseInitial
 
 /-!
 # A necessary coefficient relation on the full homogeneous cubic space
@@ -9,6 +11,8 @@ forces a product of four coefficient powers to vanish. Zero coefficients are
 allowed throughout the certificate. This is a necessary relation, not the C3
 classification or an exclusion of all full-support cubics.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -93,9 +97,9 @@ def equation {R : Type*} [CommRing R] (c : Fin 56 → R) : (Fin 8 → R) → R :
 def form {R : Type*} [CommRing R] (c : Fin 56 → R) :=
   sparseForm (List.ofFn fun i ↦ (support i, c i))
 
-private def weights : Fin 11 → ℕ := ![8, 0, 3, 5, 2, 9, 1, 4, 7, 10, 6]
+def weights : Fin 11 → ℕ := ![8, 0, 3, 5, 2, 9, 1, 4, 7, 10, 6]
 
-private def packet {R : Type*} [CommRing R] : Fin 11 → R[X] :=
+def packet {R : Type*} [CommRing R] : Fin 11 → R[X] :=
   fun i ↦ X ^ weights i
 
 variable {R : Type*} [CommRing R] (c : Fin 56 → R)

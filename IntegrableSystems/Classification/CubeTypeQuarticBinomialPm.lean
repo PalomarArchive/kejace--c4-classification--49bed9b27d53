@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
+module
+
+public import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
 
 /-!
 # Quartic binomials at `κ = ±1` modulo the declared relation
@@ -12,6 +14,8 @@ family at `κ = ±1`.
 Scope: O2-E (b2), complementary quartic binomial ansatz at `κ = ±1` only; not the full-support
 quartic stratum, not O2, no BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.QuarticBinomials
 

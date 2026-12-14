@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # S1 sub-case (A): the data-line expansion of `crossPoly` (O2F-66)
@@ -34,6 +36,8 @@ Not claimed: the simplification of the `ε⁷` coefficient in Theorem 40 Step 1 
 corrections of the lower values cancel, using `∂₄P = ∂₅P = ∂₆P = 0` at the upper point), Lemma 14.1,
 Theorem 40. These are O2F-67, O2F-69.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

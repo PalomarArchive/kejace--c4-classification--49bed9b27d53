@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
-import IntegrableSystems.Classification.CubeTypeN2SquareBoll
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
-import IntegrableSystems.Classification.CubeTypeN2CACRecip
-import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
-import IntegrableSystems.Classification.CubeTypeN2T1Close
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.BHCC.MultiaffineFactor
-import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
+public import IntegrableSystems.Classification.CubeTypeN2SquareBoll
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+public import IntegrableSystems.Classification.CubeTypeN2CACRecip
+public import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
+public import IntegrableSystems.Classification.CubeTypeN2T1Close
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.BHCC.MultiaffineFactor
+public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 
 /-!
 # The homogeneous cubic rung on the squares: face reciprocity and cubic face forms
@@ -40,6 +42,8 @@ whose variables are not all eight slots are exactly `κ · faceCub k (st, s, t, 
 (excluded by the explicit hypothesis `P.vars ≠ univ`), reducible cubic forms, a classification
 modulo the declared relation (O2-E), N2/O2 completeness, or any BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

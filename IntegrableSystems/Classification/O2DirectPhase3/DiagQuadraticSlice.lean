@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
-import IntegrableSystems.Classification.O2DirectPhase3.DiagCoprimeRestriction
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagCoprimeRestriction
 
 /-!
 # Cleared restriction to a Möbius graph
@@ -13,6 +15,8 @@ denominator cleared, gives four univariate coefficient polynomials of degree
 at most two. A genuinely quadratic coprime root makes each coefficient pair
 a scalar multiple of the root pair. The graph-kernel case is a separate step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticSlice
 

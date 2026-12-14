@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
-import IntegrableSystems.Classification.CubeTypeO2ConjS1DataLine
-import IntegrableSystems.Classification.CubeTypeO2W2Coinc
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1DataLine
+public import IntegrableSystems.Classification.CubeTypeO2W2Coinc
 
 /-!
 # Family restriction of a generically agreeing rule (O2F-42 infrastructure)
@@ -22,6 +24,8 @@ rational functions in the free coordinates of a data family, `O2ConjSInfra.RatFn
 
 Not claimed: any statement of Proposition 19.1 itself (see `CubeTypeO2ConjS2P191`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

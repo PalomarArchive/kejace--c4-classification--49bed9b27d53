@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
 
 /-!
 # S1.8, second pair, constant exit: the patterns with `λ⁽¹⁾ ≠ 0` (O2F-86c)
@@ -12,6 +14,8 @@ polynomial vanishing forces `κ = 0`, by explicit evaluations) and the finite sl
 the configuration lemmas of `CubeTypeO2ConjS1S18SecondCfg` give linear equations in `β`, which force
 `β = 0` (pivots are products of the nonzero pattern coefficients).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

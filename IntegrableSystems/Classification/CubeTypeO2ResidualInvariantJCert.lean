@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
 
 /-!
 # Exact certificate verification for the exceptional `J` Hessian (§37.3)
@@ -16,6 +18,8 @@ difference matrix `blockDiffMatrix (hessianW (-1) 1 1 0)` at the source point
 
 Certificate source: `scripts/cas/o2-rds-astra/results/zero-gradient-covectors/j-exception.json`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantJ
 

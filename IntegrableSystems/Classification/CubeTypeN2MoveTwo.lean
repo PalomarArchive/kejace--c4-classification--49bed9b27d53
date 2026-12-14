@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2Coincide
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Coincide
 
 /-!
 # N2 support: the move-II supports and cover rule (h)
@@ -21,6 +23,8 @@ Scope: support exclusions over infinite fields for irreducible multi-affine `R` 
 rules (a), (c)–(g) and the support `{1, …, 7}` stay open, so the support statement is still open.
 Not an N2 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

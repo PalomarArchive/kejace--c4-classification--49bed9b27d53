@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv
-import IntegrableSystems.Classification.CubeTypeO2ConjS2P191
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2P191
 
 /-!
 # Proposition 86.11, GA step: the polynomial algebra (O2F-86r)
@@ -17,6 +19,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §86.6, proof of Proposition 86.11.
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

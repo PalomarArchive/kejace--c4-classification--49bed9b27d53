@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ListGA
-import IntegrableSystems.Classification.CubeTypeMixedDilationPole
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListGA
+public import IntegrableSystems.Classification.CubeTypeMixedDilationPole
 
 /-!
 # Pole-richness of the binomial and product members of the expected O2 list
@@ -16,6 +18,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §11.
 
 Not claimed: the other families, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListPoleRich
 

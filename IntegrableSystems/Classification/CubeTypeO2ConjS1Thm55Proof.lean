@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Step
-import IntegrableSystems.Classification.CubeTypeO2ConjS1
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Step
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Theorem 55.1 (O2F-75)
@@ -23,6 +25,8 @@ Paper correction: Step 5's first case (`(λ′₄, λ′₅) ≠ 0`, via poles o
 §40 normal form: `n₄ = n₅ = 0` already forces `ε′ = 0` and `K′ = 0` there. No characteristic
 assumption is used (the ticket's `[CharZero K]` is not needed).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1.T55
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Face.FaceDefs
-import IntegrableSystems.Classification.O2Param.ParamMiwa
+module
+
+public import IntegrableSystems.Classification.O2Face.FaceDefs
+public import IntegrableSystems.Classification.O2Param.ParamMiwa
 
 /-!
 # O2-F: Complete 8-Face Non-Autonomous Miwa / Bilinear Classification
@@ -29,6 +31,8 @@ torus) to ALL **8 independent faces** of the 4-cube (`miwa8FaceSystem aL bL cL a
   on all 4 lower faces and `miwa 1 rU (-rU) rU` on all 4 upper faces satisfies `GenericAgreeS` for
   **completely independent** `rL, rU : K`!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Face
 

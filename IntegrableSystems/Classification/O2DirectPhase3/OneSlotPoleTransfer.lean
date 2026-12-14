@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePole
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePole
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
 
 /-!
 # Transfer of the common output root across a lower pole
@@ -12,6 +14,8 @@ The first pole comparison of dossier §10.7, with the base substitution proved
 injective by its triangular Jacobian. No fraction-field specialization at a
 vanishing denominator is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPoleTransfer
 

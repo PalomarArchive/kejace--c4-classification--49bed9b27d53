@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEscape
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEscape
 
 /-!
 # Original middle-face derivative reduction
@@ -12,6 +14,8 @@ velocity kills the fourth upper cube. Comparing this velocity on the
 common field K(raw8,root0) with raw5 forces the first private root to
 omit its second input. The same original h therefore divides D4.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
 
 /-!
 # Seven-entry face-divisor dominance for upper cube 2
@@ -31,6 +33,8 @@ An optional wrapper combines dominance with `finite_face_common_upper_root_resid
 `GenericAgree` and `NoE3All` to equate `upRoot P 1 = upRoot P 2`.
 No excluded O2 classification route is imported or used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
 
 /-!
 # Degree bounds for consecutive Möbius graph factors
@@ -11,6 +13,8 @@ The degree argument behind private-graph Lemma 8(c) also compares the
 second successor directly: three different active factors cannot divide
 a nonzero polynomial of degree at most two in their common active slot.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.GraphOrbitAlgebra
 

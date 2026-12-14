@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeTop
-import IntegrableSystems.Classification.LinearCube
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import IntegrableSystems.Classification.CubeTypeTop
+public import IntegrableSystems.Classification.LinearCube
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Sufficiency in the symmetric class `(+++)`: the Tsarev–Wolf forms and a Möbius orbit
@@ -30,6 +32,8 @@ Scope: sufficiency only. Nothing here proves that the Tsarev–Wolf list is comp
 statement about any computer-algebra run is made, and these are 3D equations on the
 4-cube, not a BHCC solution. Every regularity condition is an explicit hypothesis.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

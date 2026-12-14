@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeHomRedMonomialClosure
-import IntegrableSystems.Classification.CubeTypeHomRedKernelSeparation
-import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
-import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedMonomialClosure
+public import IntegrableSystems.Classification.CubeTypeHomRedKernelSeparation
+public import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
 
 /-!
 # Separation of the complete vertex-content branch
@@ -11,6 +13,8 @@ Every homogeneous target declared-equivalent to valid vertex content still has t
 kernel with support different from `{7}`. The source content may be arbitrarily reducible.
 This closes the vertex/nonvertex boundary; it does not classify the other cross-kind relations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertexSeparation
 

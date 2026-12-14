@@ -1,6 +1,8 @@
-import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+
+public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-!
 # The N/W decomposition and the pole lemma
@@ -17,6 +19,8 @@ Ticket O2F-16 of `docs/formalization/o2-tickets.json`: the polynomial form of th
 
 Not claimed: any of the residue arguments themselves.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2PoleLemmas
 

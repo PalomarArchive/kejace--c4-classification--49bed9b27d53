@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexQuart
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexQuart
+public import IntegrableSystems.Classification.CubeTypeN2Cover
 
 /-!
 # Exhaustive homogeneous content cover for the vertex kernel
@@ -10,6 +12,8 @@ including reducible content, and the exact base-face regularity condition.
 
 This is the vertex branch of Q18. It does not assert the full homogeneous quotient or O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertexCover
 

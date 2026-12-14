@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
 
 /-!
 # Fixed-graph split determinant and paired-diagonal restriction
@@ -21,6 +23,8 @@ These are parts of Lemmas 1 and 5 of the independently reviewed round
 `o2-fixed-graph-reflection-20261201`, draft 1. No GenericAgree implication or
 face-type conclusion is asserted in this module.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FixedGraphDeterminants
 

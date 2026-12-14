@@ -1,9 +1,11 @@
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # Theorem 55.1: restriction to a hyperplane and linear forms (O2F-75, infrastructure)
@@ -24,6 +26,8 @@ restriction is given by a ring endomorphism `ρ` of the domain `R` whose kernel 
 
 Not claimed: Theorem 55.1 itself.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1.T55
 

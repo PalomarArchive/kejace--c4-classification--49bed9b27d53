@@ -5,3 +5,5 @@ paper/*.fls
 paper/*.fdb_latexmk
 paper/*.out
 paper/*.toc
+
+_site/

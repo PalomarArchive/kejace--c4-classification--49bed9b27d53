@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqPull
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqPull
 
 /-!
 # Face pairings with quadratic monomial content modulo the declared relation
@@ -18,6 +20,8 @@ zero for the classification statements. Classes are the orbits of reversal and i
 `(λ, i, S) ↦ (λ⁻¹, i, U_i \ S)`. Not a classification of reducible forms, not O2-complete, not a
 BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqMono
 

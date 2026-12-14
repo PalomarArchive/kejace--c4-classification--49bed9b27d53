@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotInputRoots
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotYPreimages
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotInputRoots
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotYPreimages
 
 /-!
 # Two private fibre roots force a multiplicative pair
@@ -12,6 +14,8 @@ The computation (star) in reviewed dossier §10.5. Factoring the two output
 fibres at two input roots makes their Wronskian a product of distinct
 linear factors. Its discriminant is a nonzero square, including infinity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPrivateDiscriminant
 

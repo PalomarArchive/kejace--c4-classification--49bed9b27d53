@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
 
 /-!
 # The actual private-coordinate consequence of all three Y identities
@@ -11,6 +13,8 @@ Reviewed dossier Lemma 10.3 is instantiated for either factor of each
 actual composed-ratio identity. Each of the six private-slot triples
 is checked, and the same two output points work on the entire triple.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotYPreimages
 

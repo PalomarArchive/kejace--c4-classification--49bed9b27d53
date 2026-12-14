@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
-import IntegrableSystems.Classification.CubeTypeO2ConjS1
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Pair
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1
 
 /-!
 # S1.6 (Theorem 63.4): named steps and the assembly (O2F-81)
@@ -29,6 +31,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §§57, 63 (Theorem 57.1, Theorem 6
 
 Not claimed: the named steps.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

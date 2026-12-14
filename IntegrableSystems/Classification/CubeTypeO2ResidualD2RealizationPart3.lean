@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart2
 
 /-!
 # Repeated-level realization and outer-edge algebra
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart2
 Part 3 of `CubeTypeO2ResidualD2Realization`. Proves the repeated vanishing and nonzero-ratio
 bridges, then introduces cleared outer-edge restrictions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Realization
 

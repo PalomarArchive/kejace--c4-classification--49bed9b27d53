@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexTargets
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexTargets
 
 /-!
 # The complete vertex kernel: arbitrary content, arbitrary declared targets
@@ -13,6 +15,8 @@ orbit coincide (`upull_eq_self_of_signHom`), so the class is a union of at most 
 The key fact is a unipotent-orbit rigidity: if `P` and `upull δ P` are both sign-homogeneous then
 `upull δ P = P` (outside characteristic two). It gives the closure of the twisted branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedVertexComplete
 

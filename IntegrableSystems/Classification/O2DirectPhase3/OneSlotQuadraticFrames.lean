@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Explicit projective frames for binary quadratic factors
@@ -13,6 +15,8 @@ scalar coefficients. Double roots move to infinity; two distinct roots
 move to zero and infinity. Existence of a frame shared by different
 factors is a separate assertion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotQuadraticFrames
 

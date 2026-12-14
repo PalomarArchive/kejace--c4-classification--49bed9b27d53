@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
 
 /-!
 # Face pairings with quadratic content: pole witnesses and resonant content
@@ -11,6 +13,8 @@ an explicit hypothesis of the inversion step of that kind; it is produced here f
 datum under explicit nondegeneracy conditions. Not a classification of reducible forms, not
 O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqQuadRes
 

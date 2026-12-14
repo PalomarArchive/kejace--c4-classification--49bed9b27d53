@@ -1,5 +1,7 @@
-import IntegrableSystems.Algebra.Pfaffian
-import Mathlib.RingTheory.Derivation.Basic
+module
+
+public import IntegrableSystems.Algebra.Pfaffian
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Derivatives of recursive Pfaffians
@@ -12,6 +14,8 @@ The unsimplified index-replacement identity holds even for the upper-entry
 recursive polynomial of an arbitrary matrix. Alternation is needed to interpret
 it as an alternating form and to cancel repeated-label terms, not for this rule.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Pfaffian
 

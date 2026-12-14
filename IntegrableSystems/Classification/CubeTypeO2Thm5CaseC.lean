@@ -1,41 +1,43 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1P1P1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1P1M1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1M1P1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1M1M1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1P1P1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1M1P1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K8
-import IntegrableSystems.Classification.CubeTypeO2ProdMerge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1P1P1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1P1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1P1M1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1P1M1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1M1P1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1P1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowP1M1M1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelP1M1M1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1P1P1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1P1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1M1P1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1M1P1K8
+public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
 
 /-!
 # Theorem 5 (c): the six sign characters other than `(−1, 1, −1)`, `(−1, −1, −1)`
@@ -51,6 +53,8 @@ At each `χ`: after `M_s` (coefficient of `X₀X_b` zero, `c_0 = c_b`) the gener
 (`A = {c_v = 1}`), or of `∏X − 1` at `(1, 1, 1)`; rigidity from `KernelZero` in degrees `4..8`
 (`CubeTypeO2Thm5Kernel<χ>K{4..8}`, generated). Assembly: `O2Thm5SignCase.irrClass_signChar`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5CaseC
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMinusPlusPlusNecessity
+module
+
+public import IntegrableSystems.Classification.CubeTypeMinusPlusPlusNecessity
 
 /-!
 # The class `(−++)`: the generic-agreement classification
@@ -25,6 +27,8 @@ Only cross vanishing is transported along gauges; generic agreement is never tra
 Scope: the `(−++)` class of the B₃-symmetric multiaffine (Tsarev–Wolf) setting only. This is
 not the O2 classification and not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

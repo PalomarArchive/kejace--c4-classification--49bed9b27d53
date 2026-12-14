@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollBiquadratics
-import IntegrableSystems.Classification.BollSystemClear
+module
+
+public import IntegrableSystems.Classification.BollBiquadratics
+public import IntegrableSystems.Classification.BollSystemClear
 
 /-!
 # S3.N2-CAC (ii): the top residual of a single quad as a polynomial in five variables
@@ -27,6 +29,8 @@ Variables of `K[X₀, …, X₄]`: `X₀ = a`, `X₁ = b`, `X₂ = c`, `X₃ = e
 Scope: polynomial infrastructure for the single-quad Lemma-3.6 port; no nondegeneracy or
 tetrahedron claim. Not a classification; N2-CAC (ii), N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

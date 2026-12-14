@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2Support
-import IntegrableSystems.Classification.CubeTypeN2Symmetry
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Support
+public import IntegrableSystems.Classification.CubeTypeN2Symmetry
+public import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-!
 # N2 support: the flattening exclusion
@@ -27,6 +29,8 @@ over an infinite field (blueprint chapter `Classification_CubeTypeN2Flatten`).
 Scope: exclusion of these supports over infinite fields for irreducible multi-affine `R` only.
 The support conjecture `{1, …, 7}` stays open. Not an N2 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

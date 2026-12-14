@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePair
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditivePair
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 
 /-!
 # Actual polynomial coefficients of a pair of slots
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 Four coefficient forms, and the two displayed split-determinant expansions
 in the reviewed pair lemma (dossier §10.4).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPairCoefficients
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePairedRoots
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePairedRoots
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
 
 /-!
 # Literal transfer of the middle private graph to original D6
@@ -12,6 +14,8 @@ The actual upper2 evaluation kernel transfers the reduced graph to
 ambient slots015. This constructs a new graph factor of D6; it does
 not identify it with the original face factor or close the face branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

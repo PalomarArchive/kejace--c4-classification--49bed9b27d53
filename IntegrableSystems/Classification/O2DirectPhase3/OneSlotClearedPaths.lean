@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperCoefficients
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperCoefficients
 
 /-!
 # Six two-path identities in the cleared upper coefficients
@@ -11,6 +13,8 @@ This is the common-denominator step in reviewed dossier §10.3. Each
 identity is derived from actual generic agreement, with the two shared
 lower slopes kept as an explicit common factor.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotClearedPaths
 

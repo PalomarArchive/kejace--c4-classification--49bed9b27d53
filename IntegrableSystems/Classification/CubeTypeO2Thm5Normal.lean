@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Family
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Family
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Theorem 5: the zero datum, constant Möbius steps, and low-degree agreement
@@ -20,6 +22,8 @@ Notes `docs/conjectures/o2-thm5-lean.md` §5 (item 3).
 
 Not claimed: any case of Theorem 5.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Normal
 

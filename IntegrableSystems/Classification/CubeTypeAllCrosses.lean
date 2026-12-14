@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeSparseInitial
+module
+
+public import IntegrableSystems.Classification.CubeTypeSparseInitial
 
 /-!
 # All cleared crosses under generic agreement
@@ -11,6 +13,8 @@ including outside the regular locus. These are certificate bridges only.
 The all-pairs vanishing helper is private here; the public lemma is
 `crossPoly_eq_zero_of_genericAgree` in `CubeTypeN2T0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

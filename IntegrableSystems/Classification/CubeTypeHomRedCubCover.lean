@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeHomRedMirrorContent
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
-import IntegrableSystems.Classification.CubeTypeHomRedFaceLin
-import IntegrableSystems.Classification.CubeTypeN2HomRedIff
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedMirrorContent
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
+public import IntegrableSystems.Classification.CubeTypeHomRedFaceLin
+public import IntegrableSystems.Classification.CubeTypeN2HomRedIff
 
 /-!
 # Exhaustive homogeneous content cover for a cubic-face kernel
@@ -12,6 +14,8 @@ can be nontrivial only in content degree three. No irreducibility of the content
 
 This covers the cubic-face content branch of Q18, not its full declared quotient or O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedCubCover
 

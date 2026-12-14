@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
 
 /-!
 # Recovering coefficient support from a rational graph
@@ -13,6 +15,8 @@ and numerator. Thus an input omitted by the graph is omitted by both
 coefficients. No reducedness, degree bounds, or characteristic assumption
 is required.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.RationalGraphThree
 

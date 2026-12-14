@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart1
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart1
 
 /-!
 # Pure-level-2 realizations and the repeated affine datum
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart1
 Part 2 of `CubeTypeO2ResidualD2Realization`. Builds the simple and general pure-level-2 bridges,
 followed by derivative transport and the repeated affine datum.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Realization
 

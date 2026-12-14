@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
-import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
-import IntegrableSystems.Classification.CubeTypeO2Thm12Close
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
-import IntegrableSystems.Classification.CubeTypeO2Thm12Input
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Close
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Input
 
 /-!
 # Jet hierarchy: the level tower and Theorem 12
@@ -17,6 +19,8 @@ Facade for the level-tower arguments (jet tower §13, Theorems 9 to 13).
   It is assembled from normalisation (`Thm12Norm`, proved), Theorem 10 on consistent pairs
   (`Thm12Pair`) and a closing step (`Thm12Close`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.JetHierarchy
 

@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.O2SolutionTheory.AffineSolutions
-import IntegrableSystems.Classification.O2SolutionTheory.EdgeQuadricSolutions
-import IntegrableSystems.Classification.O2SolutionTheory.BinomialSolutions
-import IntegrableSystems.Classification.O2SolutionTheory.MiwaBKPSolutions
-import IntegrableSystems.Classification.O2SolutionTheory.SchwarzianBKPSolutions
-import IntegrableSystems.Classification.O2SolutionTheory.GuardedSolutions
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.AffineSolutions
+public import IntegrableSystems.Classification.O2SolutionTheory.EdgeQuadricSolutions
+public import IntegrableSystems.Classification.O2SolutionTheory.BinomialSolutions
+public import IntegrableSystems.Classification.O2SolutionTheory.MiwaBKPSolutions
+public import IntegrableSystems.Classification.O2SolutionTheory.SchwarzianBKPSolutions
+public import IntegrableSystems.Classification.O2SolutionTheory.GuardedSolutions
 
 /-!
 # Unified Solution Theory for the Unconditional O2 Classification
@@ -25,6 +27,8 @@ the entire normal-form list `O2List (IrrList (K := K))` of the unconditional O2 
 * **`o2_solution_theory_summary`**: unified master statement establishing solution-theory coverage
   for every normal form `R` in `O2List (IrrList (K := K))`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

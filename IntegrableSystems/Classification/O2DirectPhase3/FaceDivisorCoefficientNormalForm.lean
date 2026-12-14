@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorOneVariableDescent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorOneVariableDescent
 
 /-!
 # Coefficient normal forms on the actual main face
@@ -13,6 +15,8 @@ denominator on the opposite slots. Its existing ambient annihilator
 identity therefore gives a polynomial normal form with explicit support.
 The pair is kept throughout the argument.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

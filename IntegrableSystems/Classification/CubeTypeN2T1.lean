@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2T0Global
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T0Global
 
 /-!
 # N2 support `{1, …, 7}`, class T1: the diagonal slopes are nonzero
@@ -17,6 +19,8 @@ Blueprint chapter `Classification_CubeTypeN2T1`.
 Scope: necessary nonvanishing only. The common projective diagonal root identity, the T1
 exclusion, the support theorem, N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
-import IntegrableSystems.Classification.CubeTypeCornerReversal
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
 
 /-!
 # Phase 2 Stabiliser-Invariant Classification (`(Class)` & Universal `sBKP^γ` Rigidity)
@@ -23,6 +25,8 @@ O2 Direct-Proof Programme (Fable §5.3 `(Class)` + universal G5 for all `γ ∈ 
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

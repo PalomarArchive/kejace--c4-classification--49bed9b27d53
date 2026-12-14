@@ -2,13 +2,17 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairPolynomials
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairPolynomials
 
 /-! # Separately affine representatives in the upper common coordinates
 
 Retain upper slots three and six as variables and treat the other inputs
 as coefficients. This is a generic partial-substitution calculation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.UpperPairPolynomials
 

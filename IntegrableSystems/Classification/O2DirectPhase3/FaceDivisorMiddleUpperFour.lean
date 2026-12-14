@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSupportReduction
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSupportReduction
 
 /-!
 # The fourth upper cube after middle-face support reduction
@@ -11,6 +13,8 @@ The actual support reduction and the private pair supply a triangular
 chart on the fourth upper cube. The implicit raw0 direction moves raw7.
 All seven inputs remain independent, with no parametrization assumption.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

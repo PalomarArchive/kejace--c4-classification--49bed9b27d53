@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2L196
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2L196
 
 /-!
 # A rule whose root is free of `z₀, z₁`: the factorisation `S = g · b` with `b` a graph (O2F-42, piece 2)
@@ -12,6 +14,8 @@ in the constant-root case `b = q z₃ + s` and `g` may involve `z₂`.
 
 Not claimed: anything about the cube families of Proposition 19.1.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

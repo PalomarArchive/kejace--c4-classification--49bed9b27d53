@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairBase
 
 /-!
 # Phase 2 (`O2-ANTI-PAIR`): Base Definitions, Coverage, and Fiber-Constancy Rigidity
@@ -26,6 +28,8 @@ This file provides:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

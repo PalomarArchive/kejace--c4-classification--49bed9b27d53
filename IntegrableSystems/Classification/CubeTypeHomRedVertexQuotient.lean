@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexSeparation
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexSeparation
 
 /-!
 # The complete homogeneous vertex-content quotient
@@ -9,6 +11,8 @@ four polynomial transforms under checkerboard and the declared reflection,
 up to nonzero scalar. The source content may be reducible. Target multi-affinity,
 generic agreement, content form and degree are consequences, not premises.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertexQuotient
 

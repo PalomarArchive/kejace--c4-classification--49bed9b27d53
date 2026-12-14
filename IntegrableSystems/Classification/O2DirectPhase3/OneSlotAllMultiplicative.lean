@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRestProportional
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareRelations
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCommonFrame
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRestProportional
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareRelations
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCommonFrame
 
 /-!
 # The all-multiplicative one-slot branch
@@ -13,6 +15,8 @@ Reviewed dossier §10.5(c): pair discriminants propagate factors across rows,
 and the nine actual square relations join all coordinate root pairs.
 The common-frame theorem then gives the actual E2 conclusion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAllMultiplicative
 

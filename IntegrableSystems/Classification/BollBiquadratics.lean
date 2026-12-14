@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.BollFlip
+module
+
+public import IntegrableSystems.Classification.BollFlip
 
 /-!
 # S3.N2-CAC (ii): edge biquadratics and Boll's Lemma 3.1 for a single quad
@@ -21,6 +23,8 @@ For `q ∈ K[X₀, X₁, X₂, X₃]` and `f : K → K → K` write `cdet2 f = f
 Scope: the single-equation form of Boll's thesis Lemma 3.1 (2012), without any consistency
 hypothesis. No nondegeneracy notion, no tetrahedron property and no classification claim.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

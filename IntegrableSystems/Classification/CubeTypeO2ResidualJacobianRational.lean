@@ -1,9 +1,11 @@
-import Mathlib.RingTheory.Extension.Presentation.Submersive
-import Mathlib.RingTheory.Smooth.StandardSmooth
-import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
-import Mathlib.RingTheory.Smooth.Flat
-import Mathlib.RingTheory.Localization.Away.Basic
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import Mathlib.RingTheory.Extension.Presentation.Submersive
+public import Mathlib.RingTheory.Smooth.StandardSmooth
+public import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
+public import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Flatness of rational maps away from denominator times Jacobian minor
@@ -30,6 +32,8 @@ and let `e : Fin n → Fin m` be an injection. Put
 
 No `q ≠ 0` or `D ≠ 0` assumption is needed for flatness (the zero ring is flat).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualJacobianRational
 
@@ -126,17 +130,17 @@ section Graph
 variable {n m : ℕ} (N : Fin n → MvPolynomial (Fin m) K) (q : MvPolynomial (Fin m) K)
 
 /-- Embed `K[x₁, …, xₘ]` into `(K[T₁, …, Tₙ])[t, x₁, …, xₘ]` via `x_j ↦ X (Sum.inr j)`. -/
-private def liftS :
+def liftS :
     MvPolynomial (Fin m) K →+* MvPolynomial (Unit ⊕ Fin m) (MvPolynomial (Fin n) K) :=
   eval₂Hom (C.comp C) (fun j ↦ X (Sum.inr j))
 
 @[simp]
-private theorem liftS_C (c : K) :
+theorem liftS_C (c : K) :
     liftS (K := K) (n := n) (m := m) (C c) = C (C c) := by
   simp [liftS]
 
 @[simp]
-private theorem liftS_X (j : Fin m) :
+theorem liftS_X (j : Fin m) :
     liftS (K := K) (n := n) (m := m) (X j) = X (Sum.inr j) := by
   simp [liftS]
 
@@ -164,12 +168,12 @@ private theorem pderiv_inr_liftS (k : Fin m) (f : MvPolynomial (Fin m) K) :
       simp
 
 /-- The generator values in `Localization.Away q`: `inl () ↦ 1/q`, `inr j ↦ X j`. -/
-private def ratVal : Unit ⊕ Fin m → Localization.Away q :=
+def ratVal : Unit ⊕ Fin m → Localization.Away q :=
   Sum.elim (fun _ ↦ IsLocalization.Away.invSelf (S := Localization.Away q) q)
     (fun j ↦ algebraMap (MvPolynomial (Fin m) K) (Localization.Away q) (X j))
 
 /-- Evaluating `liftS f` at `ratVal` recovers `algebraMap S (Localization.Away q) f`. -/
-private theorem aeval_ratVal_liftS (f : MvPolynomial (Fin m) K) :
+theorem aeval_ratVal_liftS (f : MvPolynomial (Fin m) K) :
     letI : Algebra (MvPolynomial (Fin n) K) (Localization.Away q) := (ratAwayQHom N q).toAlgebra
     aeval (ratVal q) (liftS (K := K) (n := n) f) =
       algebraMap (MvPolynomial (Fin m) K) (Localization.Away q) f := by
@@ -184,7 +188,7 @@ private theorem aeval_ratVal_liftS (f : MvPolynomial (Fin m) K) :
     rfl
 
 /-- Surjectivity of `aeval (ratVal q)` onto `Localization.Away q`. -/
-private theorem aeval_ratVal_surjective :
+theorem aeval_ratVal_surjective :
     letI : Algebra (MvPolynomial (Fin n) K) (Localization.Away q) := (ratAwayQHom N q).toAlgebra
     Function.Surjective (aeval (ratVal q) :
       MvPolynomial (Unit ⊕ Fin m) (MvPolynomial (Fin n) K) →ₐ[MvPolynomial (Fin n) K]
@@ -225,30 +229,30 @@ def ratGraphRelation :
   | Sum.inr i => liftS (N i) * X (Sum.inl ()) - C (X i)
 
 /-- Map `S[t] = MvPolynomial Unit S` into `(K[T₁, …, Tₙ])[t, x₁, …, xₘ]`. -/
-private def inclSt :
+def inclSt :
     MvPolynomial Unit (MvPolynomial (Fin m) K) →+*
       MvPolynomial (Unit ⊕ Fin m) (MvPolynomial (Fin n) K) :=
   eval₂Hom (liftS (K := K) (n := n)) (fun _ ↦ X (Sum.inl ()))
 
 @[simp]
-private theorem inclSt_C (f : MvPolynomial (Fin m) K) :
+theorem inclSt_C (f : MvPolynomial (Fin m) K) :
     inclSt (K := K) (n := n) (C f) = liftS f := by
   simp [inclSt]
 
 @[simp]
-private theorem inclSt_X :
+theorem inclSt_X :
     inclSt (K := K) (n := n) (m := m) (X ()) = X (Sum.inl ()) := by
   simp [inclSt]
 
 /-- Eliminate `T_i ↦ N_i * t` from `(K[T₁, …, Tₙ])[t, x₁, …, xₘ]` into `S[t]`. -/
-private def elimT :
+def elimT :
     MvPolynomial (Unit ⊕ Fin m) (MvPolynomial (Fin n) K) →+*
       MvPolynomial Unit (MvPolynomial (Fin m) K) :=
   eval₂Hom
     (eval₂Hom (C.comp C) (fun i ↦ C (N i) * X ()))
     (Sum.elim (fun _ ↦ X ()) (fun j ↦ C (X j)))
 
-private theorem inclSt_elimT_C_sub_mem (r : MvPolynomial (Fin n) K) :
+theorem inclSt_elimT_C_sub_mem (r : MvPolynomial (Fin n) K) :
     C r - inclSt (K := K) (n := n) (elimT N (C r)) ∈ Ideal.span (Set.range (ratGraphRelation N q)) := by
   set I := Ideal.span (Set.range (ratGraphRelation N q))
   induction r using MvPolynomial.induction_on with
@@ -276,7 +280,7 @@ private theorem inclSt_elimT_C_sub_mem (r : MvPolynomial (Fin n) K) :
     exact I.sub_mem (I.mul_mem_right _ ih)
       (I.mul_mem_left _ (Ideal.subset_span ⟨Sum.inr i, rfl⟩))
 
-private theorem sub_inclSt_elimT_mem
+theorem sub_inclSt_elimT_mem
     (F : MvPolynomial (Unit ⊕ Fin m) (MvPolynomial (Fin n) K)) :
     F - inclSt (K := K) (n := n) (elimT N F) ∈ Ideal.span (Set.range (ratGraphRelation N q)) := by
   set I := Ideal.span (Set.range (ratGraphRelation N q))
@@ -298,7 +302,7 @@ private theorem sub_inclSt_elimT_mem
     rw [h]
     exact I.mul_mem_right _ ih
 
-private theorem aeval_ratVal_inclSt (G : MvPolynomial Unit (MvPolynomial (Fin m) K)) :
+theorem aeval_ratVal_inclSt (G : MvPolynomial Unit (MvPolynomial (Fin m) K)) :
     letI : Algebra (MvPolynomial (Fin n) K) (Localization.Away q) := (ratAwayQHom N q).toAlgebra
     aeval (ratVal q) (inclSt (K := K) (n := n) G) =
       aeval (fun _ : Unit ↦ IsLocalization.Away.invSelf (S := Localization.Away q) q) G := by
@@ -494,7 +498,7 @@ variable {n m : ℕ} (N : Fin n → MvPolynomial (Fin m) K) (q : MvPolynomial (F
 
 /-- If `T` is a localization of `S` away from `h` and `q ∣ h`, then `T` is also a localization
 of `Localization.Away q` away from `algebraMap S (Localization.Away q) h`. -/
-private theorem isLocalization_away_of_dvd {S : Type*} [CommRing S] {q h : S} (hq : q ∣ h)
+theorem isLocalization_away_of_dvd {S : Type*} [CommRing S] {q h : S} (hq : q ∣ h)
     (T : Type*) [CommRing T] [Algebra S T] [IsLocalization.Away h T] :
     letI : Algebra (Localization.Away q) T :=
       (IsLocalization.Away.lift q (isUnit_away_of_dvd hq T)).toAlgebra
@@ -559,7 +563,7 @@ private theorem isLocalization_away_of_dvd {S : Type*} [CommRing S] {q h : S} (h
           ring
 
 /-- Compatibility of `ratLocHom` with `IsLocalization.Away.lift ∘ ratAwayQHom`. -/
-private theorem lift_comp_ratAwayQHom {h : MvPolynomial (Fin m) K} (hq : q ∣ h)
+theorem lift_comp_ratAwayQHom {h : MvPolynomial (Fin m) K} (hq : q ∣ h)
     (T : Type*) [CommRing T] [Algebra (MvPolynomial (Fin m) K) T] [IsLocalization.Away h T] :
     (IsLocalization.Away.lift q (isUnit_away_of_dvd hq T)).comp (ratAwayQHom N q) =
       ratLocHom N hq T := by

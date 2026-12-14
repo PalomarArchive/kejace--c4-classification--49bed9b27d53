@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRoot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRoot
 
 /-!
 # O2 Direct-Proof Phase 3 — `BranchBDiagRho4`: rigidity of the root `ρ₄` (affine maps)
@@ -20,6 +22,8 @@ Lane P12 (`docs/conjectures/o2-direct-phase3.md` §9.3, Theorem 9.2, the root `�
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

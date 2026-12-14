@@ -1,7 +1,9 @@
-import IntegrableSystems.Cube.Basic
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Tauto
+module
+
+public import IntegrableSystems.Cube.Basic
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Tauto
 
 /-!
 # Finite four-cube combinatorics for three-dimensional equations
@@ -9,6 +11,8 @@ import Mathlib.Tactic.Tauto
 This module enumerates the eight three-dimensional faces in the coordinate convention
 used by the BKP equation. It makes no consistency assertion about the face relation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Cube.Triple
 

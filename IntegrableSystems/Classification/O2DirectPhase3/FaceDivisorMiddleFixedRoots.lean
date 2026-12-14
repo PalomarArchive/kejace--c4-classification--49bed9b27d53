@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphReflection
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleChart
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphReflection
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleChart
 
 /-!
 # Actual middle fixed roots and the cleared first-upper identity
@@ -12,6 +14,8 @@ The exact05/27 annihilator fixes lower124/134 and the finite third upper
 root. The common-upper cross then gives the first-upper polynomial zero
 without dividing by its slope. All four Mobius denominators are retained.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor.Context
 noncomputable section

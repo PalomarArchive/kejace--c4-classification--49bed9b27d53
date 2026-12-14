@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Pt.PtOrbit
-import IntegrableSystems.Classification.CubeTypeO2SepQuartic
+module
+
+public import IntegrableSystems.Classification.O2Pt.PtOrbit
+public import IntegrableSystems.Classification.CubeTypeO2SepQuartic
 
 /-!
 # O2-pt Separation for Quartic Binomials
@@ -24,6 +26,8 @@ We prove complete, sharp `O2-pt` separation for all seven generically agreeing q
   characterizing `U0PtEquiv (evalP (binomialPoly i κ)) (evalP (binomialPoly j κ'))` for all
   `i, j ∈ agreeingIndices` and `κ, κ' ≠ 0`!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Pt
 

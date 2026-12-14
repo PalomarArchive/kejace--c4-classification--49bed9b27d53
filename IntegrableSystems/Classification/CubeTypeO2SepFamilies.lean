@@ -1,5 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ProdMerge
-import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
+public import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+public import Mathlib.RingTheory.Finiteness.Basic
 
 /-!
 # Cross-family separation for the irreducible full-support list
@@ -22,6 +25,8 @@ Invariants used: the pair ranks (`PairRankLE`, invariant under declared equivale
 
 Not claimed: affine rules versus binomials (both have pair ranks `≤ 2`), the guarded sector, O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepFamilies
 
@@ -109,6 +114,8 @@ theorem pairRankLE_two_binom (S T : Finset (Fin 8)) (κ : K) :
     refine Submodule.sub_mem _ (h0 (pairCoeff_prod_mem hij S n)) ?_
     rw [← smul_eq_C_mul]
     exact Submodule.smul_mem _ _ (h1 (pairCoeff_prod_mem hij T n))
+  haveI : Module.Finite K (Submodule.span K (Set.range w)) :=
+    Module.Finite.span_of_finite K (Set.finite_range w)
   exact (Submodule.finrank_mono (Submodule.span_le.mpr (Set.range_subset_iff.mpr hmem))).trans
     (by simpa only [Set.finrank, Fintype.card_fin] using finrank_range_le_card w)
 

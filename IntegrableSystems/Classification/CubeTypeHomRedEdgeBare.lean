@@ -1,11 +1,13 @@
-import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
-import IntegrableSystems.Classification.CubeTypeHomRedLinPull
-import IntegrableSystems.Classification.CubeTypeHomRedDecl
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
-import IntegrableSystems.Classification.CubeTypeU0DeclBridge
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
+public import IntegrableSystems.Classification.CubeTypeHomRedLinPull
+public import IntegrableSystems.Classification.CubeTypeHomRedDecl
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
+public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # The bare edge kernel and its inverse
@@ -26,6 +28,8 @@ Blueprint chapter `Classification_CubeTypeHomRedEdgeBare` (queue Q18, O2-E (b2))
 
 Scope: one kind of the reducible list (`e ∈ {4,5,6}`, `p ≠ 0`); not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeBare
 

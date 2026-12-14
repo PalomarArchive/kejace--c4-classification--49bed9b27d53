@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaMixed
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaMixed
 
 /-!
 # Unconditional exclusion of pure singleton lower gradients (§33.1 + §42.2) and beta gradient reduction
@@ -33,6 +35,8 @@ and nonzero lower level pivot (`HasLowerPivotNonzero R`):
    `HasDoublySingularUpperPivot R y₀` either satisfies `HasConstantExitZeroGrad R y₀` OR has a
    nonzero pure-pair lower gradient `(0, 0, 0; u, w, v)` (the remaining §34 leaf).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaSingleton
 

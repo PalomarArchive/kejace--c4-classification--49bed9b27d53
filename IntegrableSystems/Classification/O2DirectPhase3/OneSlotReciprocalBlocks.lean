@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
-import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
+public import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
 
 /-!
 # Coefficient blocks under common inversion
@@ -12,6 +14,8 @@ Full squarefree reciprocity complements every support bit. The two output
 coefficient blocks on X5 = 0 therefore become the blocks at X5 = infinity.
 This is the coordinate algebra for the inversion step of §10.6.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotReciprocalBlocks
 

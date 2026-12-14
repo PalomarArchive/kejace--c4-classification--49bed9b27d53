@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
 
 /-!
 # Uniqueness and separation of the factor involving the top variable
@@ -9,6 +11,8 @@ that variable is unique up to a nonzero scalar. This controls equality between r
 with arbitrary reducible content. It does not assert that kernel degree or support is preserved
 by a declared transformation: those conclusions require the separate homogeneous-target closures.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedKernelSeparation
 

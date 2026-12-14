@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairStep2
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairStep2
 
 /-!
 # O2 Direct Proof Phase 2 — Antipodal-Pair Rank ≤ 2 Master Classification (`AntipodalPair`)
@@ -12,6 +14,8 @@ multi-affine, generically agreeing 3D cube rule `P ∈ K[X₀, …, X₇]` satis
 
 Zero jet-tower imports, zero Singular certificates, pure-kernel Lean 4.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

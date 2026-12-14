@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS12
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS12
 
 /-!
 # Phase 3 (`W2RootRigidV`): the triple slice `V = {x₁ = x₂ = x₃}` and lemma G3
@@ -12,6 +14,8 @@ then the diagonal root `r₃` at `(x; x_{ij}, x_{ik}, x_{jk}; a)`.
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

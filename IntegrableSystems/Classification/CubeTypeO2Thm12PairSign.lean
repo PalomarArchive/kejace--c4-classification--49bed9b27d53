@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairA
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairStage
-import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairA
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairStage
+public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
 
 /-!
 # Theorem 10 (c)-(e): the shared layer for the sign classes (tickets O2F-21, 22, 23)
@@ -22,6 +24,8 @@ after `G₅` and `P₃ = w·e₃(c_v X_v)` on both sides (Theorem 10 (c), and th
 
 Not claimed: any stage fact (see `CubeTypeO2Thm12PairC`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairSign
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Common
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Common
 
 /-!
 # Phase 3 (`FaceRank2Couple`): Constant-Möbius Coupling & 4-Cube Slope Identities
@@ -26,6 +28,8 @@ identities on `Face12RankLE2` and `Face13RankLE2`:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

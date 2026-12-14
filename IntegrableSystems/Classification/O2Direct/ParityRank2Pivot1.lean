@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part1
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part2
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part3
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part4
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part5
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part1
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part2
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part3
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part4
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part5
 
 /-!
 # O2-PAR2 Case 1 (Steps 4–5): Complete Classification of `IsPivotRank1`

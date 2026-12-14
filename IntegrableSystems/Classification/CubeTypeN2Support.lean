@@ -1,4 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import Mathlib.Algebra.MvPolynomial.Polynomial
 
 /-!
 # N2 support: the determinant lemma and the first excluded supports
@@ -26,6 +29,8 @@ Scope: three non-principal supports and one cover rule excluded. The support sta
 `N2OpenObligations.support` stays open (and is false over finite fields); this is not an N2
 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

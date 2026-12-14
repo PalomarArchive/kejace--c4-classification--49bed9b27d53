@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
 
 /-!
 # O2-F: Non-Autonomous / Face-Dependent 3D Cube Systems — Core Definitions
@@ -21,6 +23,8 @@ polynomials on the eight 3-cube facets of the 4-cube (the exact 3D analogue of B
   a nonzero scalar preserves and reflects `GenericAgreeS` over **any** field `K`
   (`genericAgreeS_vertexScale16_iff`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Face
 

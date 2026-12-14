@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermSeparation
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermSeparation
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
 
 /-!
 # The actual two-term rule gives an E2 escape
@@ -17,6 +19,8 @@ characteristic zero, the conclusion is E2_23_26 or E2_12_24. Algebraic
 closure, face-factor hypotheses and invertibility of the first graph are
 not needed. This checks the corrected private-graph Theorem B endpoint.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoTermEscape
 

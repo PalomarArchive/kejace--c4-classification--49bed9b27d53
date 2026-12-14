@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2HomCubic
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomCubic
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # The full reciprocal: a pole-avoiding witness and transport of GA
@@ -21,6 +23,8 @@ irreducible and full support (`P = X₇` shows some hypothesis is needed). Not c
 converse, irreducibility of `P*`, any classification, anything modulo the declared relation,
 N2/O2-completeness, or any statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedFactors
-import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedFactors
+public import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
 
 /-!
 # Actual zero-gradient exclusions from covector certificates
@@ -9,6 +11,9 @@ Hessian maps. The first generic chart forces a coefficient product to vanish
 for every actual zero-gradient GoodRule with the displayed pivot hypotheses.
 No singular-fibre flatness or four-cubic condition is assumed.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.CubeType.O2ResidualWeightedCovectors
 open MvPolynomial O2ResidualPivot O2ResidualInvariant O2ResidualWeighted
 open O2ResidualWeightedDivisor O2ResidualWeightedCube O2ResidualWeightedNormal

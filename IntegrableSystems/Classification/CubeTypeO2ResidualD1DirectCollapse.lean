@@ -2,7 +2,9 @@
 Copyright (c) 2026. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectBridge
 
 /-!
 # Direct Collapse of the Nonbinary D1 Second-Jet Certificates
@@ -23,6 +25,8 @@ finite certificates for `d1NonbinaryExitExcluded_of_direct_certs`:
    which all 7 linear and 21 quadratic coefficients vanish in a 1-entry-per-step triangular cascade
    with coefficients in `{1, 2, t}`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD1Direct
 

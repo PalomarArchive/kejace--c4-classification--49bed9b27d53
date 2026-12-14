@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticKernel
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticKernel
 
 /-!
 # A quadratic root and an affine root force a common graph factor
@@ -11,6 +13,8 @@ The two surfaces have the same source coordinate. Their cleared restrictions
 can be compared at their intersection without assuming independent values for
 functions of that coordinate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticCross
 

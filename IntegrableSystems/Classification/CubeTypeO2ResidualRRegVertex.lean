@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegProp843
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPairCons
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegProp843
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPairCons
 
 /-!
 # Upper vertex exclusion (Theorem 93.4, conditional on CAS-certified Propositions 93.1 & 93.3)
@@ -14,6 +16,8 @@ Paper: `docs/conjectures/o2-jet-tower.md` §93 (Propositions 93.1, 93.3, Lemma 9
 * `not_vertex`: Theorem 93.4 — an irreducible full-support GA split rule with a regular level datum
   cannot be of upper vertex type `IsVertex`, given `Prop931` and `Prop933`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

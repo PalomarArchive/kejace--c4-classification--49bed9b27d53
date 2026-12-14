@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegProp843
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPairCons
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegProp843
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegPairCons
 
 /-!
 # Edge type exclusion (`CubeTypeO2ResidualRRegEdge`)
@@ -15,6 +17,8 @@ Main results:
 * `not_edge4`, `not_edge5`, `not_edge6`, `not_edge` (Theorem 92.4): an irreducible full-support
   multiaffine GA split rule with a regular level datum cannot have edge type `e ∈ {4, 5, 6}`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

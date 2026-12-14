@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousFaceSeparate
-import IntegrableSystems.Classification.CubeTypeU0SeparateClasses
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousFaceSeparate
+public import IntegrableSystems.Classification.CubeTypeU0SeparateClasses
 
 /-!
 # Homogeneous quadratic normal forms modulo independent-slot Möbius maps
@@ -15,6 +17,8 @@ Möbius transformations. It does not classify parameters or placements under
 the smaller declared relation, preserve degree or generic agreement under
 arbitrary transformations, or complete O2/BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open MvPolynomial

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticCross
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotProjectiveFibres
-import Mathlib.Algebra.MvPolynomial.Nilpotent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticCross
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotProjectiveFibres
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Closure from two root surfaces with a quadratic root
@@ -14,6 +16,8 @@ Both root functions use slot 1 as their parameter. In this fixed orientation,
 a quadratic first root and a coprime second root of degree at most two suffice.
 No cube-consistency hypothesis or third surface is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticTwo
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
-import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
+public import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
 
 /-!
 # Vertex monomials modulo the declared relation
@@ -21,6 +23,8 @@ Scope: one kind of the reducible list (monomial content with the vertex kernel `
 classification of reducible forms (no general content, no edge or square kernels, no full-support
 products), not N2/O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedDecl
 

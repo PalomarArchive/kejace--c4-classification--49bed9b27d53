@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18RMob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfg
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Tower
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18RMob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfg
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Tower
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
 
 /-!
 # S1.8, Möbius exit, `g′ ≢ 0`: Proposition 65.9 (`Prop65_9`, O2F-86k)
@@ -23,6 +25,8 @@ Proves `prop65_9 [CharZero K] : Prop65_9 (K := K)`:
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

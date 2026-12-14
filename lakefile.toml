@@ -14,6 +14,10 @@ name = "O2CubeClassification"
 name = "IntegrableSystems"
 
 [[lean_lib]]
+name = "O2Statement"
+roots = ["O2Statement"]
+
+[[lean_lib]]
 name = "Challenge"
 roots = ["Challenge"]
 

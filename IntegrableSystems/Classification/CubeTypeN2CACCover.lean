@@ -1,11 +1,13 @@
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
-import IntegrableSystems.Classification.CubeTypeN2CACSlice
-import IntegrableSystems.Classification.CubeTypeN2CACMonomial
-import IntegrableSystems.Classification.CubeTypeN2CACFixed
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
-import IntegrableSystems.Classification.BollTetraAssembly
-import IntegrableSystems.Classification.CubeTypeN2CACT1Placement
-import IntegrableSystems.Classification.CubeTypeN2CACConstSlice
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+public import IntegrableSystems.Classification.CubeTypeN2CACSlice
+public import IntegrableSystems.Classification.CubeTypeN2CACMonomial
+public import IntegrableSystems.Classification.CubeTypeN2CACFixed
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+public import IntegrableSystems.Classification.BollTetraAssembly
+public import IntegrableSystems.Classification.CubeTypeN2CACT1Placement
+public import IntegrableSystems.Classification.CubeTypeN2CACConstSlice
 
 /-!
 # The CAC normal-form list and the leaf predicate
@@ -37,6 +39,8 @@ constant `d`-factor), the two opposite-slice splits and the normalisation. The f
 (`cacLeaf_of_fullSplit`) and necessity (`cacLeaf_of_not_nondegIn`) are NOT proved here. Not a
 CAC, N2 or O2 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

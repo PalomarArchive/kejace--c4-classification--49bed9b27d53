@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRReg
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertexCert931
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertexCert933
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRReg
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertexCert931
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertexCert933
 
 /-!
 # Unconditional Theorem 94.1 (`O2Residual.RReg`)
@@ -14,6 +16,8 @@ purely algebraic proofs in `CubeTypeO2ResidualRRegVertexCert931` and
 `rreg_unconditional : O2Residual.RReg (K := K)` over any algebraically closed characteristic-zero
 field `K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualRReg
 

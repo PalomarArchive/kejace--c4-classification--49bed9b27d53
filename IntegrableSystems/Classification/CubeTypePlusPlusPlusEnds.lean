@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusSlices
-import Mathlib.Algebra.DualNumber
-import Mathlib.Algebra.Polynomial.AlgebraMap
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusSlices
+public import Mathlib.Algebra.DualNumber
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # The class `(+++)`: first-order constraints at a degree-one end
@@ -27,6 +29,8 @@ Scope: first-order constraints and the quadratic and quartic end consequences on
 classification of the ends, the root patterns `(1⁸)`, `(4,1⁴)`, HC4, the `(+++)` cover, O2 and
 BHCC are open. Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

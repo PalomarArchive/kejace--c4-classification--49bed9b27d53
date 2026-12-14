@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 
 /-!
 # Theorem 10 (b): the line `p = 1`, `q² ≠ 1` (O2F-20)
@@ -15,6 +17,8 @@ translation is common to all levels, which needs `q ≠ 1`).
 The six pivots `[3, 17, 129, 18, 656, 80]` give a `6 × 6` system (determinant `2q³`), solved by
 `solveSB`, and pair rigidity (`pair_eq_of_kernels`) with the kernels of `PairKernels`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairB
 

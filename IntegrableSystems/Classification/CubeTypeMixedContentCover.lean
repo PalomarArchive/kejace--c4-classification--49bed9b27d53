@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2SquareCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SquareCover
 
 /-!
 # The mixed content cover (O2M-C): factor step and the mirror obstruction
@@ -23,6 +25,8 @@ Not claimed: the sufficiency half of the face guard for general square kernels, 
 and vertex guards beyond the existing linear cases, anything modulo the declared relation, O2,
 BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedContentCover
 

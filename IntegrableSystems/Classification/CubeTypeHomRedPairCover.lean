@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
-import IntegrableSystems.Classification.CubeTypeHomRedSqPullInv
-import IntegrableSystems.Classification.CubeTypeHomRedSqMonoTop
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
+public import IntegrableSystems.Classification.CubeTypeHomRedSqPullInv
+public import IntegrableSystems.Classification.CubeTypeHomRedSqMonoTop
 
 /-!
 # Exhaustive homogeneous content cover for a face pairing
@@ -9,6 +11,8 @@ Arbitrary homogeneous multiaffine content off a face pairing has degrees zero th
 The five existing shapes retain the exact exclusion of scalar multiples of the mirror pairing.
 This covers the content of the pairing branch of Q18, not its full declared quotient or O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedPairCover
 

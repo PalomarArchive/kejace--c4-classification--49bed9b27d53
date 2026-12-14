@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
 
 /-!
 # Renaming and reversing diagonal-root surfaces
@@ -12,6 +14,8 @@ Permutations fixing the output coordinate preserve homogeneous root conditions.
 An affine Möbius root can also be transported across the inverse graph by matrix
 composition, with no division at a pole.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootPermute
 

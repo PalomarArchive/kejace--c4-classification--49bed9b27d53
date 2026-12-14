@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMPts
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMPts
 
 /-!
 # S1.8 first pair: lower zero patterns `2` (Möbius exit), generated
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMPts
 Generated case analyses on `κ` (`scripts/cas/o2-conjS1/s18first/`, lane L17): for each lower zero
 pattern, `κ′ = 0` or the lower rule is of type (L) (stated as polynomial conditions on `κ`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

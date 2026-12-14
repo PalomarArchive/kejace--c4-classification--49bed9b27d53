@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactorAlg
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactorAlg
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
 
 /-!
 # Polynomial normal forms from a Möbius annihilator
@@ -13,6 +15,8 @@ The determinant of the Möbius coefficient matrix supplies a constant
 Bézout identity. A second derivative removes the input variable from
 the multiplier, without choosing rational lifts from a quotient field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MobiusNormalForm
 

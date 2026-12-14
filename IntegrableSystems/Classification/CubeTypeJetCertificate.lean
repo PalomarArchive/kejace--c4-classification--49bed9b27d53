@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
-import IntegrableSystems.Classification.CubeTypeTropicalCross
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
+public import IntegrableSystems.Classification.CubeTypeTropicalCross
 
 /-!
 # Jet certificates: kernel-checked exclusions from truncated cross polynomials
@@ -35,6 +37,8 @@ Scope: infrastructure. No exclusion is proved here; the instances (e.g.
 `CubeTypeJetTrilinear07`) supply the family, the lines and the cofactors. Nothing here is a
 statement about O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.JetCert
 
@@ -799,34 +803,68 @@ least significant first, of which the first `len` are used. Each term is `2 k + 
 `k` words of `|c|` (least significant first), then the number `m` of variables and `v₁, e₁, …,
 v_m, e_m`. Decoding uses accelerated `Nat` division; soundness never depends on the data. -/
 
-/-- The first `fuel` words of 32 bits of `n`. -/
-def words : ℕ → ℕ → List ℕ
-  | 0, _ => []
-  | fuel + 1, n => n % 2 ^ 32 :: words fuel (n / 2 ^ 32)
+/-- Streaming parser state for `unpack`. -/
+inductive UnpackState where
+  | hdr
+  | coeff (rem : ℕ) (ng : Bool) (a pl : ℕ)
+  | nvars (c : ℤ)
+  | var (rem : ℕ) (c : ℤ) (m : FMono)
+  | exp (rem : ℕ) (c : ℤ) (v : ℕ) (m : FMono)
 
-/-- The word parser. States: `0` header, `4` coefficient words (`rem` left, value `a`, place
-`pl`), `1` variable count, `2` variable, `3` exponent. -/
-def pwords : List ℕ → ℕ → ℕ → Bool → ℕ → ℕ → ℕ → FMono → FPoly → FPoly
-  | [], _, _, _, _, _, _, _, acc => acc.reverse
-  | w :: ws, st, rem, ng, a, pl, v, m, acc =>
-    if st = 0 then
-      (if w / 2 = 0 then pwords ws 1 0 (w % 2 = 1) 0 1 0 [] acc
-        else pwords ws 4 (w / 2) (w % 2 = 1) 0 1 0 [] acc)
-    else if st = 4 then
-      (if rem = 1 then pwords ws 1 0 ng (a + w * pl) pl 0 [] acc
-        else pwords ws 4 (rem - 1) ng (a + w * pl) (pl * 2 ^ 32) 0 [] acc)
-    else
-      let c : ℤ := if ng then -(a : ℤ) else a
-      if st = 1 then
-        (if w = 0 then pwords ws 0 0 false 0 1 0 [] ((c, []) :: acc)
-          else pwords ws 2 w ng a pl 0 [] acc)
-      else if st = 2 then pwords ws 3 rem ng a pl w m acc
-      else if rem = 1 then pwords ws 0 0 false 0 1 0 [] ((c, ((v, w) :: m).reverse) :: acc)
-      else pwords ws 2 (rem - 1) ng a pl 0 ((v, w) :: m) acc
+/-- Streaming word decoder: emits each `(c, m) :: ...` cons cell immediately upon finishing a term
+so every WHNF step processes only one term (~6 words) rather than forcing the entire polynomial via
+an accumulator and `List.reverse`. -/
+def unpackGo : ℕ → ℕ → ℕ → List ℕ → UnpackState → FPoly
+  | 0, _, _, _, _ => []
+  | _ + 1, 0, _, [], _ => []
+  | rem + 1, 0, _, n :: ns, st =>
+    let w := Nat.mod n 4294967296
+    let n' := Nat.div n 4294967296
+    match st with
+    | .hdr =>
+      match Nat.div w 2 with
+      | 0 => unpackGo rem 15 n' ns (.nvars (Int.ofNat 0))
+      | c => unpackGo rem 15 n' ns (.coeff c (Nat.beq (Nat.mod w 2) 1) 0 1)
+    | .coeff r ng a pl =>
+      let a' := Nat.add a (Nat.mul w pl)
+      match r with
+      | 1 => unpackGo rem 15 n' ns (.nvars (if ng then Int.negOfNat a' else Int.ofNat a'))
+      | r => unpackGo rem 15 n' ns (.coeff (Nat.sub r 1) ng a' (Nat.mul pl 4294967296))
+    | .nvars c =>
+      match w with
+      | 0 => (c, []) :: unpackGo rem 15 n' ns .hdr
+      | w => unpackGo rem 15 n' ns (.var w c [])
+    | .var r c m => unpackGo rem 15 n' ns (.exp r c w m)
+    | .exp r c v m =>
+      match r with
+      | 1 => (c, ((v, w) :: m).reverse) :: unpackGo rem 15 n' ns .hdr
+      | r => unpackGo rem 15 n' ns (.var (Nat.sub r 1) c ((v, w) :: m))
+  | rem + 1, k + 1, n, ns, st =>
+    let w := Nat.mod n 4294967296
+    let n' := Nat.div n 4294967296
+    match st with
+    | .hdr =>
+      match Nat.div w 2 with
+      | 0 => unpackGo rem k n' ns (.nvars (Int.ofNat 0))
+      | c => unpackGo rem k n' ns (.coeff c (Nat.beq (Nat.mod w 2) 1) 0 1)
+    | .coeff r ng a pl =>
+      let a' := Nat.add a (Nat.mul w pl)
+      match r with
+      | 1 => unpackGo rem k n' ns (.nvars (if ng then Int.negOfNat a' else Int.ofNat a'))
+      | r => unpackGo rem k n' ns (.coeff (Nat.sub r 1) ng a' (Nat.mul pl 4294967296))
+    | .nvars c =>
+      match w with
+      | 0 => (c, []) :: unpackGo rem k n' ns .hdr
+      | w => unpackGo rem k n' ns (.var w c [])
+    | .var r c m => unpackGo rem k n' ns (.exp r c w m)
+    | .exp r c v m =>
+      match r with
+      | 1 => (c, ((v, w) :: m).reverse) :: unpackGo rem k n' ns .hdr
+      | r => unpackGo rem k n' ns (.var (Nat.sub r 1) c ((v, w) :: m))
 
 /-- A polynomial from the first `len` words of the numerals `cs` (16 words each). -/
 def unpack (len : ℕ) (cs : List ℕ) : FPoly :=
-  pwords ((cs.flatMap (words 16)).take len) 0 0 false 0 1 0 [] []
+  unpackGo len 0 0 cs .hdr
 
 /-! ## Ideal-membership chains -/
 

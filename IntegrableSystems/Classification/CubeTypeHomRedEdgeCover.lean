@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubClosure
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeRecip
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
-import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexCover
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubClosure
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeRecip
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
+public import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
 
 /-!
 # Homogeneous content cover for a nonzero top-edge kernel
@@ -11,6 +13,8 @@ The content is arbitrary and may be reducible. Its six available variables give 
 through six, with degrees four through six represented by the existing reciprocal edge families.
 This is one content branch of Q18; it does not assert the full declared quotient or O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeCover
 

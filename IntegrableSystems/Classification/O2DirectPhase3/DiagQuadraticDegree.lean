@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagCoprimeRestriction
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticSlice
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagCoprimeRestriction
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticSlice
 
 /-!
 # Degree separation for quadratic roots
@@ -12,6 +14,8 @@ A coprime quadratic pair admits no nonzero relation with affine coefficients.
 The numerator and denominator of an invertible Möbius map are independent.
 These polynomial statements avoid rational-function evaluation at poles.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticDegree
 

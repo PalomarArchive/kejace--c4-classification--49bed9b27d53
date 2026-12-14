@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedQuadPull
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedQuadPull
 
 /-!
 # Cubic content rigidity: the vertex kernel with cubic content
@@ -11,6 +13,8 @@ rigidity statements; classes are coefficient vectors (on the three-sets) up to s
 checkerboard `χ` and the reversal `ρ`. Not a classification of reducible forms, not O2-complete,
 not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertexCub
 

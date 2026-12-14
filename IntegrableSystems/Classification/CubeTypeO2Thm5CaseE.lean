@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
-import IntegrableSystems.Classification.CubeTypeO2Thm5LowCBS4
-import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
+public import IntegrableSystems.Classification.CubeTypeO2Thm5LowCBS4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
 
 /-!
 # Theorem 5 (e): the checkerboard `(−1, −1, −1)`
@@ -17,6 +19,8 @@ coordinates `u = (P₀₁, P₀₂, P₀₃, P₀₅, P₀₆, P₁₆)` (`T₂`
 linear facts, `P₃ = −w·e₃(c_v X_v)` (`w = P₀₁₂`); order 3, `νw = 0`. Candidates: `L + ν·Q_e(−1)`
 (`ν ≠ 0`, `w = 0`), and `oddP σ` (`ν = 0`, `σ² = −w`); rigidity `O2Thm5Rigidity.eq_of_agree_cb`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5CaseE
 

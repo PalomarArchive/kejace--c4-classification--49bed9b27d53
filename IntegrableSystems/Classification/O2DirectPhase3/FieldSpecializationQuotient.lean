@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationEmbedded
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationEmbedded
 
 /-!
 # Base-field quotient witnesses after constant descent
@@ -11,6 +13,8 @@ The embedded descent conclusion gives an actual polynomial quotient over
 `K`, with a nonzero evaluated denominator. It also gives membership in the
 ordinary intermediate field generated over `K` by the private coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

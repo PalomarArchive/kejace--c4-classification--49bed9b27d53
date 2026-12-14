@@ -1,43 +1,45 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C0
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C1
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C2
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C3
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C4
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C5
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C6
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C7
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C8
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C9
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C10
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C11
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C12
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C13
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C14
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C15
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C16
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C17
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C18
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C19
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C20
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C21
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C22
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C23
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C24
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C25
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C26
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C27
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C28
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C29
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C30
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C31
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C32
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C33
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C34
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C35
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C36
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C37
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C38
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C39
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C0
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C1
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C3
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C4
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C5
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C6
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C7
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C8
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C9
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C10
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C11
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C12
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C13
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C14
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C15
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C16
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C17
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C18
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C19
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C20
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C21
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C22
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C23
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C24
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C25
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C26
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C27
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C28
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C29
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C30
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C31
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C32
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C33
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C34
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C35
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C36
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C37
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C38
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C39
 
 /-!
 # Generated data: Theorem 9 (pair kernels), degree 3: branch and node theorems
@@ -45,6 +47,8 @@ import IntegrableSystems.Classification.CubeTypeO2Thm12PP3C39
 Generated by `python3 scripts/cas/o2-thm12/pair_param_cert.py 3 --points-per-module 40 --budget 8000` from `cas-data/o2-thm12/chain-pair3.json` (input hash 38b593c670288216); do not edit by hand.
 `fam<i>` : on `sat ≠ 0` of family `i`, `KRes` (zero kernel of `D_L` on forms vanishing at one pivot list).
 -/
+
+@[expose] public section
 
 set_option maxRecDepth 100000
 

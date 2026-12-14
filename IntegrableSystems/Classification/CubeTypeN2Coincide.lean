@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2Flatten
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Flatten
 
 /-!
 # N2 support: the coincidence exclusion
@@ -27,6 +29,8 @@ Scope: exclusion over infinite fields for irreducible multi-affine `R` with the 
 hypotheses only. The support `{1, …, 7}` stays open on the doubly degenerate residual. Not an
 N2 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,10 +1,12 @@
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Geometry.SingleSite
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Pi
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Ring
-import Lean.Elab.Tactic.Omega
+module
+
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Geometry.SingleSite
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Pi
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Ring
+public import Lean.Elab.Tactic.Omega
 
 /-!
 # The all-dimensional linear mixed-difference control
@@ -14,6 +16,8 @@ sign. Its coefficients are units at every vertex. This is a linear control for
 the bare cube-completion specification; it is not an essentially nonlinear BHCC
 construction. The full consistency assertion uses every initial datum.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.MixedDifference
 

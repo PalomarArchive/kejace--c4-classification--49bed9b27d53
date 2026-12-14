@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
 
 /-!
 # Dominance from a Jacobian right inverse, block-difference left-inverse bridge, and scaling invariance
@@ -21,6 +23,8 @@ This module provides reusable, parameter-uniform algebraic lemmas for `O2Residua
   `W l i ↦ C (c i) * W l i` (in particular, scaling the last three outputs `(P, Q, R)` by a
   common nonzero projective factor `μ ≠ 0`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantJFamily
 

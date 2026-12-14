@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Base
-import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Base
+public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
 
 /-!
 # Phase 3 (`FaceRank2Common`): Shared Constant-Möbius & Separation Bridges for `FaceRankLE2`
@@ -26,6 +28,8 @@ face splits `Face12RankLE2`, `Face23RankLE2`, `Face13RankLE2`):
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

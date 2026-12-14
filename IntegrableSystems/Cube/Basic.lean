@@ -1,7 +1,9 @@
-import IntegrableSystems.Geometry.Configuration
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Basic
+module
+
+public import IntegrableSystems.Geometry.Configuration
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Basic
 
 /-!
 # A relation-based specification for arbitrary-dimensional scalar cube equations
@@ -11,6 +13,8 @@ nonlinearity, genericity, or an essential-dimension condition. Those are separat
 for a proposed answer to Bobenko's problem. `QuadCompletion` connects the specialized
 `Quad` API to this specification in dimension two, with explicit face-solvability domains.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Cube
 

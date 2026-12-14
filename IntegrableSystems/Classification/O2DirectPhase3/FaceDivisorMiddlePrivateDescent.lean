@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePairField
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEdge15
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationQuotient
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePairField
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEdge15
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationQuotient
 
 /-!
 # Actual base-field private-root descent on the middle face
@@ -16,6 +18,8 @@ coefficient field then gives a quotient over K with a surviving denominator.
 Algebraic closure of K is explicit; no rational parametrization of h is used.
 Reducedness, degree bounds and transfer to the other lower copy remain separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

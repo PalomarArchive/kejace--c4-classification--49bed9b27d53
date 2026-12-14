@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusEnds
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusEnds
 
 /-!
 # The class `(+++)`: root multiplicities of the diagonal polynomial
@@ -21,6 +23,8 @@ Scope: a necessary condition on the diagonal only. The pattern theorems, exhaust
 `(+++)` cover, O2 and BHCC are open. Only HC2, HC3, HC5, HC6 and zero-diagonal HC4 are used.
 Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

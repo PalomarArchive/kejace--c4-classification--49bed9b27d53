@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Lemma63
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Factor
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Lemma63
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Factor
 
 /-!
 # O2 Direct-Proof Phase 3 — orbit 2: the derivation along cube `234` (lane P7)
@@ -23,6 +25,8 @@ eleven 4-cube coordinates, with `num, den` free of `x₂₄` (coordinate `9`).
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

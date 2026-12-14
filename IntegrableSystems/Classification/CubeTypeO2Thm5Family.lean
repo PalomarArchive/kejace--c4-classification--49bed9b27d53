@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelBridge
 
 /-!
 # Theorem 5: the family of a rule in the form (N), and stage certificates
@@ -18,6 +20,8 @@ Notes `docs/conjectures/o2-thm5-lean.md` §5 (items 1, 2).
 
 Scope: infrastructure; no case of Theorem 5 is proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Family
 

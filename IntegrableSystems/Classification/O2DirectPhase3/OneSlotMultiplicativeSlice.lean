@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeFrame
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperCoefficients
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeFrame
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperCoefficients
 
 /-!
 # The multiplicative slice at x14 = 0
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotUpperCoefficients
 The first two-path identity forces both cleared coefficients of the fourth
 upper equation to vanish on this slice (reviewed dossier §10.6).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeSlice
 

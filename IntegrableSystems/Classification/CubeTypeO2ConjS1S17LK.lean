@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LL
-import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LL
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
 
 /-!
 # Lemma 45.1 at the rule in the S1.6/S1.7 setting (O2F-82, lane L34)
@@ -18,6 +20,8 @@ S1.8 setting with a Möbius exit `ψ`):
 
 The helpers on translates are file-local copies of the private ones of `CubeTypeO2ConjS1KZero`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

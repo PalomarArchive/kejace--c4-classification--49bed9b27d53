@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2PairTower
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2PairTower
 
 /-!
 # Theorem 12: first jets of consistent pairs (Theorem 8.2, T12.1)
@@ -20,6 +22,8 @@ jet tower `docs/conjectures/o2-jet-tower.md` §8.2 (Theorem 8.2).
 
 Not claimed: the normal form, Theorems 9, 10, 12.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12FirstJet
 

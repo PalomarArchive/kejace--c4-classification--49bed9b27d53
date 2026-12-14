@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
 
 /-!
 # The Frobenius identity for actual split determinants
@@ -11,6 +13,8 @@ The elementary identity for the one-form A dB - B dA supplies a short
 algebraic implementation of the reviewed additive alignment step §10.5(b).
 The incompatible zero/infinity root pattern violates this identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotFrobenius
 

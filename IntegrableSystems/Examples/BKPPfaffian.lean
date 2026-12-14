@@ -1,5 +1,7 @@
-import IntegrableSystems.Algebra.Pfaffian
-import IntegrableSystems.Examples.BKPCube
+module
+
+public import IntegrableSystems.Algebra.Pfaffian
+public import IntegrableSystems.Examples.BKPCube
 
 /-!
 # A finite Pfaffian realization of the BKP cube
@@ -8,6 +10,8 @@ The six-index condensation identity supplies eight actual Pfaffians satisfying
 the library's BKP equation. This is a local algebraic solution family, not a
 global tau function or a new cube-consistency theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BKP.PfaffianSolution
 

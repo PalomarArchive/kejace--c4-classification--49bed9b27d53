@@ -2,7 +2,7 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional"
+    "O2Challenge.o2_irrClass_unconditional"
   ],
   "definition_names": [],
   "permitted_axioms": [

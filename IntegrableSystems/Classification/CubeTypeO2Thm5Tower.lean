@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
 
 /-!
 # Theorem 5, layer 3: truncation, the linear part `D_L`, and rigidity
@@ -23,6 +25,8 @@ part of degree `k`. Write `Jₙ(P)` for the coefficient of `εⁿ` of the cross 
 `KernelZero` at the sign characters is the content of the certificates `kernel-χ-k{4..8}`; it is
 a hypothesis here. Not claimed: any kernel computation, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Tower
 

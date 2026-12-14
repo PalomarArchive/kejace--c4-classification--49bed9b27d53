@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairCoefficients
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveForm
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairCoefficients
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveForm
 
 /-!
 # Two opposite corners in the multiplicative frame
@@ -12,6 +14,8 @@ The normalized pair conclusions restrict the high-coordinate support to two
 opposite corners. Coordinate Euler operators give the coefficient extraction
 without enumerating all monomials of the original polynomial (§10.6).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeSupport
 

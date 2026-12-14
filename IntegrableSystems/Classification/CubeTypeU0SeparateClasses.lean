@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SeparateMain
 
 /-!
 # Exactly three `MobEquiv` classes in the `U₀` degree-`≤ 2` families
@@ -17,6 +19,8 @@ of the eight slots), which is LARGER than the declared relation. Nothing here id
 for the declared relation, classifies the (1a) strata modulo `G`, says anything in total degree
 `≥ 3`, is N2/O2-complete, or is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

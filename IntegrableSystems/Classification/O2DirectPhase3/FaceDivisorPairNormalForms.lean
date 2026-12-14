@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoefficientNormalForm
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoefficientNormalForm
 
 /-!
 # Two actual polynomial normal forms and their iterated graphs
@@ -12,6 +14,8 @@ first transferred and second transferred graphs are invertible Möbius
 graphs. Both successors keep all hypotheses needed to iterate the main
 reduction. No equality between their maps is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

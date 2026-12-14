@@ -1,8 +1,10 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import IntegrableSystems.Classification.CubeTypeParityPencil
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import IntegrableSystems.Classification.CubeTypeParityPencil
 
 /-!
 # Algebraic partial derivatives on rational function fields
@@ -21,6 +23,8 @@ analytic machinery (`log`, `exp`, ODEs).
 
 Scope: pure algebraic infrastructure; no O2 classification statement is claimed here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

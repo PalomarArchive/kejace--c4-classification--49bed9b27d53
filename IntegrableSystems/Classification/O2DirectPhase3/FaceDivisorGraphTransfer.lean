@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphSlice
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDescentSummary
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphSlice
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDescentSummary
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphThree
 
 /-!
 # The actual private-root graph divides the split determinant
@@ -15,6 +17,8 @@ slots `(0,2,4)` of the ambient determinant D5. This produces an irreducible
 multi-affine graph factor, with slot 4 active, from the actual main-branch
 O2 hypotheses. This placement is not itself a diagonal-type placement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

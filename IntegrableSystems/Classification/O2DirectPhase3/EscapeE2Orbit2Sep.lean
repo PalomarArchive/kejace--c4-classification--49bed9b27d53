@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Refine
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2CocycleStep
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Refine
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2CocycleStep
 
 /-!
 # O2 Direct-Proof Phase 3 — orbit 2: the transport always separates (lane P7)
@@ -24,6 +26,8 @@ Hence `E2Orbit2Sep K`, `E2CocycleStep K` (`e2CocycleStep`) and `EscapeE2 → O2T
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

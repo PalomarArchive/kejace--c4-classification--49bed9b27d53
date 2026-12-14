@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
 
 /-!
 # S1: the pair relations of two `bRule`s at a point (O2F-73)
@@ -15,6 +17,8 @@ pair of §40 rules, at a point of any field over which the coefficients live.
 
 Theorem 48.2 itself: `CubeTypeO2ConjS1Thm48Proof`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

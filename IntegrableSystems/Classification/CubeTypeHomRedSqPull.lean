@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedLinPull
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedLinPull
 
 /-!
 # Face-pairing kernels with linear content, and the edge refinement
@@ -22,6 +24,8 @@ Blueprint chapter `Classification_CubeTypeHomRedSqPull` (queue Q18).
 Scope: kinds of the reducible list (face pairing × nonzero linear content off its face). Not a
 classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqPull
 

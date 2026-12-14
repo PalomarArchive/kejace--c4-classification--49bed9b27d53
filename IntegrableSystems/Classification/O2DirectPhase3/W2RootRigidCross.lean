@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidBase
 
 /-!
 # Phase 3 (`W2RootRigidCross`): the reduced cross identity (★) on slices
@@ -18,6 +20,8 @@ Lane P6 (`docs/conjectures/o2-direct-phase3.md` §5.4, correction C1). The four 
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

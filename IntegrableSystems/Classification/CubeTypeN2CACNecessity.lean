@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2CACFullSplit
-import IntegrableSystems.Classification.CubeTypeN2CACFullSplitII
-import IntegrableSystems.Classification.CubeTypeN2CACNondegEmpty
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACFullSplit
+public import IntegrableSystems.Classification.CubeTypeN2CACFullSplitII
+public import IntegrableSystems.Classification.CubeTypeN2CACNondegEmpty
 
 /-!
 # S3.N2-CAC (f): necessity on the ¬NondegIn branch — assembly
@@ -20,6 +22,8 @@ Scope: single-`q` CAC classification only (one `q` on all six faces, common Möb
 algebraically closed of characteristic `0`, irreducible multi-affine `q` with all four
 variables); not N2, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

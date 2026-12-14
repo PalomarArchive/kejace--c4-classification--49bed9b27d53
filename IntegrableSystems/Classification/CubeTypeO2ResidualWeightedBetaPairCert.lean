@@ -1,7 +1,9 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.Tactic
 
 /-!
 # Pure-pair transport rigidity in degrees 1–4 (§34.2–§34.3)
@@ -22,6 +24,8 @@ vanishes on `(a, b, c, 0, 0, 0)` when `s = 1`, and satisfies
 `aeval (T2 t) F = C c2 * F`, `aeval (T3 t) F = C c3 * F`, `aeval (T4 t) F = C c4 * F`
 for scalars `c2, c3, c4 : L`, then `F = 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaPairCert
 

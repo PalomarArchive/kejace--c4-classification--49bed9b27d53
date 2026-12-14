@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
 
 /-!
 # S1: Corollary 47.4, the constant-exit pair (O2F-78, partial)
@@ -26,6 +28,8 @@ exceptional varieties of Theorems 47.2, 47.3 are not needed for it and are not f
 Not claimed: `Cor47_4`. Computations behind the route (sparse points where `c47E` factors into
 linear forms, decision trees, the orbits `O1`, `O2`): `scripts/cas/o2-conjS1/cor47/`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

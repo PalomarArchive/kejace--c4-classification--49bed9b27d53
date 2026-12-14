@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidV
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidV
 
 /-!
 # Phase 3 (`W2RootRigidS14`): the slice `S₁₄ = {x₁ = x₄}` and lemma G2
@@ -15,6 +17,8 @@ step this puts the root `ρ(x; a)` before the lower solve `y₁₂₃` (correcti
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

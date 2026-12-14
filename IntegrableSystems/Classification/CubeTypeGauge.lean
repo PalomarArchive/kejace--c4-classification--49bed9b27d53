@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.SymmetricOcticOpposite
-import IntegrableSystems.Classification.SymmetricOcticClassification
-import IntegrableSystems.Classification.CubeTypeMinusPlusPlus
+module
+
+public import IntegrableSystems.Classification.SymmetricOcticOpposite
+public import IntegrableSystems.Classification.SymmetricOcticClassification
+public import IntegrableSystems.Classification.CubeTypeMinusPlusPlus
 
 /-!
 # Cross-vanishing gauge transport for arbitrary cube equations; the opposite slice
@@ -35,6 +37,8 @@ regular domain). The S3.S iff concerns the two-parameter-family slice `Q_α + β
 `(+++)` class, not a cover component, and is not a classification up to a transformation
 group. Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

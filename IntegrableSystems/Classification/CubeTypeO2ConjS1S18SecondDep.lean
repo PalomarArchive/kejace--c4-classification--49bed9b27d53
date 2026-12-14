@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG0
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG0
 
 /-!
 # S1.8, second pair, constant exit: the patterns `{3,4}` and `{1,6}` (O2F-86c, Proposition 86.13)
@@ -16,6 +18,8 @@ homogenized cross polynomial (`sp2_cross_const`) of one pair of upper faces is a
 `κ = 0` (`sp2pat_34`, `sp2pat_16`). The paper's proof (residues along `H₁₂₃ ∩ H₁₂₄`, two cases for
 `K̃`) is replaced by these exact evaluations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorConstants
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDominance
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorConstants
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDominance
 
 /-!
 # The first-face differential descent step in the actual residue field
@@ -16,6 +18,8 @@ or `NoE3All` hypothesis is needed for these differential conclusions.
 Identifying the resulting constant field with `K(X₃,X₆)` is a further step,
 not asserted here. The general face-type obligation remains open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

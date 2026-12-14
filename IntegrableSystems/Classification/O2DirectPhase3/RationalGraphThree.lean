@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphKernel
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphKernel
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Three-variable rational graph adapter
@@ -29,6 +31,8 @@ We establish:
 4. `degreeOf_graph_le_one` and `degreeOf_two_graph`: plain `MvPolynomial.degreeOf` bounds in
    `Fin 3`, including `degreeOf 2 (graph a b) = 1` when `b ≠ 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.RationalGraphThree
 

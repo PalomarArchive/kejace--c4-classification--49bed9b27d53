@@ -1,5 +1,7 @@
-import IntegrableSystems.Algebra.PfaffianAlternating
-import Mathlib.GroupTheory.Perm.Fin
+module
+
+public import IntegrableSystems.Algebra.PfaffianAlternating
+public import Mathlib.GroupTheory.Perm.Fin
 
 /-!
 # Pfaffian Plücker identities with an arbitrary common core
@@ -15,6 +17,8 @@ ring, without a pivot hypothesis or division, including characteristic two. The
 source gives the nontrivial even/odd core parities; the opposite parities have zero
 factors and are included here as well.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Pfaffian
 

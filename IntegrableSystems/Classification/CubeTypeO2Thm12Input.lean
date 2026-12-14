@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairB
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairC
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairD
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairE
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernAB
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairB
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairC
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairD
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairE
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernAB
 
 /-!
 # O2: the `thm12` input, and O2 modulo `conjS` and `residual`
@@ -12,6 +14,8 @@ import IntegrableSystems.Classification.CubeTypeO2Thm5KernAB
 into `o2_main_decl_irrClass`: O2-decl holds for `O2List IrrList` under the two remaining
 completeness inputs `conjS` and `residual`, which stay hypotheses.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12Input
 

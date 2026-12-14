@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperOne
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperOne
 
 /-!
 # Pulling an upper split-determinant ratio back to a lower cube
@@ -12,6 +14,8 @@ upper cube one, it moves only slots two and six. The resulting identity
 expresses D2/D6 there using the lower cube 134. This is the first identity
 of private-graph Theorem A; the later variable elimination remains separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

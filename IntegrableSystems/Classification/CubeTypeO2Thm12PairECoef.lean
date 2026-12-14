@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairEStage
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairEIdent
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEStage
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEIdent
 
 /-!
 # Theorem 10 (e): the coefficients of size `≤ 4` of a stage-frame pair (ticket O2F-23)
@@ -16,6 +18,8 @@ relations of the two branches gives the coefficients of the candidates:
 
 The checks of the tables are kernel computations (`chk_*`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairECoef
 

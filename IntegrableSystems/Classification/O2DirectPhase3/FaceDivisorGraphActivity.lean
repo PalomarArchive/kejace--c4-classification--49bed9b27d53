@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphTransfer
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphTransfer
 
 /-!
 # The transferred private graph uses its first input
@@ -13,6 +15,8 @@ second private coordinate and the root are therefore independent. A
 nonzero graph relation must use the missing first coordinate. This proves
 that the actual transferred graph has both its first and output slots active.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

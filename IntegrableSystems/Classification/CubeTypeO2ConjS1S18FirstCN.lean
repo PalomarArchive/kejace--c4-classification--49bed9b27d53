@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCPts
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCPts
 
 /-!
 # S1.8 first pair: lower zero patterns N (constant exit), generated
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCPts
 Generated case analyses on `κ` (lane-L17 scripts): for each lower zero pattern, `κ′ = 0` or the lower
 rule is of type (L) (stated as polynomial conditions on `κ`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

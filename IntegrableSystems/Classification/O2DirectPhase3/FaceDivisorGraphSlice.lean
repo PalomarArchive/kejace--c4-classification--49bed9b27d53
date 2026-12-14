@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
 
 /-!
 # Transfer of a private-root kernel factor to the upper determinant
@@ -11,6 +13,8 @@ The literal upper-four slice used for relation extraction also transfers
 any polynomial generating the constant triple's evaluation kernel to D5.
 The actual reduced rational graph will discharge that kernel hypothesis.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

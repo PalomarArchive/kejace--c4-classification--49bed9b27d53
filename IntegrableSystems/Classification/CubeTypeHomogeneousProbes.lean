@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeGauge
+module
+
+public import IntegrableSystems.Classification.CubeTypeGauge
 
 /-!
 # Sparse coefficient lists for exact cube-family probes
@@ -7,6 +9,8 @@ This module supplies list-based multiaffine equations and their explicit pair
 homogenizations for subsequent homogeneous-family exclusions. It does not classify
 homogeneous forms, prove generic agreement of any new family, complete O2, or solve BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CubicFamilies
 

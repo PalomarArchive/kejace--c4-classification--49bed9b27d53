@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeConjEBlowupMulti
+module
+
+public import IntegrableSystems.Classification.CubeTypeConjEBlowupMulti
 
 /-!
 # Conjecture E, Theorem T(i): the star test at a first-order singular root
@@ -35,6 +37,8 @@ conclusion is weaker than a contradiction but still true). Characteristic zero i
 the corollary of Lemma C_S. No irreducibility. Scope: Theorem T(i) only; not T(ii), not
 Conjecture E, not O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

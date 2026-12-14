@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedNormal
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedFactors
-import IntegrableSystems.Classification.CubeTypeReversalTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedNormal
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedFactors
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
 
 /-!
 # First-order formal upper maps, pivot divisibility (§31.2 / §39.1), and reversal transport
@@ -37,6 +39,8 @@ For a multiaffine, irreducible, generically agreeing cube rule `R : MvPolynomial
    * Transports `PolyMA`, `HasLowerPivotNonzero`, `HasDoublySingularUpperPivot`, constant exit,
      and `lowerGrad` (`![G 2, G 1, G 0, G 5, G 4, G 3]`) under `rename (Symmetry.gen 2) R`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaLead
 

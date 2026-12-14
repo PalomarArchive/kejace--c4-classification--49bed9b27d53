@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRig
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRig
 
 /-!
 # Theorem 5 (a), (b) from the kernel statements
@@ -16,6 +18,8 @@ as Props (`KerA2`, `KerA3`, `KerAHi`, `KerB2`, `KerBHi`); `CubeTypeO2Thm5KernAB`
   `μ = P_{05}/q²`; rigidity gives `M_s(P) = L + μ Q_e(q) = μ · u0EdgeQuad(q, 1, 1/μ)`
   (or `L` if `μ = 0`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5CaseAB
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerPS
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerPS
 
 /-!
 # The tower step of Theorem 63.1: the final linear algebra
@@ -18,6 +20,8 @@ equalities `Π_i w_i A_j = Π_j w_j A_i` are `P_i Ω_i D_j = P_j Ω_j D_i` with
 identities force `ω = 0`. (Checked by `scripts/cas/o2-conjS/thm631tower/final_alg.py`; this covers
 the regular and the singular upper cubes of Lemma 56.2 at once.)
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

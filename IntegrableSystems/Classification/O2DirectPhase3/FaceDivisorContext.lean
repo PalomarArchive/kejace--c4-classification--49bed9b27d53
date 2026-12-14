@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagTypeCtx
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagTypeCtx
 
 /-!
 # A divisor context without a three-variable template
@@ -15,6 +17,8 @@ of the reviewed round `o2-face-constant-fibre-20261201`, draft 1.
 No cube-classification conclusion, GenericAgree consequence, or face-type reduction
 is asserted here. There are no imports from the excluded O2 classification routes.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

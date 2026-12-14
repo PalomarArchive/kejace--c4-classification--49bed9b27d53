@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
-import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
 
 /-!
 # Theorem 12: truncation, the pair operator `D_L^{(2)}`, and pair rigidity (towards T12.3)
@@ -22,6 +24,8 @@ The pair version of `O2Thm5Tower`, on the tables `vTab Plo 0`, `vTab Pup 0`:
 `PairKernelZero` is a hypothesis here (Theorem 9 for `k ≥ 3` off the sign classes, `k ≥ 4`
 everywhere). Not claimed: any kernel computation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12Rigidity
 

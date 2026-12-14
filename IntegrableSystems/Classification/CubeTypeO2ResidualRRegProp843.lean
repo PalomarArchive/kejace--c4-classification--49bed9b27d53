@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegSetup
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegSetup
 
 /-!
 # Proposition 84.3 and Lemma 92.1: first-order patterns of the split class
@@ -14,6 +16,8 @@ and `Z_Λ ⊆ Z_Σ`, which forces one of seven patterns:
 * Upper vertex `(V)`: `IsVertex`, in which all `gUpPoly v = 0` and `φ ≡ y*` is constant
   (`D.δ = C (-y*) * D.γ`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

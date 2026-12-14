@@ -1,8 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA5Data
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA5Data
 
 /-!
 # Theorem 5 (a), degree 5: packed chain certificates
 -/
+
+@[expose] public section
 
 set_option maxRecDepth 100000
 

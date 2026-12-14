@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateRoots
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateRoots
 
 /-!
 # Uncancelled quadratic roots in a private coordinate
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateRoots
 The finite-root portion of reviewed Lemma 10.3, with the denominator
 condition stated explicitly. Common scalar roots must first be cancelled.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPrivateQuadratic
 

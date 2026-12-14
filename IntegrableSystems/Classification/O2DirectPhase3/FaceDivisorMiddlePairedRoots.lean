@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleAnnihilator
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleAnnihilator
 
 /-!
 # The same reduced private root on both literal middle lower cubes
@@ -13,6 +15,8 @@ lower1 and lower2, with both evaluated denominators proved nonzero.
 This also retains multiaffinity and degree5=1 for the original face factor.
 No upper graph transfer or final face-type classification is asserted.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

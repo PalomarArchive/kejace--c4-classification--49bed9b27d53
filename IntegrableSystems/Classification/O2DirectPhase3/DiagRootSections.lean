@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootLinear
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootLinear
 
 /-!
 # Polynomial sections for the diagonal-root argument
@@ -12,6 +14,8 @@ Boolean interpolation reconstructs the original polynomial from these sections.
 These are standard interpolation facts, separate from the open dimension bound
 for the space satisfying three diagonal-root identities.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootLinear
 

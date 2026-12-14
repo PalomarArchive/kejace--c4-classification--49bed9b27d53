@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeighted
-import Mathlib.RingTheory.Flat.TorsionFree
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeighted
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The weighted obstruction after extending the coefficient field
@@ -10,6 +12,9 @@ level parameters in a larger field and translating the upper point, the needed
 cancellation is transported by flatness. No preservation of irreducibility or
 relative primality in the larger ring is assumed.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.CubeType.O2ResidualWeightedDivisor
 open MvPolynomial O2ResidualFlat O2ResidualPivot O2ResidualWeighted
 noncomputable section

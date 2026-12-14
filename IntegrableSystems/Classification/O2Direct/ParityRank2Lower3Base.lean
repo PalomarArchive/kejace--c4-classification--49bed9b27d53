@@ -1,4 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Rev
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Rev
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

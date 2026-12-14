@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphPaired
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleFixedRoots
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleFixedGraphPaired
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleFixedRoots
 
 /-!
 # The actual middle fixed-graph reflection gives a diagonal-type factor
@@ -13,6 +15,8 @@ lower123 cube. Irreducibility then makes the literal reflection a nonzero
 scalar multiple of the original polynomial. The actual residue field is
 constructed in the final wrapper; no first-face GA symmetry is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleFixedGraphReflection
 noncomputable section

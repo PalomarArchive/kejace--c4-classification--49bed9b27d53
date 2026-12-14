@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperAffine
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperAffine
 
 /-!
 # Transferring affine upper relations to the private graph
@@ -13,6 +15,8 @@ private graph. The six remaining entries are independent. Clearing the
 private denominator therefore gives a polynomial identity; primality of
 the graph removes that denominator.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
-import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
+public import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
 
 /-!
 # O2-PAR2 Case 3 (`s₀ = 3` or `s₇ = 3`): Direct Classification of `sBKP^γ`
@@ -21,6 +23,8 @@ is a nonzero scalar multiple of `sBKPγ γ`, hence lies in `IrrClass`.
    `c₁₁ = 0`, `c₂₂ = 0`, `c₁₂ + c₂₁ = 0`, and `g₇ = g₀⁻¹` (projectively), hence
    `P = C κ * sBKPγ γ ∈ IrrClass`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.BHCC.Top4
-import IntegrableSystems.BHCC.Spec
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import IntegrableSystems.BHCC.Top4
+public import IntegrableSystems.BHCC.Spec
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # The 4D cross-polynomial criterion on the 5-cube
@@ -27,6 +29,8 @@ Scope: a sufficient polynomial criterion for consistency on the 5-cube. The conv
 forward slopes to be nonzero). No equation is shown consistent or inconsistent here, and
 nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

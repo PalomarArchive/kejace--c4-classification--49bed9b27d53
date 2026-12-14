@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeFirstOrderNondegenerate
-import IntegrableSystems.Classification.CubeTypeN2MoveTwo
-import IntegrableSystems.Classification.MiwaCube
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Classification.CubeTypeFirstOrderNondegenerate
+public import IntegrableSystems.Classification.CubeTypeN2MoveTwo
+public import IntegrableSystems.Classification.MiwaCube
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # A polynomial star-cycle obstruction on the four lower faces
@@ -11,6 +13,8 @@ first-order solution, proves the three components at upper face one nonzero, and
 cancels them after multiplying three cofactor identities. No local cofactor is
 assumed nonzero, so all rank-drop cases remain included.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.FirstOrderStarCycle
 

@@ -1,15 +1,17 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Assembly
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG06Proof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
-import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFPat
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Assembly
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG06Proof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFPat
 
 /-!
 # S1.8, first pair: closing all nine remaining patterns, `FirstPairR`, and `ConstDvd` (O2F-86a/b/e/g/h/j)
@@ -32,6 +34,8 @@ Assemblies:
 * `rem47_1c : Rem47_1c` (O2F-86h),
 * **`constDvd : ConstDvd`** (Theorem 86.14, O2F-86j — 100% of the constant-exit half of S1.8).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 1200000

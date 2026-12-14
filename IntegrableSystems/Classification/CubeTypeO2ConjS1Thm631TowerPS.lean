@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
-import Mathlib.RingTheory.PowerSeries.Inverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Tools for the tower step of Theorem 63.1: families over a domain, first-order expansions
@@ -15,6 +17,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §§56, 63 (Theorem 63.1, `WSlotTow
 
 Not claimed: any statement of Theorem 63.1.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

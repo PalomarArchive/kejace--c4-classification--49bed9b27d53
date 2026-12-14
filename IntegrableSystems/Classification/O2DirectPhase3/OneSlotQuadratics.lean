@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFactors
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotClearedPaths
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFactors
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotClearedPaths
 
 /-!
 # Scalar quadratic factors of the actual split determinants
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotClearedPaths
 Nonzero one-variable factors stay nonzero on a moving lower solve. This
 justifies the cancellations in the reviewed square identities (§10.3).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotQuadratics
 

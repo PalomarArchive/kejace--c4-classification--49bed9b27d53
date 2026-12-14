@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LU
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
 
 /-!
 # S1.6, case (U): `K ≡ 0` from the second pair and Corollary 47.4 (lane L33, `Thm57UK`)
@@ -24,6 +26,8 @@ With a constant exit `y*` the lower 2-jet is `bRule λ_a 0 κ(a)`, and `κ(a)ᵢ
 
 Not claimed here: `SecondPairR` (see `secondPairR`), `Cor47_4`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

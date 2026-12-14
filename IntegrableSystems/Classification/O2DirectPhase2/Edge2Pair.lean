@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep3
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep3
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Step 4 & Complete Direct Classification (`irrClass_of_edge2PairRankLE2`)
@@ -30,6 +32,8 @@ putting `Q_can := mobPull4 Q (fun _ ↦ γ)` into Linear or Complementary Binomi
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

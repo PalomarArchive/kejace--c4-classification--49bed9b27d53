@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEdge15
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphActivity
-import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleEdge15
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphActivity
+public import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
 
 /-!
 # The middle successor remains outside D2
@@ -14,6 +16,8 @@ first upper cube, with a nonzero determinant and velocity. On the third
 upper cube only slots2 and6 can contribute. Since D6 vanishes there,
 D2 must survive. This retains the original coordinate placement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

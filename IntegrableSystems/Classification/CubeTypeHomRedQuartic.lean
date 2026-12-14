@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Content can change the class of the core: a reducible quartic chain
@@ -13,6 +15,8 @@ Two reducible homogeneous quartics `redP = contA * homFace 1 1` and `redP' = con
 Scope: one explicit chain over a field of characteristic `0`. No list is claimed, no BHCC
 statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedQuartic
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperAnnihilator
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperAnnihilator
 
 /-!
 # The main first-face divisor omits slot one
@@ -14,6 +16,8 @@ nonzero first split determinant forces that velocity to vanish. An
 active x1 coordinate would have a nonzero implicit velocity, a
 contradiction. No prior rational parametrization of the divisor is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

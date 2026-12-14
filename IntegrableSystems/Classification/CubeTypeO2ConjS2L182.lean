@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjSLead
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjSLead
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
 
 /-!
 # Lemma 18.2 (O2F-38): the cubic blow-up of a Case J rule at a level point
@@ -14,6 +16,8 @@ then gives the vanishing cross polynomials of the pair of cubic blow-ups.
 
 Not claimed: Lemma 18.3, Theorem 15.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

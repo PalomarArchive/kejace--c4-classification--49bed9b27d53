@@ -1,10 +1,12 @@
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Logic.Function.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Logic.Function.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
 
 /-!
 # The top vertex of a cube-type equation is Möbius in each weight-two value
@@ -37,6 +39,8 @@ Local vertex order on every face is the weight order of `Cube.Triple.Relation`:
 `(x, x₁, x₂, x₃, x₁₂, x₁₃, x₂₃, x₁₂₃)`, with local directions in increasing global
 order (the `Fin.insertNth` convention of `Cube.SatisfiesFaces`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

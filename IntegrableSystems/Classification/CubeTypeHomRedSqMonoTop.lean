@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqMono
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqMono
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!
 # Face pairings with full monomial content modulo the declared relation
@@ -16,6 +18,8 @@ Blueprint chapter `Classification_CubeTypeHomRedSqMonoTop` (queue Q18, O2-E (b2)
 Scope: one kind of the reducible list (face pairing × content `X_{U_i}` of degree four).
 Not a classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqMonoTop
 

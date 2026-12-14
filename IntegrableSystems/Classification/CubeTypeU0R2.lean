@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeU0CoinFour
-import IntegrableSystems.Classification.CubeTypeU0TypeA
-import IntegrableSystems.Classification.CubeTypeU0TypeC
-import IntegrableSystems.Classification.CubeTypeU0SpanIff
-import IntegrableSystems.Classification.CubeTypeN2SquareCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0CoinFour
+public import IntegrableSystems.Classification.CubeTypeU0TypeA
+public import IntegrableSystems.Classification.CubeTypeU0TypeC
+public import IntegrableSystems.Classification.CubeTypeU0SpanIff
+public import IntegrableSystems.Classification.CubeTypeN2SquareCover
 
 /-!
 # The reduction R2 and the degree-two `U₀` iff
@@ -22,6 +24,8 @@ Blueprint chapter `Classification_CubeTypeU0R2`.
 Scope: total degree `≤ 2` only; no separation of the branch forms (O2-E). Nothing here classifies
 `U₀` in higher degree, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
-import IntegrableSystems.Classification.CubeTypeU0ConstSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+public import IntegrableSystems.Classification.CubeTypeU0ConstSlope
 
 /-!
 # Edge-branch necessity, part I: the shape of `R` from the face alternatives
@@ -22,6 +24,8 @@ Blueprint chapter `Classification_CubeTypeU0EdgeShape`. Vertices of the 3-cube i
 Scope: the face alternatives are hypotheses here. Nothing here classifies `U₀`, N2 or O2, and
 nothing here is a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

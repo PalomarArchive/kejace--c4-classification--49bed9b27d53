@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2SepAffine
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclList
-import IntegrableSystems.Classification.CubeTypeU0DeclModuli
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepAffine
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclList
+public import IntegrableSystems.Classification.CubeTypeU0DeclModuli
 
 /-!
 # Separation inputs for the irreducible full-support declared list
@@ -27,6 +29,8 @@ the class of `X₁X₂X₃X₇ − X₀X₄X₅X₆`):
 Not claimed: that `IrrList` is complete for the irreducible full-support GA rules (Conjecture L: the
 `thm5`, `thm12`, `conjS`, `residual` inputs), the guarded sector (O2M-Q), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepIrr
 

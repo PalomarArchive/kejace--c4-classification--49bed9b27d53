@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
 
 /-!
 # Level symmetries of the GA binomials (T12.10, T12.11, kind `.binom i κ`)
@@ -18,6 +20,8 @@ For `A = X_S − κ X_{Sᶜ}` (`S = support i`, `i` one of the seven agreeing in
 * the twist is a binomial `X_S − κ'X_{Sᶜ}` (no inversion), or, with the common inversion, the
   binomial of `Sᶜ △ {1,2,3,7}` or `∏X − κ'` (for `S = {1,2,3,7}`): **`levSymTwist_binomialPoly`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

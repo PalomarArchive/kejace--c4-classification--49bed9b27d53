@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualPivot
-import IntegrableSystems.Classification.CubeTypeO2W2Mob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualPivot
+public import IntegrableSystems.Classification.CubeTypeO2W2Mob
 
 /-!
 # Literal alternating D1 family (40.1) and exact symbolic identities (§§27, 39.4, 40)
@@ -32,6 +34,8 @@ with arbitrary `3 × 3` matrix `M`, coupling constants `N₀₁, N₁₀`, and l
   point `(x, p, r, q, t, s) ∈ K⁶` where `m(p, t) ≠ 0`, `m(r, t) ≠ 0`, `p ≠ r`,
   `κ x + c ≠ q`, and `κ x + c ≠ s`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

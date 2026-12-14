@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMoving
+module
 
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSlopes
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMoving
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleSlopes
 
 /-!
 # The literal middle-face moving entry
@@ -15,6 +17,8 @@ A surviving first upper slope and GenericAgree therefore force D6 on the
 third upper cube to vanish. The first upper slope is retained explicitly.
 This is other-face-placements draft 1, Lemma 4.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

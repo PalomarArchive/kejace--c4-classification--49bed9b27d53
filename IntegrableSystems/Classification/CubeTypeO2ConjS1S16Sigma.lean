@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
 
 /-!
 # S1.6 / S1.7: direction reversal `σ₂ = Symmetry.gen 2` (`1 ↔ 3, 4 ↔ 6`)
@@ -10,6 +12,8 @@ Transports `S16Setting`, `ExitData.E4`, `ZLo`, `ZUp`, `lowJet`, `upJet`, `lamLin
 This reduces mirror branches (`Prop64_3Wm`, `Prop64_4K` at `s = 6`, `Prop63_2Sing` part 2,
 `Prop63_3Sing` part 2) to their primary counterparts.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

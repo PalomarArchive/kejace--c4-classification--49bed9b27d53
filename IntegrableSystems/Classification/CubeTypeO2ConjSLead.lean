@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2PairTower
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2PairTower
 
 /-!
 # Leading terms of pair towers (O2F-24, O2F-25)
@@ -11,6 +13,8 @@ Plan `docs/formalization/o2-conjS-tickets.md` §3; jet tower `docs/conjectures/o
 
 Not claimed: any consistency or classification statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

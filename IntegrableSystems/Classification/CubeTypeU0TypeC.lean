@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypePoleCross
-import IntegrableSystems.Classification.CubeTypeU0Slope46
-import IntegrableSystems.Classification.CubeTypeU0RawCase
-import IntegrableSystems.Classification.CubeTypeU0ConstSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypePoleCross
+public import IntegrableSystems.Classification.CubeTypeU0Slope46
+public import IntegrableSystems.Classification.CubeTypeU0RawCase
+public import IntegrableSystems.Classification.CubeTypeU0ConstSlope
 
 /-!
 # Slope reduction: type C (`s₄ s₅ s₆ ≠ 0`)
@@ -26,6 +28,8 @@ C s₆ * X 6 + C s₇` (`s₄ = 1`). Write `B = constPoly R` and `D_t = bsDiff t
 Scope: an exclusion for one family of slopes (type C). Nothing here classifies `U₀`, N2 or O2,
 and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinMir
-import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeBare
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinMir
+public import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # The bare face-linear kernel and its inverse
@@ -30,6 +32,8 @@ Blueprint chapter `Classification_CubeTypeHomRedFaceLin` (queue Q18, O2-E (b2)).
 Scope: one kind of the reducible list; not a classification of reducible forms, not O2-complete,
 not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedFaceLin
 

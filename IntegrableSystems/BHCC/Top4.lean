@@ -1,6 +1,8 @@
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Classification.CubeTypeDegree
-import Mathlib.Data.Fintype.Pi
+module
+
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Classification.CubeTypeDegree
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # The forward test for a 16-vertex equation and the Möbius property of the 5-cube top
@@ -28,6 +30,8 @@ Scope: these are the forward test and structure lemmas for multiaffine 16-vertex
 equations. No equation is shown consistent or inconsistent, no parameter space is
 reduced, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

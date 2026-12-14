@@ -1,19 +1,21 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA2
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA3
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA4
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA5
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA6
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA7
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA8
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB2
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB3
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB4
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB5
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB6
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB7
-import IntegrableSystems.Classification.CubeTypeO2Thm5PB8
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseAB
-import IntegrableSystems.Classification.CubeTypeO2Thm5CDE
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA3
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB2
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB3
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PB8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseAB
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CDE
 
 /-!
 # Theorem 5 (a), (b): the kernel statements, and `thm5`
@@ -32,6 +34,8 @@ This proves `KerA2 … KerBHi`, hence **`thm5CaseA`**, **`thm5CaseB`** and, with
 the `thm5` input of `O2Thm5Statement.o2_main_decl_irrClass` (**`thm5_input`**).
 Not claimed: the other inputs of `o2_main_decl_irrClass` (`thm12`, `conjS`, `residual`), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5KernAB
 

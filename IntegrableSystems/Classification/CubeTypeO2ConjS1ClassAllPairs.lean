@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassPt
-import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassScale
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassPt
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassScale
 
 /-!
 # All-pairs bridge for `Thm55Excl` class certificates (`ClassAllPairs`)
@@ -20,6 +22,8 @@ for arbitrary pairs `(i, j)`.
 * `class16x16_allPairs`: for `(16, 16)` (`l = l' = ![0, 1, 1, -1]`), `upperAV2 ... 0 ≠ 0`
   unconditionally (verified at 6 explicit integer points), so `PairCons → PairConsAll`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

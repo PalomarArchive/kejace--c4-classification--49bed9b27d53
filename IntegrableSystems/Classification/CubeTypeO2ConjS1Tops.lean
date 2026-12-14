@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WCross
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WCross
 
 /-!
 # S1.8: exact tops of the upper cubes under a W-form (lane L25, layer for O2F-86n, 86s)
@@ -23,6 +25,8 @@ nonzero.
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

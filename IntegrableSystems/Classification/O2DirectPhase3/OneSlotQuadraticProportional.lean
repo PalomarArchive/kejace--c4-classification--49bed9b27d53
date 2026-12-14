@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
-import Mathlib.Algebra.Squarefree.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairDiscriminants
+public import Mathlib.Algebra.Squarefree.Basic
 
 /-!
 # Proportional scalar quadratic factors
@@ -12,6 +14,8 @@ The univariate UFD step in reviewed dossier §10.5(c): a square product
 with a nonsquare binary quadratic forces proportionality. We work with
 explicit coefficients and retain the degree-two bound.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotQuadraticProportional
 

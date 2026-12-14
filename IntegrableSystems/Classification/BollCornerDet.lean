@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.BollReversal
-import IntegrableSystems.Classification.BollBiquadratics
-import IntegrableSystems.Classification.BollFlip
+module
+
+public import IntegrableSystems.Classification.BollReversal
+public import IntegrableSystems.Classification.BollBiquadratics
+public import IntegrableSystems.Classification.BollFlip
 
 /-!
 # S3.N2-CAC (ii), even half: corner determinants and a reversal-good point
@@ -35,6 +37,8 @@ hypotheses: the reversed single system is consistent), with the variants
 `single_quadReverse_consistent_of_nondegIn`. Not an N2, O2 or CAC classification result; BHCC
 stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Base
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Base
 
 /-!
 # O2-PAR2 Case 0 (`r₁ = 3`): Complete Direct Classification (`irrClass_of_isLowerRank3`)
@@ -24,6 +26,8 @@ algebraically closed field of characteristic `0` with `d.IsLowerRank3` lies in `
    `P.totalDegree ≤ 1` (`irrClass_of_totalDegree_le_one`) and `(A3, B3)` to complementary binomials
    (`irrClass_of_complementary_binomial`), finishing `irrClass_of_isLowerRank3`!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

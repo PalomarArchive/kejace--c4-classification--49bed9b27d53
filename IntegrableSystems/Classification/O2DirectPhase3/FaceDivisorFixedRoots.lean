@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCross
 
 /-!
 # Actual fixed-graph lower roots and the divisor identity
@@ -19,6 +21,8 @@ first-face context supplies them via `Context.finite_face_chart`. These are the
 algebraic steps of draft 1 Lemma 1 of the reviewed fixed-graph reflection round.
 No reflection, diagonal-factor or face-type endpoint is asserted in this file.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

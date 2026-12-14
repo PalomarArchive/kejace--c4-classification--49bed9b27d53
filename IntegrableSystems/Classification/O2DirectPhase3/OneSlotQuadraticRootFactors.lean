@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateQuadratic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateQuadratic
 
 /-!
 # Projective factorization of a scalar binary quadratic
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateQuadratic
 All cases, including a repeated root and infinity, for the cancellation
 step in the reviewed private-coordinate zero/pole argument (Lemma 10.3).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotQuadraticRootFactors
 

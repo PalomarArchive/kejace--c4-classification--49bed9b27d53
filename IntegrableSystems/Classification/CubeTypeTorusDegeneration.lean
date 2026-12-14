@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeTorusTwist
-import IntegrableSystems.Classification.CubeTypeGauge
-import IntegrableSystems.Classification.CubeTypeN2T0
-import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+module
+
+public import IntegrableSystems.Classification.CubeTypeTorusTwist
+public import IntegrableSystems.Classification.CubeTypeGauge
+public import IntegrableSystems.Classification.CubeTypeN2T0
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Torus degeneration: the extreme torus slices of a GA rule satisfy the cross identities
@@ -31,6 +33,8 @@ Regularity (`regPoly ≠ 0`) does **not** pass to the slice: the conclusion is c
 (`CrossVanish`), not `GenericAgree`. Scope: a necessary condition for GA; no classification,
 no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

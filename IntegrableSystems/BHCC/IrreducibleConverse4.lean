@@ -1,6 +1,8 @@
-import IntegrableSystems.BHCC.Certificates4Converse
-import IntegrableSystems.Classification.CubeTypeN2Support
-import IntegrableSystems.Classification.CubeTypeN2T0Global
+module
+
+public import IntegrableSystems.BHCC.Certificates4Converse
+public import IntegrableSystems.Classification.CubeTypeN2Support
+public import IntegrableSystems.Classification.CubeTypeN2T0Global
 
 /-!
 # Solve-dependence determinants force the 4D regularity polynomial
@@ -32,6 +34,8 @@ Scope: a bridge under explicit determinant hypotheses (no consistency is used fo
 `G₄ ≠ 0`); not a BHCC result. Irreducible `Q` independent of some weight-three vertex are not
 covered.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

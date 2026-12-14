@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeU0SpanIff
-import IntegrableSystems.Classification.CubeTypeN2Symmetry
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
-import IntegrableSystems.Classification.CubeTypeGauge
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import IntegrableSystems.Classification.MultiaffineInterpolation
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SpanIff
+public import IntegrableSystems.Classification.CubeTypeN2Symmetry
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+public import IntegrableSystems.Classification.CubeTypeGauge
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import IntegrableSystems.Classification.MultiaffineInterpolation
 
 /-!
 # The declared O2 relation as polynomial pullbacks
@@ -22,6 +24,8 @@ or the renaming by `ρ`.
 Scope: infrastructure only. Not a classification of the (1a) strata modulo `G`, no statement
 in total degree `≥ 3`, not N2/O2-complete, not a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

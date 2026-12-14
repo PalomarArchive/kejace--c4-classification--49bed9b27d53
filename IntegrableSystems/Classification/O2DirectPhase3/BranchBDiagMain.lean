@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho4
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho5
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho6
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho4
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho5
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRho6
 
 /-!
 # O2 Direct-Proof Phase 3 — `BranchBDiagMain`: Theorems 9.1 and 9.2 for affine Möbius maps
@@ -25,6 +27,8 @@ for an irreducible, multi-affine, full-support, generically agreeing `P`:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

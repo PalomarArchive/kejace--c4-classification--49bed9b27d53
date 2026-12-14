@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
 
 /-!
 # GenericAgree cross identities and common finite upper root on a divisor
@@ -25,6 +27,8 @@ This formalizes the generic-to-divisor bridge of Lemma 6 in
 `docs/research/rounds/o2-face-nonconstant-descent-20261201/draft-0.md`.
 No face-type closure or excluded O2 classification route is used or claimed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

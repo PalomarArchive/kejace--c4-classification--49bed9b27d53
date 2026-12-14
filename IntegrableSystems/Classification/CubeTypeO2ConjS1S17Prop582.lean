@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
 
 /-!
 # S1.7: Proposition 58.2 (`Prop58_2R`) (O2F-82, lane L51)
@@ -23,6 +25,8 @@ Proof structure (pure Lean, zero CAS):
 5. `prop58_2R`: pointwise dichotomy `C₀ = 0 ∨ K = 0` plus `generic3_or_left (closedGen_c0Zero16 ...)`
    and `rem47_1K` give `KZero16 R E`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

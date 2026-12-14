@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveAlignment
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAllMultiplicative
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveAlignment
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAllMultiplicative
 
 /-!
 # The complete independent one-slot branch of O2
@@ -14,6 +16,8 @@ root configurations are aligned and both endgames are kernel checked.
 No hypothesis of a supplied common frame or proportional factors remains.
 The other branches of independent Path A are separate obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotComplete
 

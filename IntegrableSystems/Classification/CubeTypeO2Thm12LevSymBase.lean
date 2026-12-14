@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12Close
-import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
-import IntegrableSystems.Classification.CubeTypeO2ListAffine
-import IntegrableSystems.Classification.CubeTypeO2ListMiwa
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Close
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
+public import IntegrableSystems.Classification.CubeTypeO2ListAffine
+public import IntegrableSystems.Classification.CubeTypeO2ListMiwa
 
 /-!
 # Level symmetries: tools (T12.10, T12.11)
@@ -19,6 +21,8 @@ Notes `docs/conjectures/o2-thm12-lean.md`; jet tower `docs/conjectures/o2-jet-to
   `twistOK_prodPoly`: the targets of the level twists (§13.4, last column) are in `IrrClass` and
   pole-rich.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

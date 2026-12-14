@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
-import IntegrableSystems.Classification.CubeTypeCornerReversal
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Base Definitions, Coverage, and Pencil Rigidity
@@ -26,6 +28,8 @@ This file provides:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

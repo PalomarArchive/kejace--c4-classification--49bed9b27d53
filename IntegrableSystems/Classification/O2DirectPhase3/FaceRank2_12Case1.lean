@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Util
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Util
 
 /-!
 # O2 Direct-Proof Phase 3 — `Face12RankLE2 P → O2TriRankLE2 P`
@@ -34,6 +36,8 @@ By `face12_slope_dichotomy` (`FaceRank2Sep.lean`), there are three clean cases:
      and differentiating `cube 7` twice wrt `u = 5` gives `r'*J_4*J_10 - s'*J_10 + p'*J_4 - q' = 0` →
      `r' = s' = 0`, contradicting `p'*s' - q'*r' ≠ 0`!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q2
 
 /-!
 # S1.7, Proposition 64.3: the reduction to its analytic core (O2F-82, lane L52)
@@ -26,6 +28,8 @@ Proved here: **`prop64_3R_of`** (`Prop64_3W → Prop64_3R`), **`prop64_3Rm_of`**
 
 Not claimed: `Prop64_3W`, `Prop64_3Wm`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

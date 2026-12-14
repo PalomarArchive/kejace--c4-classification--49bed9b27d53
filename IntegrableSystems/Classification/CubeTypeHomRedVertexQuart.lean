@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexCub
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexCub
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!
 # Quartic content: the vertex kernel with quartic content
@@ -14,6 +16,8 @@ stated on the image (`signHom_pull_vertexQuart`): the pullback datum need not be
 (`cubePull_vertexQuart_quartEx`). Characteristic zero for the rigidity statements. Not a
 classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertexQuart
 
@@ -1201,7 +1205,7 @@ theorem genericAgree_vertexQuart_iff [Infinite K] (f : Finset (Fin 8) → K) :
     exact mul_ne_zero (by rwa [Ne, C_eq_zero]) hX
 
 /-- Integer coefficients of `X₀ (X₁ - X₄) (X₂ - X₅) (X₃ - X₆)` on four-sets. -/
-private def hvqQz (S : Finset (Fin 8)) : ℤ :=
+def hvqQz (S : Finset (Fin 8)) : ℤ :=
   if 7 ∉ S ∧ 0 ∈ S ∧ (1 ∈ S ↔ 4 ∉ S) ∧ (2 ∈ S ↔ 5 ∉ S) ∧ (3 ∈ S ↔ 6 ∉ S) then
     (-1) ^ (S ∩ {4, 5, 6}).card else 0
 

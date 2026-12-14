@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.AffineRatioDescent
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCommonCoordinates
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairedRoots
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.AffineRatioDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCommonCoordinates
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairedRoots
 
 /-!
 # Upper values after a private graph substitution
@@ -14,6 +16,8 @@ triple and common pair. A zero fifth split determinant and a surviving
 upper slope therefore place the upper root in that field. Both literal
 upper-cube adapters use the previously checked paired lower roots.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

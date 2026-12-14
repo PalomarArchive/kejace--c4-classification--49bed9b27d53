@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12Rigidity
-import IntegrableSystems.Classification.CubeTypeO2Thm5Param
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Rigidity
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Param
 
 /-!
 # Theorem 12: pair kernel certificates with symbolic first jets (T12.3, I4/I5)
@@ -25,6 +27,8 @@ variable `code T` (`< 256`), in the upper rule the variable `512 + code T`; the 
 
 Not claimed: any kernel computation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairParam
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACTetra
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACTetra
 
 /-!
 # S3.N2-CAC (i): the four binomial (multiplicative) CAC single equations
@@ -19,6 +21,8 @@ The multiplicative rules `x₁₂ = c x^r x₁^s x₂^t` (`s, t = ±1`, `r = -st
 Scope: sufficiency and tetrahedron type of these four explicit families only. No necessity
 statement, no pairwise inequivalence; not a CAC, N2, O2 or BHCC classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

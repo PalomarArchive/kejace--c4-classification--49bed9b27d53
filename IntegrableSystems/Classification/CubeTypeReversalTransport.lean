@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeSparsePolynomial
-import IntegrableSystems.Classification.CubeTypeN2Symmetry
+module
+
+public import IntegrableSystems.Classification.CubeTypeSparsePolynomial
+public import IntegrableSystems.Classification.CubeTypeN2Symmetry
 
 /-!
 # Polynomial transport by the proved cube order reversal
@@ -10,6 +12,8 @@ No direction-permutation symmetry is assumed. These transport lemmas do not
 classify any new family by themselves and have no characteristic or infinitude
 assumption.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ReversalTransport
 

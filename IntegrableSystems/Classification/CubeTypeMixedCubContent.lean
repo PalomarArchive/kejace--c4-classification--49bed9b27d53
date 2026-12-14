@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedPairQuotient
-import IntegrableSystems.Classification.CubeTypeHomRedCubCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedPairQuotient
+public import IntegrableSystems.Classification.CubeTypeHomRedCubCover
 
 /-!
 # Generic agreement of arbitrary (mixed-degree) content times a cubic face form
@@ -14,6 +16,8 @@ homogeneity hypothesis of `HomRedCubCover.genericAgree_cub_product_iff` is remov
 * the solved values of `faceCub` are homogeneous of degree one in the initial data, so a common
   scaling of a point where the cleared polynomials do not vanish gives a regular point.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedCubContent
 

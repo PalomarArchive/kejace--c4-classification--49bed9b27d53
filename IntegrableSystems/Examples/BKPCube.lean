@@ -1,5 +1,7 @@
-import IntegrableSystems.Cube.TripleCompletion
-import IntegrableSystems.Examples.BKP
+module
+
+public import IntegrableSystems.Cube.TripleCompletion
+public import IntegrableSystems.Examples.BKP
 
 /-!
 # BKP as a uniquely completable three-dimensional cube equation
@@ -8,6 +10,8 @@ The eleven initial values occupy weights zero, one, and two in a four-dimensiona
 The five nonzero base values suffice for a unique completion satisfying all eight
 polynomial three-face equations. This remains an essentially three-dimensional example.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BKP
 

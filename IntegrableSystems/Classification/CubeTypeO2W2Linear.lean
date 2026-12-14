@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
 
 /-!
 # conjS infrastructure: a linear factor `X₇ - c` excludes a good rule
@@ -12,6 +14,8 @@ Ticket O2F-34 of `docs/formalization/o2-conjS-tickets.md` (§3). Placed in its o
 * `not_goodRule_of_X7_sub_dvd`: a good rule (multi-affine, irreducible, full support, generically
   agreeing) is not divisible by any `X₇ - c`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

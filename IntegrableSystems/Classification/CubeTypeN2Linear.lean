@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.LinearCube
-import IntegrableSystems.Classification.CubeTypeConsistentOn
-import IntegrableSystems.Classification.CubeTypeMinusPlusPlusNecessity
+module
+
+public import IntegrableSystems.Classification.LinearCube
+public import IntegrableSystems.Classification.CubeTypeConsistentOn
+public import IntegrableSystems.Classification.CubeTypeMinusPlusPlusNecessity
 
 /-!
 # The linear and monomial strata of N2, and a factor lemma
@@ -19,6 +21,8 @@ autonomous multi-affine cube equations:
 Scope: the forward four-cube test only. These are finite pieces of the N2 ledger; they are not an
 N2 cover, not a classification up to the O2 relation, not O2 and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

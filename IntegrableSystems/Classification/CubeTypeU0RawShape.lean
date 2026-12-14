@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0EdgeShape
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0EdgeShape
 
 /-!
 # Slope reduction, raw case II: coefficient shapes, upper face `4` and the contradiction
@@ -21,6 +23,8 @@ to `S = s₀ X₀ + X₁ + s₂ X₂ + s₃ X₃ + s₇`. Write `B = constPoly R
 Scope: the face conclusions of `CubeTypeU0RawFace` enter only as hypotheses. Nothing here
 classifies `U₀`, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

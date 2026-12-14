@@ -1,8 +1,10 @@
-import IntegrableSystems.JetHierarchy.Basic
-import IntegrableSystems.JetHierarchy.Criterion
-import IntegrableSystems.JetHierarchy.Kernels
-import IntegrableSystems.JetHierarchy.PairTower
-import IntegrableSystems.JetHierarchy.Level
+module
+
+public import IntegrableSystems.JetHierarchy.Basic
+public import IntegrableSystems.JetHierarchy.Criterion
+public import IntegrableSystems.JetHierarchy.Kernels
+public import IntegrableSystems.JetHierarchy.PairTower
+public import IntegrableSystems.JetHierarchy.Level
 
 /-!
 # The jet hierarchy

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2CACAdjacent
-import IntegrableSystems.Classification.CubeTypeN2CACPairFree
-import IntegrableSystems.Classification.CubeTypeN2CACT1
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACAdjacent
+public import IntegrableSystems.Classification.CubeTypeN2CACPairFree
+public import IntegrableSystems.Classification.CubeTypeN2CACT1
 
 /-!
 # T1: the slice at the top root is a product of three linear factors
@@ -30,6 +32,8 @@ off-diagonal slice `not_single_consistent_of_dSplit_offDiag` (and `eval_mobPull4
 multi-affine, irreducible, all four variables, consistent single system, `l₀ l₃ - l₁ l₂ ≠ 0`
 (`_inf` also `m₀ ≠ 0`). Not a CAC, N2 or O2 classification; BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

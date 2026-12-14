@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
-import IntegrableSystems.Classification.CubeTypeReversalTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
 
 /-!
 # Möbius maps and the reversal on `W₂`
@@ -10,6 +12,8 @@ Tickets O2F-29 and O2F-30 of `docs/formalization/o2-tickets.json`.
   `w2Poly F` by `cubePull (w2Poly F) g = det(g)² · w2Poly (pull4 F g)`.
 * `rename_gen_two_w2Poly_sigF`, `goodRule_rename_gen_two_iff` (O2F-30): the reversal on `W₂`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2SquareBoll
-import IntegrableSystems.Classification.CubeTypeN2CACCover
-import IntegrableSystems.Classification.CubeTypeN2CACMobius
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SquareBoll
+public import IntegrableSystems.Classification.CubeTypeN2CACCover
+public import IntegrableSystems.Classification.CubeTypeN2CACMobius
 
 /-!
 # The outer squares: CAC leaves of the face polynomial
@@ -18,6 +20,8 @@ Blueprint chapter `Classification_CubeTypeN2SquareLeaf`.
 Scope: square sufficiency and cube-level normal forms only. No square stratum is classified
 (CAC necessity is not composed here); N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeCertificates
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
 
 /-!
 # conjS infrastructure: cross polynomials of a generically agreeing rule, and the solved value
@@ -20,6 +22,8 @@ Tickets O2F-26 and O2F-28 of `docs/formalization/o2-conjS-tickets.md` (§3).
 
 Not claimed: any statement about `ConjS1`, `ConjS2`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
 
 /-!
 # Theorem 5, layer 1: the first jet at a regular diagonal root lies in the Segre cone
@@ -27,6 +29,8 @@ vanishes at `0`, so the cross polynomials of the linear rule vanish; its slope i
 
 Not claimed: the higher layers of Theorem 5 (see the notes), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Segre
 

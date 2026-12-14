@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagNonAffBase
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
-import IntegrableSystems.Classification.O2DirectPhase3.DiagFourCoordinates
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagNonAffBase
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagFourCoordinates
 
 /-!
 # Multi-affine kernels of Möbius graph restriction
@@ -13,6 +15,8 @@ An invertible Möbius graph involves both endpoint coordinates. A multi-affine
 multiple therefore has a cofactor independent of both endpoints. This supplies
 the graph-kernel step of the independently reviewed diagonal-root argument.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagGraphKernel
 

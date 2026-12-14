@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 
 /-!
 # Complementary binomials have the E2 escape
@@ -11,6 +13,8 @@ This is the algebraic closing step of the reviewed multiplicative case in
 dossier §10.6. The reduction of an actual multiplicative frame to a binomial
 is separate. No generic-agreement assumption is needed for this step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotBinomial
 

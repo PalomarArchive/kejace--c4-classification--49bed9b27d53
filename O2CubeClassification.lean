@@ -1,19 +1,21 @@
-import IntegrableSystems.Classification.CubeTypeO2MainProof
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMainClosure
-import IntegrableSystems.Classification.O2DirectPhase3.PathAMain
-import IntegrableSystems.Classification.O2DirectPhase3.Phase3Final
-import IntegrableSystems.Classification.O2Ext.FaceMixedComplete
-import IntegrableSystems.Classification.O2Face.FaceBinomial
-import IntegrableSystems.Classification.O2Face.FaceDefs
-import IntegrableSystems.Classification.O2Face.FaceMiwa8
-import IntegrableSystems.Classification.O2Face.FaceMixedAffEdge
-import IntegrableSystems.Classification.O2Face.FaceSBKP8
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.O2Param.ParamDeg2
-import IntegrableSystems.Classification.O2Param.ParamDiagBridge
-import IntegrableSystems.Classification.O2Param.ParamDiagDeformations
-import IntegrableSystems.Classification.O2Param.ParamMiwa
-import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
-import IntegrableSystems.Classification.O2Param.ParamSL2Space
-import IntegrableSystems.Classification.O2Pt.PtMain
-import IntegrableSystems.Classification.O2SolutionTheory.Summary
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2MainProof
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMainClosure
+public import IntegrableSystems.Classification.O2DirectPhase3.PathAMain
+public import IntegrableSystems.Classification.O2DirectPhase3.Phase3Final
+public import IntegrableSystems.Classification.O2Ext.FaceMixedComplete
+public import IntegrableSystems.Classification.O2Face.FaceBinomial
+public import IntegrableSystems.Classification.O2Face.FaceDefs
+public import IntegrableSystems.Classification.O2Face.FaceMiwa8
+public import IntegrableSystems.Classification.O2Face.FaceMixedAffEdge
+public import IntegrableSystems.Classification.O2Face.FaceSBKP8
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.O2Param.ParamDeg2
+public import IntegrableSystems.Classification.O2Param.ParamDiagBridge
+public import IntegrableSystems.Classification.O2Param.ParamDiagDeformations
+public import IntegrableSystems.Classification.O2Param.ParamMiwa
+public import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
+public import IntegrableSystems.Classification.O2Param.ParamSL2Space
+public import IntegrableSystems.Classification.O2Pt.PtMain
+public import IntegrableSystems.Classification.O2SolutionTheory.Summary

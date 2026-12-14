@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeN2CACNecessity
-import IntegrableSystems.Classification.CubeTypeN2SquareLeaf
-import IntegrableSystems.Classification.CubeTypeN2CACTetraLeaf
-import IntegrableSystems.Classification.CubeTypeN2CoverDischarge
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACNecessity
+public import IntegrableSystems.Classification.CubeTypeN2SquareLeaf
+public import IntegrableSystems.Classification.CubeTypeN2CACTetraLeaf
+public import IntegrableSystems.Classification.CubeTypeN2CoverDischarge
 
 /-!
 # The outer squares classified, and the N2 cover with only the full-support stratum open
@@ -24,6 +26,8 @@ Scope: `K` algebraically closed of characteristic `0`; `vars R` equal to the squ
 up to a common Möbius map of the four square variables; no pairwise non-equivalence of the forms
 (O2-E), nothing about the full-support stratum. Not an N2 or O2 classification; not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

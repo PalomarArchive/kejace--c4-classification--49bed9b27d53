@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticSlice
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagQuadraticSlice
 
 /-!
 # The quadratic diagonal restriction map
@@ -12,6 +14,8 @@ A trivial graph kernel therefore closes this case. The nontrivial-kernel case
 is handled downstream in `DiagQuadraticKernel` and `DiagQuadraticTwo`, using a second
 root surface. This module keeps the kernel hypothesis explicit.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticImage
 

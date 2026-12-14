@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0BaseSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0BaseSlope
 
 /-!
 # Edge-branch necessity, part II: the three face alternatives
@@ -19,6 +21,8 @@ Scope: three necessary disjunctions for an irreducible generically agreeing `R` 
 branch; no degree bound is used. Nothing here classifies `U₀`, N2 or O2, and nothing here is a
 BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

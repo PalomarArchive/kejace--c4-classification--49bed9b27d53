@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDichotomy
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleFixedReflection
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermEscape
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDichotomy
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleFixedReflection
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermEscape
 
 /-!
 # The original nonedge, non-D2 middle-face branch closes
@@ -14,6 +16,8 @@ A fixed graph yields a diagonal factor by its literal twisted reflection;
 a two-cycle gives one of the two literal E2 exits. The exceptional edge15
 and the D2-divisible branches are outside this theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 open Function Finset MvPolynomial O2Direct FaceLemmaAux DiagTypeAux

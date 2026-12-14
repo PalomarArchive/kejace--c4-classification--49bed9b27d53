@@ -1,4 +1,6 @@
-import IntegrableSystems.BHCC.Spec
+module
+
+public import IntegrableSystems.BHCC.Spec
 
 /-!
 # A finite factor test for multiaffine polynomials
@@ -14,6 +16,8 @@ over any extension field, and absolute irreducibility coincide
 Scope: a criterion for multiaffine polynomials only. No BHCC candidate is constructed or excluded
 here, and nothing is claimed about the per-vertex condition of ABS 2012 Def. 1.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

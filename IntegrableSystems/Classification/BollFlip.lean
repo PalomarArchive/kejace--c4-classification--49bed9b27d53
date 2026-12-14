@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeN2CACDiag
-import IntegrableSystems.Classification.CubeTypeN2Flatten
-import IntegrableSystems.Classification.CubeTypeN2Residual
-import IntegrableSystems.BHCC.IrreducibleConverse4
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACDiag
+public import IntegrableSystems.Classification.CubeTypeN2Flatten
+public import IntegrableSystems.Classification.CubeTypeN2Residual
+public import IntegrableSystems.BHCC.IrreducibleConverse4
 
 /-!
 # S3.N2-Boll: Boll's flipped system, an obstruction, the swap determinant and the density step
@@ -34,6 +36,8 @@ Blueprint chapter `Classification_BollFlip`.
 Scope: infrastructure for Boll's flip and a counterexample to its literal reading; not a
 classification. N2-CAC, N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

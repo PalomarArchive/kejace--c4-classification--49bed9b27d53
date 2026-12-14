@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2SepIrr
-import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepIrr
+public import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
 
 /-!
 # The members of the irreducible full-support declared list are irreducible of full support
@@ -16,6 +18,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §17; blueprint `thm:o2m_quot
 
 Not claimed: completeness of `IrrList` (Conjecture L), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2IrrFullList
 

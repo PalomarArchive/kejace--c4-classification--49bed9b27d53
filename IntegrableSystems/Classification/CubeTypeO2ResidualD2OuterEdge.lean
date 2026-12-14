@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
-import IntegrableSystems.Classification.CubeTypeReversalTransport
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionExit
 
 /-!
 # Outer-Edge Exclusion for Möbius-Exit D2 Rules (`docs/conjectures/o2-jet-tower.md` §§120–121)
@@ -22,6 +24,8 @@ and **Theorem 121.4** unconditionally (zero `sorry`, zero external axioms or CAS
    level factorization (`c₀₂` irreducible of bidegree `(1, 1)`, `c₀₂ ∣ ς₂`, `c₀ = rename midToRight c₀₂`)
    has outer-edge lower gradient `G = ψ'(q) e₄` or `G = ψ'(q) e₆` at the generic level datum.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

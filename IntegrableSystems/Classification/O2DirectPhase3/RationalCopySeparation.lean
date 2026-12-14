@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Algebra.Field.Basic
+module
+
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Algebra.Field.Basic
 
 /-!
 # Separating equal rational expressions in independent copies
@@ -14,6 +16,8 @@ numerator and denominator to be proportional over the coefficient ring.
 The coefficient ring can itself contain the common variables. The result
 is a polynomial identity and works in every characteristic.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.RationalCopySeparation
 

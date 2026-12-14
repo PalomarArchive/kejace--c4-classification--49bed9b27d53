@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFrobenius
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCommonFrame
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotDoubleFrames
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotFrobenius
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCommonFrame
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotDoubleFrames
 
 /-!
 # Excluding the two-distinct-double-root additive pattern
@@ -13,6 +15,8 @@ A single common Möbius frame places the two double roots at zero and infinity.
 The actual split determinants then contradict their Frobenius identity.
 This implements the final algebraic contradiction of reviewed §10.5(b).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditiveConflict
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Base
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Base
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # O2-PAR2 Rank & Pivot Infrastructure (`ParityRank2Pivot`)
@@ -24,6 +26,8 @@ Purely algebraic proofs (over `[Field K] [CharZero K]`) of:
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

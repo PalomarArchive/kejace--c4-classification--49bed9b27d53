@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
 
 /-!
 # Regular data of the single-equation system from corner determinants
@@ -17,6 +19,8 @@ Blueprint chapter `Classification_CubeTypeN2CACRegular`.
 Scope: existence of regular data and transport of consistency; no classification. Not a CAC,
 N2 or O2 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

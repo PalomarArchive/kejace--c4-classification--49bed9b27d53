@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
 
 /-!
 # Level symmetries of the Miwa forms (T12.10, T12.11, kind `.hom (.miwa r)`)
@@ -10,6 +12,8 @@ For `A = X₀X₇ + r(X₁X₆ − X₂X₅ + X₃X₄)` (`r ≠ 0`): every leve
 translations vanish (the linear coefficients), so every `σ_k` is a scaling and the twist is the
 Miwa form `aX₀X₇ + b(X₁X₆ − X₂X₅ + X₃X₄)` with `a, b ≠ 0`: **`levSymTwist_u0MiwaPoly`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

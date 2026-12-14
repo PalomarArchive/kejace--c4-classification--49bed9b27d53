@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0Top
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0Top
 
 /-!
 # Separation of the degree-two `U₀` normal forms (polynomial half)
@@ -22,6 +24,8 @@ variables and its values on the three degree-`≤ 2` branch representatives. Not
 classification of the (1a) strata modulo `G`, a statement in total degree `≥ 3`, N2/O2-complete, or
 a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

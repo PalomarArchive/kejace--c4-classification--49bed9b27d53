@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
 
 /-!
 # S1.8, constant exit, case (L), `K′ = 0`: `C₀ ≡ 0` (lane L32; Proposition 86.5, second pair)
@@ -20,6 +22,8 @@ With a constant exit, `K′ = 0` and a lower rule of type (L), `λ_a(Δ′)·(X�
 
 * **`prop86_5C0_of`**: `UpNF2c → Prop86_5C0`; **`prop86_5c_of_upNF`**: `UpNF → UpNF2c → Prop86_5c`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LP
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUR
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LP
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUR
 
 /-!
 # S1.7, case (U): Remark 47.1 in the form `Rem47_1Shape`, `Rem47_1K` (O2F-82, lane L34)
@@ -16,6 +18,8 @@ the cubic Taylor form is `c0Form κ̃`, `κ̃ᵢⱼ = ∂_{a₂}κᵢⱼ(b₀, b
   `Rem47_1K` of `CubeTypeO2ConjS1S17LU`;
 * **`s1_7_of_steps'''`**: `S1_7` from the remaining named steps.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

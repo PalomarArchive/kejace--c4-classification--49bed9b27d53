@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairGauge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairGauge
 
 /-!
 # S1: `PairCons` is invariant under level scalings (for O2F-84, the "no moduli" reduction)
@@ -18,6 +20,8 @@ rule factors). The cleared pair identity `PairCons` is a statement about the ver
   `PairCons (c·A(s_lo·X)) (c′·B(s_up·X))` for any level scaling `s : Fin 5 → K` and scalars `c, c′`
   (`s_lo = s ∘ lvLo`, `s_up = s ∘ lvUp`), by `pairTower_levelLift`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

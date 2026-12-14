@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Tower
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Form
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Tower
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631Form
 
 /-!
 # Assembly of `WSlotTower` and Theorem 63.1 (`Thm63_1`, O2F-80, lane L29)
@@ -10,6 +12,8 @@ Combines the proved components of `CubeTypeO2ConjS1Thm631Tower{PS,Alg,Core}` and
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

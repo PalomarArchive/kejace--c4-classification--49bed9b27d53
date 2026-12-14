@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Lemma63O1
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Lemma63O3
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Lemma63O1
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Lemma63O3
 
 /-!
 # O2 Direct-Proof Phase 3 — `E2CocycleStep` modulo the orbit-2 separation (lane P4)
@@ -16,6 +18,8 @@ partition `(0,2,1,4) | (3,6,5,7)`, `docs/conjectures/o2-direct-phase3.md` §6.5)
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

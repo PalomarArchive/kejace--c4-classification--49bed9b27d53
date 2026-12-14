@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_13Kill
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_13Kill
 
 /-!
 # Phase 3 (`FaceRank2_13`): Direct Classification of `Face13RankLE2` Rules
@@ -7,6 +9,8 @@ Proves **`o2TriRankLE2_of_face13RankLE2`**: every irreducible, full-support, mul
 generically agreeing 3D cube rule `P` with `Face13RankLE2 P` satisfies `O2TriRankLE2 P`
 (in fact `ZeroFirstOrderType P`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

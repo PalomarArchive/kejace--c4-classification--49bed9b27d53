@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeU0PtEquiv
-import IntegrableSystems.Classification.CubeTypeU0DeclIff
-import IntegrableSystems.Classification.CubeTypeU0DeclAffine
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0PtEquiv
+public import IntegrableSystems.Classification.CubeTypeU0DeclIff
+public import IntegrableSystems.Classification.CubeTypeU0DeclAffine
 
 /-!
 # O2-pt: first merges
@@ -28,6 +30,8 @@ Consequences of the O2-pt relation `U0PtEquiv` (declared steps plus affine latti
 Scope: explicit merges only. No separation statement for `U0PtEquiv` is proved here; no
 classification, no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

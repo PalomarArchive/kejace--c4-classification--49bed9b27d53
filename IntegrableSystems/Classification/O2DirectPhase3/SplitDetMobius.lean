@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
-import IntegrableSystems.Classification.O2Direct.RationalSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
+public import IntegrableSystems.Classification.O2Direct.RationalSupport
 
 /-!
 # Split determinant covariance under a common Möbius map
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2Direct.RationalSupport
 The determinant calculation in reviewed dossier §10.1, Lemma 10.0.
 No generic agreement or classification theorem is needed for the algebraic identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.SplitDetMobius
 

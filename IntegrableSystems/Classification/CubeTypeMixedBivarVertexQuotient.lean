@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexObstruction
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexObstruction
+public import IntegrableSystems.Classification.CubeTypeN2Cover
 
 /-!
 # The declared quotient of arbitrary bivariate vertex content
@@ -7,6 +9,8 @@ import IntegrableSystems.Classification.CubeTypeN2Cover
 The content may have arbitrary constant, linear, and bilinear coefficients at slots
 `1` and `3`. No coefficient, factorization, or homogeneity stratum is discarded.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedBivarVertexQuotient
 

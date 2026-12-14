@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagGraphKernel
-import Mathlib.RingTheory.EuclideanDomain
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagGraphKernel
+public import Mathlib.RingTheory.EuclideanDomain
 
 /-!
 # Polynomial representatives of diagonal roots
@@ -13,6 +15,8 @@ This permits cancellation of a common polynomial factor from a homogeneous
 root pair, including at the exceptional source values where that factor
 vanishes. Reduced representatives then come from the polynomial gcd.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootNormalize
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ListLattice
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListLattice
 
 /-!
 # The Miwa members of the expected O2 list are pole-rich
@@ -12,6 +14,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §12.
 
 Not claimed: linear rank-one, edge quadrics, affine rules, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListMiwa
 

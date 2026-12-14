@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 
 /-!
 # Pure-Level-2 Simple-Factor Exclusion (`docs/conjectures/o2-rds-astra.md` §13)
@@ -19,6 +21,8 @@ unconditionally over any characteristic-zero field `L`:
 * `pure_C1_eq_zero_of_order2_GA`: if `C₁(V_i) A₁(V_j) = C₁(V_j) A₁(V_i)`, `A₁ ≠ 0`, `C₁(v) = 0`,
   and `A₁(v) ≠ 0` for some vector `v`, then `C₁ = 0` (used in both §13.3 and Proposition 14.2).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

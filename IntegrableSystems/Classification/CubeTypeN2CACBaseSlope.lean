@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2CACFixed
-import IntegrableSystems.Classification.CubeTypeN2CACMonomial
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACFixed
+public import IntegrableSystems.Classification.CubeTypeN2CACMonomial
 
 /-!
 # S3.N2-CAC necessity, second stratum: last-slot slope equal to the base variable
@@ -24,6 +26,8 @@ Scope: necessity on the slope-`κX₀` stratum only (translated slopes `κ(X₀ 
 Möbius reduction, not proved here); no claim that other consistent `q` reduce to it; not a CAC,
 N2 or O2 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

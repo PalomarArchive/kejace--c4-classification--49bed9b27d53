@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86f
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86f
 
 /-!
 # S1.8, Möbius exit, `g′ ≡ 0`: Propositions 86.8, 87.2, 87.4 (O2F-86m, 86o, 86p, 86p′)
@@ -25,6 +27,8 @@ Dependence on 86b (`FirstPairMob`): the paper proofs of the steps `Prop86_8Kp`, 
 part I of the first pair on regular cubes, not the statement of `FirstPairMob`; no assembly below
 needs `FirstPairMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

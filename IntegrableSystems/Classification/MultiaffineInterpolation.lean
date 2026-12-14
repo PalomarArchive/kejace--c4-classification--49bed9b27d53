@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.Multiaffine
-import Mathlib.Algebra.MvPolynomial.Degrees
+module
+
+public import IntegrableSystems.Classification.Multiaffine
+public import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-!
 # Exact recovery and completeness of squarefree polynomial coefficients
@@ -14,6 +16,8 @@ These are polynomial-level statements in every characteristic. They neither
 classify consistent cube equations nor quotient coefficients by symmetries or
 changes of field variables.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Multiaffine
 

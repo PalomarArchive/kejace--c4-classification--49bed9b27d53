@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexQuart
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexQuart
+public import IntegrableSystems.Classification.CubeTypeN2Cover
 
 /-!
 # Assembly of the reducible kinds, step 1: homogeneous targets of the vertex kinds
@@ -12,6 +14,8 @@ nonzero multiple of a member of the same kind (the anti-diagonal partner has no 
 excluded by generic agreement). Characteristic zero. Not a classification of reducible forms,
 not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedKindVertex
 

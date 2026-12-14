@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagBase
 
 /-!
 # O2 Direct-Proof Phase 3 — `BranchBDiagSlice`: the 4-cube on an affine diagonal slice
@@ -23,6 +25,8 @@ eleven initial coordinates is the substitution `bdXi cu cv l m`. On it:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

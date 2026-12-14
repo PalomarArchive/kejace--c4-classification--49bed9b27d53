@@ -1,5 +1,7 @@
-import IntegrableSystems.Geometry.Configuration
-import Mathlib.Logic.Embedding.Basic
+module
+
+public import IntegrableSystems.Geometry.Configuration
+public import Mathlib.Logic.Embedding.Basic
 
 /-!
 # Parameterized completion problems on specified stencils
@@ -12,6 +14,8 @@ without identifying their geometries or claiming that an admissible domain is no
 Comparison requires equivalences preserving the incidence, equations, and domains.
 Equality of the numbers of sites supplies none of those mathematical identifications.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems
 

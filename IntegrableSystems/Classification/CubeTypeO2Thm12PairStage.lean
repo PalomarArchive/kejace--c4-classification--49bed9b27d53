@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairParam
-import IntegrableSystems.Classification.CubeTypeO2Thm5Family
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairParam
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Family
 
 /-!
 # Theorem 10: pair point jets of a consistent pair, and pair stage certificates (T12.7)
@@ -21,6 +23,8 @@ the upper rule; integer first jets, so no parameters).
 
 Not claimed: any certificate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairStage
 

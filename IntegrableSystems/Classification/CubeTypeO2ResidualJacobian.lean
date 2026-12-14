@@ -1,9 +1,11 @@
-import Mathlib.RingTheory.Extension.Presentation.Submersive
-import Mathlib.RingTheory.Smooth.StandardSmooth
-import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
-import Mathlib.RingTheory.Smooth.Flat
-import Mathlib.RingTheory.Localization.Away.Basic
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import Mathlib.RingTheory.Extension.Presentation.Submersive
+public import Mathlib.RingTheory.Smooth.StandardSmooth
+public import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
+public import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Flatness of polynomial maps away from a Jacobian minor
@@ -31,6 +33,8 @@ injection `e : Fin n → Fin m`, let `D = det (fun i j ↦ pderiv (e j) (U i))` 
 No `D ≠ 0` hypothesis is needed for flatness (the zero ring is flat); `D ≠ 0` is only needed for
 nontriviality of the localization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualJacobian
 
@@ -87,7 +91,7 @@ def graphRelation (i : Fin n) :
 
 /-- Auxiliary evaluation identity: under the `polyMapHom U` algebra structure, evaluating `map C f`
 at `X` recovers `f`. -/
-private theorem aeval_X_map_C (f : MvPolynomial (Fin m) K) :
+theorem aeval_X_map_C (f : MvPolynomial (Fin m) K) :
     letI : Algebra (MvPolynomial (Fin n) K) (MvPolynomial (Fin m) K) := (polyMapHom U).toAlgebra
     aeval (X : Fin m → MvPolynomial (Fin m) K)
       (map (C : K →+* MvPolynomial (Fin n) K) f) = f := by

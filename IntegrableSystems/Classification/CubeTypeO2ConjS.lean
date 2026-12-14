@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
-import IntegrableSystems.Classification.CubeTypeO2SepLevelTwist
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2SepLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
 
 /-!
 # The conjS case of the O2 `thm5` input: scalar multiples of `sBKP^γ`, and Case J
@@ -21,6 +23,8 @@ Tickets O2F-13, O2F-14 and O2F-15 of `docs/formalization/o2-tickets.json`.
 
 Not claimed: `ConjS1`, `ConjS2` (open), the conjS statement itself, O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS
 

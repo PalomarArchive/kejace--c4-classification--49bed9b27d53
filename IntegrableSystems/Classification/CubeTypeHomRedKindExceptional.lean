@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqStab
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubExc
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqStab
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubExc
 
 /-!
 # Any-degree rigidity for exceptional homogeneous kinds
@@ -8,6 +10,8 @@ Project-local inputs for Q18 assembly: the target homogeneous degree is arbitrar
 These lemmas do not assert exceptional-family closure, coverage, or classification.
 Blueprint: `Classification_CubeTypeHomRedKindExceptional`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedKindExceptional
 

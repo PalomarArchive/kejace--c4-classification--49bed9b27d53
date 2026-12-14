@@ -2,12 +2,14 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import Mathlib.Algebra.Divisibility.Units
-import Mathlib.Algebra.EuclideanDomain.Field
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.RingTheory.PrincipalIdealDomain
-import Mathlib.RingTheory.SimpleRing.Basic
+module
+
+public import Mathlib.Algebra.Divisibility.Units
+public import Mathlib.Algebra.EuclideanDomain.Field
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.RingTheory.PrincipalIdealDomain
+public import Mathlib.RingTheory.SimpleRing.Basic
 
 /-!
 # Degree bounds for relatively prime multivariate polynomial pairs
@@ -25,6 +27,8 @@ Standard algebra helpers for reduced fractions of multivariate polynomials over 
    (map (algebraMap K F) b)` explicitly, injectivity of `algebraMap K F` transports
    the variable-wise degree bounds back to `K`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.CoprimePairBounds
 

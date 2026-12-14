@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeCounterexample
-import IntegrableSystems.Classification.SchwarzianBKP.Path1
-import IntegrableSystems.Classification.SchwarzianBKP.Path2
-import IntegrableSystems.Classification.SchwarzianBKP.Path3
-import IntegrableSystems.Classification.SchwarzianBKP.Path4
+module
+
+public import IntegrableSystems.Classification.CubeTypeCounterexample
+public import IntegrableSystems.Classification.SchwarzianBKP.Path1
+public import IntegrableSystems.Classification.SchwarzianBKP.Path2
+public import IntegrableSystems.Classification.SchwarzianBKP.Path3
+public import IntegrableSystems.Classification.SchwarzianBKP.Path4
 
 /-!
 # Four-dimensional consistency of the discrete Schwarzian BKP equation
@@ -22,6 +24,8 @@ slope is nonzero.
 
 Tsarev–Wolf (2008) checked this consistency with FORM. Here it is kernel-checked.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

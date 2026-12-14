@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.O2Direct.ZeroFirstOrderType
-import IntegrableSystems.Classification.O2Direct.ParityRank2
-import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
-import IntegrableSystems.Classification.O2DirectPhase2.SymClass
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2Pair
-import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPair
+module
+
+public import IntegrableSystems.Classification.O2Direct.ZeroFirstOrderType
+public import IntegrableSystems.Classification.O2Direct.ParityRank2
+public import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
+public import IntegrableSystems.Classification.O2DirectPhase2.SymClass
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2Pair
+public import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPair
 
 /-!
 # O2 Direct-Proof Programme — Phase 1 + Phase 2 Unified Master Entry (`Phase2Main`)
@@ -43,6 +45,8 @@ Assembles the complete chart-free, pure-kernel Lean 4 direct-proof classificatio
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

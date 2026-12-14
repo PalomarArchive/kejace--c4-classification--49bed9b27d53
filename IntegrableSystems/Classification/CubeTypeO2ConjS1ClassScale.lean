@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1LevelScale
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1LevelScale
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
 
 /-!
 # The "no moduli" reduction for the eight classes of Theorem 55.1 (O2F-84)
@@ -17,6 +19,8 @@ classes, a level scaling with nonzero rule factors maps the pair to the represen
 * `classRep_of_blocks`: the scalings of the explicit orbit map (`s₀ = s₃ = s₄ = 1`,
   `s₂ = β′/α′`, `s₁ = s₂β/α`, `c = 1/(βs₂)`, `c′ = 1/β′`) for blocks `l = (αr₁, βr₂)`, `l′ = (α′r₁′, β′r₂′)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

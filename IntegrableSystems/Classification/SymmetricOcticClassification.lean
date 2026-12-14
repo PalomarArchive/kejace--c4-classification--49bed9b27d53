@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.SymmetricOcticBridges
-import IntegrableSystems.Classification.SymmetricOcticTangent
+module
+
+public import IntegrableSystems.Classification.SymmetricOcticBridges
+public import IntegrableSystems.Classification.SymmetricOcticTangent
 
 /-!
 # Conjecture S8: the assembled classification of the symmetric octic slice
@@ -20,6 +22,8 @@ does not classify the full `(+++)` class (the other 13 parameters are not addres
 classification up to a transformation group, and is not a BHCC result: `Q_α = 0` is a 3D
 equation, and its consistency on the four-cube is not a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SymmetricOctic
 

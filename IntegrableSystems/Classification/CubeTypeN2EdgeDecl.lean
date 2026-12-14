@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Edge and vertex strata modulo the declared relation
@@ -30,6 +32,8 @@ Scope: content-free edge and vertex strata of the N2 cover modulo the declared r
 `U0DeclEquiv`; no statement for `P = A·R` with nonconstant content, no square or full-support
 stratum, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

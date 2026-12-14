@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
-import IntegrableSystems.Classification.CubeTypeO2W2Linear
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+public import IntegrableSystems.Classification.CubeTypeO2W2Linear
 
 /-!
 # Lemma 19.6 (Case J: two root-free directions)
@@ -14,6 +16,8 @@ Then `w2Poly (jF f) = rename b · w2Poly (jF g)`: the second factor vanishes at 
 is a non-unit) and the first is a non-unit by full support, contradicting irreducibility
 (`lemma196`). The three branches avoid the uniqueness of the normal form (O2F-31).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

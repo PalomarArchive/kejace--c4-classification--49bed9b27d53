@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualFlat
-import IntegrableSystems.Classification.CubeTypeO2ResidualPivot
-import IntegrableSystems.Classification.CubeTypeO2ResidualJacobianRational
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualFlat
+public import IntegrableSystems.Classification.CubeTypeO2ResidualPivot
+public import IntegrableSystems.Classification.CubeTypeO2ResidualJacobianRational
 
 /-!
 # Transport of the actual cube pivot along a flat input map
@@ -10,6 +12,8 @@ flat cross-identity argument of `o2-rds-astra.md` §§31.1–31.2 and 39.1. The 
 supplies flatness from a rational Jacobian minor. The cube-specific cross identity,
 zero-pivot specialization and dominance of the other upper input remain explicit obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualDivisor
 

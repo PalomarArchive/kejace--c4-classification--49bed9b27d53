@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairField
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationQuotient
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairField
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAlgebraicRelation
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationQuotient
 
 /-!
 # Actual O2 descent of the private lower root
@@ -20,6 +22,8 @@ NoE3All is not assumed. The exceptions `h ∣ D3` and support contained in
 `{2,4}` remain outside this theorem. Separate degree bounds, reducedness
 of the pair and the final face-type classification are not claimed here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

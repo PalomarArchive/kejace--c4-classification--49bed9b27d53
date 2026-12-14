@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMobiusIdentities
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootPermute
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMobiusIdentities
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusAnnihilatorNormalForm
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootPermute
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
 
 /-!
 # Polynomial normal forms in the middle graph coordinates
@@ -13,6 +15,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotLowerPrivate
 A literal coefficient renaming transfers the existing algebraic normal
 form from pairs04/37 to05/27. No cube-agreement hypothesis is renamed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleGraphRelabel
 open Function Finset MvPolynomial O2Direct FaceLemmaAux DiagTypeAux

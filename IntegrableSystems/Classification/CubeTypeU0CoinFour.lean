@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypePoleCross
-import IntegrableSystems.Classification.CubeTypeU0Slope46
-import IntegrableSystems.Classification.CubeTypeU0RawCase
+module
+
+public import IntegrableSystems.Classification.CubeTypePoleCross
+public import IntegrableSystems.Classification.CubeTypeU0Slope46
+public import IntegrableSystems.Classification.CubeTypeU0RawCase
 
 /-!
 # Slope reduction: the case `s₅ = 0` (Slope46 composer and coincident poles)
@@ -21,6 +23,8 @@ Blueprint chapter `Classification_CubeTypeU0CoinFour`.
 Scope: exclusions of slope families of R2 with `s₅ = 0`. Nothing here classifies `U₀`, N2 or O2,
 and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

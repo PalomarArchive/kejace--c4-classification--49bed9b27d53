@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.FourCubeRat
-import IntegrableSystems.Classification.O2Direct.MobiusOneForm
-import IntegrableSystems.Classification.CubeTypeU0DeclModuli
+module
+
+public import IntegrableSystems.Classification.O2Direct.FourCubeRat
+public import IntegrableSystems.Classification.O2Direct.MobiusOneForm
+public import IntegrableSystems.Classification.CubeTypeU0DeclModuli
 
 /-!
 # Phase 2 Foundation: Degree-`≤ 2` Möbius Orbits and 2-Variable Multiaffine Pencils
@@ -24,6 +26,8 @@ Purely direct algebraic building blocks for Phase 2 of the O2 Direct-Proof Progr
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

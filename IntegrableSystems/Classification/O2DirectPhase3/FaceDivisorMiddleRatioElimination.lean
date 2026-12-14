@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePrivateVelocity
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRatioElimination
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddlePrivateVelocity
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRatioElimination
 
 /-!
 # The three vanishing derivative cross-products for the middle-face E2 ratio
@@ -14,6 +16,8 @@ constant in all three directions. Each direction moves a single upper
 input with nonzero velocity. The fourth upper chart then contracts the
 three zero cross-products to ambient polynomial identities.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

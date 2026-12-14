@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.CubeTypeU0DeclAffine
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
-import IntegrableSystems.Classification.CubeTypeHomQuarticBinomials
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.CubeTypeU0DeclAffine
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+public import IntegrableSystems.Classification.CubeTypeHomQuarticBinomials
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
 
 /-!
 # O2-P: Parametric Deformations Around the `IrrList` Families
@@ -34,6 +36,8 @@ smooth-at-diagonal deformation families around the members of `IrrList`:
    * `paramSBKPTransl_paramGenericAgree`: directional translation gauge `x_v ↦ x_v + ∑_{k∈v} t(α_k)`
      of `sBKPc 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

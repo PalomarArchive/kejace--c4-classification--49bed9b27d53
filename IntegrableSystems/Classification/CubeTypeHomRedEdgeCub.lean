@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertexCub
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertexCub
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
 
 /-!
 # The top-edge kernel with cubic content
@@ -13,6 +15,8 @@ condition `ECData` excludes exactly the stratum `p² = 1` with complement-(anti)
 (`EdgePal`), on which rigidity genuinely fails (`signHom_pull_palExample`). Not a classification of
 reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeCub
 

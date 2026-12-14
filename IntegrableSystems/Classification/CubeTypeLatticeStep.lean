@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeTorusTwist
+module
+
+public import IntegrableSystems.Classification.CubeTypeTorusTwist
 
 /-!
 # Lattice point transformations by an affine map preserve generic agreement
@@ -27,6 +29,8 @@ translation-invariant rules and finite-order affine `g`. Non-affine Möbius `g` 
 here (every Möbius map is conjugate to an affine one by a common Möbius map). No classification,
 no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

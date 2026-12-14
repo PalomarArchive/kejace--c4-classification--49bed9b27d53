@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinLow
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinLow
 
 /-!
 # The square kernel with linear and quadratic content: inversion across the two shapes
@@ -14,6 +16,8 @@ Within each degree the two shapes are one class modulo `U0DeclEquiv` once a pole
 exists; existence of the witness is not claimed. Not a classification of reducible forms, not
 O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqLinLowInv
 

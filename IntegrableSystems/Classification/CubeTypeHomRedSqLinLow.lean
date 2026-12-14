@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinCub
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinCub
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuad
 
 /-!
 # The square kernel with linear and quadratic content
@@ -24,6 +26,8 @@ Scope: two kinds of the reducible lists (square kernel × linear content in degr
 kernel × quadratic content in degree 3), characteristic zero where stated. Not a
 classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqLinLow
 

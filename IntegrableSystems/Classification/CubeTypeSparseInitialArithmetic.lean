@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeAllCrosses
-import IntegrableSystems.Classification.CubeTypeInitialArithmetic
+module
+
+public import IntegrableSystems.Classification.CubeTypeAllCrosses
+public import IntegrableSystems.Classification.CubeTypeInitialArithmetic
 
 /-!
 # Arithmetic-expression certificates for sparse cube forms
@@ -10,6 +12,8 @@ including repeated supports and zero denominators. Computed initial arithmetic
 therefore retains all ties and remains valid on every coefficient stratum.
 This is certificate infrastructure, not a classification result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CubicFamilies
 

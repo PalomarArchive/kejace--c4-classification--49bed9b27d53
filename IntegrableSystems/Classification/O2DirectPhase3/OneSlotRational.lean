@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2Direct.RationalSupport
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPolynomial
+module
+
+public import IntegrableSystems.Classification.O2Direct.RationalSupport
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPolynomial
 
 /-!
 # Rational coefficient identities for the affine one-slot family
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPolynomial
 This module develops the first-order input of the reviewed dossier §10.8.
 All rational identities are derived from actual generic cube equations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotRational
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Statement
 
 /-!
 # Theorem 12: level gauges preserve the pair tower (T12.4)
@@ -17,6 +19,8 @@ group `𝓖` acts on pairs and preserves consistency).
 
 Not claimed: any classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairGauge
 

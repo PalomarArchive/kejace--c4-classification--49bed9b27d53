@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
 
 /-!
 # Pair tables: cross polynomials of a two-rule system from two vertex tables (O2F-08)
@@ -12,6 +14,8 @@ upper cubes). `crossPolyV2_self`: the autonomous pair has the old cross polynomi
 
 Not claimed: any consistency or classification statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2PairTable
 

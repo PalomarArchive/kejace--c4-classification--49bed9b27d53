@@ -2,14 +2,18 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperDescent
-import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperDescent
+public import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
 
 /-! # An independent upper pair over its temporary coefficient field
 
 The six-entry upper chart already checked for regularity also makes the
 common pair independent over the four remaining coefficient inputs.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor.Context
 

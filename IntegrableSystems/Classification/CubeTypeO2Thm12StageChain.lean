@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairStage
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairStage
 
 /-!
 # Theorem 10: splitting stage certificates over modules
@@ -9,6 +11,8 @@ certificate can be checked in several modules. `pairOrderGens_cons'` assembles t
 
 Not claimed: any certificate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairStage
 

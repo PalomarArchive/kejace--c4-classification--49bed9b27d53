@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
 
 /-!
 # Purely Algebraic Proof of Proposition 93.1 (`Prop931`)
@@ -16,6 +18,8 @@ without any external CAS certificates:
   across the subcases `g 3 ≠ 0`, `g 3 = 0 ∧ g 4 ≠ 0` (using `rev7` to avoid `g 5 = g 6`), and
   `g 3 = 0 ∧ g 4 = 0`, proving `pderiv 4 Q' = pderiv 5 Q' = pderiv 6 Q' = 0` and hence `Q' = 0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

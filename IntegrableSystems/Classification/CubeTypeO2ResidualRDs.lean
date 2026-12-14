@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRDsBridge
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedPrime
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingAssembly
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRDsBridge
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedPrime
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingAssembly
 
 /-!
 # Unconditional Proof of `O2Residual.RDs` and `residual`
@@ -18,6 +20,8 @@ through `O2ResidualRDsBridge` to prove `O2Residual.RDs` and the exact `residual`
 of `O2ConjS.o2_main_decl_of_residual` unconditionally over every algebraically closed
 field of characteristic zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualRDs
 

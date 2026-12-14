@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeU0R2
-import IntegrableSystems.Classification.PlusClass
-import IntegrableSystems.Classification.LinearCube
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeU0ConstSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import IntegrableSystems.Classification.PlusClass
+public import IntegrableSystems.Classification.LinearCube
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeU0ConstSlope
 
 /-!
 # Top of affine rank-one cube equations
@@ -21,6 +23,8 @@ Scope: explicit computations for the top `top₁` with the fixed face order. No 
 predicate is used here. Nothing here is an O2-E separation, a classification of `U₀` in higher
 degree, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

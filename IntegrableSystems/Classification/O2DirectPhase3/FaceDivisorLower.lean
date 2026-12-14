@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSlopes
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSlopes
 
 /-!
 # The actual finite face-divisor chart
@@ -13,6 +15,8 @@ Combined with `FaceDivisorSlopes`, this makes every lower solve and the two
 upper solves used by the nonconstant-face argument finite at the generic point.
 The conclusion uses no GenericAgree or constant-root hypothesis.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorContext
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorContext
 
 /-!
 # Two upper cubes remain regular on a face divisor
@@ -18,6 +20,8 @@ factors in `o2-face-nonconstant-descent-20261201/draft-0.md`, Lemma 3.
 No GenericAgree, NoE3, or constant-root assumption enters this part of the proof.
 It does not assert nonzero upper slopes or the face-type conclusion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

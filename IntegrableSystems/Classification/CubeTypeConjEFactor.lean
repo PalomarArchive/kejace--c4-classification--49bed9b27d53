@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeConjEStar
+module
+
+public import IntegrableSystems.Classification.CubeTypeConjEStar
 
 /-!
 # Conjecture E, Lemma F: factors of the eliminant of an upper cube
@@ -41,6 +43,8 @@ Not formalized: the simple/clustered classification and Theorem G.
 
 Scope: Lemma F only. Not Conjecture E, not O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

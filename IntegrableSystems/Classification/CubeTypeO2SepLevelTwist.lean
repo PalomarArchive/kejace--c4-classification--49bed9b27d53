@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!
 # O2-E1 for the Schwarzian BKP class: declared classes of the level twists `sBKP^γ`
@@ -22,6 +24,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §13; blueprint `thm:o2e_quar
 Not claimed: separation for the other quartic families, O2-E2 on the whole list, O2-E3 beyond this
 family, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepLevelTwist
 

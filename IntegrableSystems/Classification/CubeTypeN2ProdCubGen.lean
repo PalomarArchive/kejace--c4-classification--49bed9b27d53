@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
-import IntegrableSystems.Classification.CubeTypeN2HomCubic
-import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
+public import IntegrableSystems.Classification.CubeTypeN2HomCubic
+public import IntegrableSystems.Classification.CubeTypeN2HomQuartRed
 
 /-!
 # A content of any degree times a cubic face form
@@ -44,6 +46,8 @@ full-support irreducible quartics. Not proved here: `U₀` in degree `4` (the ir
 full-support quartics), rungs `m ≥ 5`, any statement modulo the declared relation,
 N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinates
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinates
 
 /-!
 # Implicit coordinate derivatives of lower roots
@@ -11,6 +13,8 @@ The normalized tangent derivative differentiates a lower root by the
 quotient rule. If that cube omits the pivot coordinate, the implicit
 correction vanishes. No rational parametrization of the divisor is needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

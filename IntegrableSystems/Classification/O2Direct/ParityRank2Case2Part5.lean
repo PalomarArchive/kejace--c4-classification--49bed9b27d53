@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part4
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part4
 
 /-!
 # PDE extraction and the pivot-rank-two exclusion
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part4
 Part 5 of `ParityRank2Case2`. Helpers live in `ParityRank2Case2Proof`; the original public theorem
 retains its namespace and signature.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0BaseSlope
-import IntegrableSystems.Classification.CubeTypeN2T1
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0BaseSlope
+public import IntegrableSystems.Classification.CubeTypeN2T1
 
 /-!
 # Slope reduction: the pole case `s₄ ≠ 0`, `s₅ = 0`
@@ -23,6 +25,8 @@ slope `A₁₂₄ = 0` for `x₁₂ = w₅`:
 Scope: an exclusion for one family of slopes under the hypothesis `(HP)`. Nothing here
 classifies `U₀`, N2 or O2, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

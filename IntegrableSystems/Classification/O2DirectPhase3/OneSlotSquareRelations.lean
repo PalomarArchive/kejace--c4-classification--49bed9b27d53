@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadratics
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareDescent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadratics
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareDescent
 
 /-!
 # The three separated square identities from generic agreement
@@ -12,6 +14,8 @@ The same-slot paths cancel only nonzero factors. Their six remaining
 coordinate factors give the nine one-variable square relations (S) of
 the reviewed dossier §10.3.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotSquareRelations
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
 
 /-!
 # S1 sub-case (B): Lemma 56.2, the nine equations of a pair of linear rules (O2F-80)
@@ -23,6 +25,8 @@ top of a regular upper face `i` is `ζ_i = e′₀ξ_i + Σ c′_v·(slot v of u
 
 Not claimed: the list of singular cubes (second half of Lemma 56.2).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

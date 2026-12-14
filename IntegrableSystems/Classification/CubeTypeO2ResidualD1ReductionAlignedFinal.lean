@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedHigher
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction13
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionAlignedHigher
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction13
 
 /-!
 # Alternating D1 Higher Jets: Proposition 25.1, Aligned Block Jet, and `D1BinaryAffineToAlternatingJet`
@@ -31,6 +33,8 @@ This module completes the affine-binary D1 higher-jet reduction from Proposition
    and discharges `D1BinaryAffineToAlternatingJet K` from the single explicit level-2 vanishing
    hypothesis `D1BinaryLevel2VanishHyp K` (Theorem 99.5 + §21.1).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

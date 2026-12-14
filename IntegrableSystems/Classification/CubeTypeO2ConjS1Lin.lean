@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
 
 /-!
 # S1 sub-case (B): linear lower rules (O2F-80), statements
@@ -22,6 +24,8 @@ Split of the remaining work:
 
 Not claimed: every proposition below.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

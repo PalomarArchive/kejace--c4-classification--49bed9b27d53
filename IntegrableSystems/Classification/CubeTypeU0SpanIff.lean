@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeU0EdgeFace
-import IntegrableSystems.Classification.CubeTypeU0EdgeShape
-import IntegrableSystems.Classification.CubeTypeU0ConstSlope
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0EdgeFace
+public import IntegrableSystems.Classification.CubeTypeU0EdgeShape
+public import IntegrableSystems.Classification.CubeTypeU0ConstSlope
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # The degree-two `U₀` branches with slope in `span{1, X₀, X₂}`
@@ -20,6 +22,8 @@ Scope: assembly of the branch iffs for slopes in `span{1, X₀, X₂}`. It does 
 slope lies in that span (reduction R2). Nothing here classifies `U₀`, N2 or O2, and nothing here
 is a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

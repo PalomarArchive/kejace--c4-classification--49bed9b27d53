@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomQuarticBinomialPoly
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomQuarticBinomialPoly
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!
 # Complementary quartic binomials modulo the declared relation
@@ -22,6 +24,8 @@ For the complementary quartic binomials `B_{i,κ} = x_{S_i} - κ x_{S_iᶜ}` (`|
 Scope: O2-E (b2) for the complementary quartic binomial ansatz only; not the full-support quartic
 stratum, not O2, no BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.QuarticBinomials
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveCube
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
-import IntegrableSystems.Classification.O2Direct.RationalSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveCube
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
+public import IntegrableSystems.Classification.O2Direct.RationalSupport
 
 /-!
 # Polynomial specialization at a rational pole
@@ -13,6 +15,8 @@ These tools implement the substitutions used in the reviewed additive pole
 argument (§10.7). The source of a specialization is a polynomial ring. An
 extension to fractions is made only after injectivity has been proved.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPoleTools
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLow
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
 
 /-!
 # S1.8: the upper normal form at `Z_up = {1, …, 6}` (O2F-83e, Lemma 59.1 (2))
@@ -23,6 +25,8 @@ exit (`lin(b, T) = 0`) where all `λ_v(b) = N(b₀, b₂)·w_v(b)` vanish (Lemma
   `psiPt_third` (`k = y`); `core_quadratic` (O2F-70) with an added `X₇`-column `μ` gives
   `aForm (muAt b) (ψ′(b₀)) J`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

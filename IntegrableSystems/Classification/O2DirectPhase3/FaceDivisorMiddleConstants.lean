@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMoving
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMoving
 
 /-!
 # Differential constants on the literal middle face
@@ -12,6 +14,8 @@ cube's four raw inputs kills its slot-5 lower root. This is the Jacobian
 step of other-face-placements draft1 Lemma5. Field descent remains a
 separate obligation; no coefficient field or rational parametrization is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

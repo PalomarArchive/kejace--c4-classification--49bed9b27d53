@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2HomQuad
-import IntegrableSystems.Classification.CubeTypeN2Products
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomQuad
+public import IntegrableSystems.Classification.CubeTypeN2Products
 
 /-!
 # The homogeneous quadratic rung: reducible GA forms of degree two
@@ -28,6 +30,8 @@ Scope: the reducible part holds over any infinite field; the all-degree-two theo
 the irreducible list). Nothing here is a classification modulo the declared relation (O2-E), a
 statement in degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ListEdgeQuad
-import IntegrableSystems.Classification.CubeTypeConfluentSBKPClass
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListEdgeQuad
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPClass
 
 /-!
 # The level twists `sBKP^γ` of Schwarzian BKP are in the Möbius-closed expected list
@@ -29,6 +31,8 @@ the identity elsewhere (`sBKPγ`, `ltMu`, explicit evaluation `eval_sBKPγ`).
 
 Not claimed: Conjecture S, Lemma 11 for other rules, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListLevelTwist
 

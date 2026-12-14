@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
 
 /-!
 # S1 sub-case (B): Theorem 63.1, split into named steps (O2F-80)
@@ -22,6 +24,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §§56, 63 (Theorems 56.6, 63.1). S
 
 Not claimed: `WSlotForm`, `WSlotTower`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaSingleton
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaPairCert
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaSingleton
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaPairCert
 
 /-!
 # Unconditional exclusion of pure-pair lower gradients (§34)
@@ -33,6 +35,8 @@ gradient `G = lowerGrad R y₀ = (0, 0, 0; u, w, v)` (`IsPurePairGrad (lowerGrad
    specializing `(X 4..X 9) ↦ (a, b, c, d, e, h)` yields `aeval (T_j t) F6 = C (c_j) * F6`,
    contradicting `O2ResidualWeightedBetaPairCert.eq_zero_of_pair_transport_rigid`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaPair
 

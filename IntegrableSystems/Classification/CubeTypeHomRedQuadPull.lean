@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedLinPull
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedLinPull
 
 /-!
 # Quadratic content rigidity: the vertex kernel with quadratic content
@@ -10,6 +12,8 @@ slots `0, …, 6`), characteristic zero for the rigidity statements; classes are
 vectors up to scalar, the checkerboard `χ` and the reversal `ρ`. Not a classification of
 reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedQuadPull
 

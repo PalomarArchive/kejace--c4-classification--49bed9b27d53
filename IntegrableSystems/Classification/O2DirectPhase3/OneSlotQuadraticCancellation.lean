@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateRootPair
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPrivateRootPair
 
 /-!
 # Cancelling common projective quadratic roots
@@ -12,6 +14,8 @@ constant ratio, a common factor gives a linear ratio, and disjoint pairs
 use the uncancelled prime-divisor argument. Output points are selected
 once and work simultaneously for every private coordinate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotQuadraticCancellation
 

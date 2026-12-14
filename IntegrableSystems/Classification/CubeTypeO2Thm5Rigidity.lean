@@ -1,13 +1,15 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K8
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK4
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK5
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK6
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK7
-import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK8
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelM1P1M1K8
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK4
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK5
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK6
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK7
+public import IntegrableSystems.Classification.CubeTypeO2Thm5KernelCBK8
 
 /-!
 # Rigidity at the sign characters `(−1, 1, −1)` and `(−1, −1, −1)`
@@ -19,6 +21,8 @@ certificate modules `CubeTypeO2Thm5Kernel{M1P1M1,CB}K{4..8}`.
 
 Not claimed: the lower-order steps of Theorem 5(d), (e), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Rigidity
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairQ
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairQ
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Reduction of `Edge2PairRankLE2` to Uniform Canonical Form
@@ -20,6 +22,8 @@ Proves the three structural reduction steps of `O2-EDGE2-PAIR`:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

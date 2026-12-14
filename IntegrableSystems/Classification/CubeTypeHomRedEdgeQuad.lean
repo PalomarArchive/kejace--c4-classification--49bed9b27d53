@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedQuadPull
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedQuadPull
 
 /-!
 # The top-edge kernel with quadratic content
@@ -11,6 +13,8 @@ kernel × quadratic content); characteristic zero where stated. Classes are `(e,
 nonzero scalar on `q`, the reversal `ρ` on `(e, q)`, and the checkerboard `χ ⊗ χ` on `q` jointly
 with `p ↦ -p`. Not a classification of reducible forms, not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeQuad
 

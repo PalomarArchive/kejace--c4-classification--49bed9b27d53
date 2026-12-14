@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
-import IntegrableSystems.Classification.CubeTypeU0DeclModuli
-import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
-import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
+module
+
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
+public import IntegrableSystems.Classification.CubeTypeU0DeclModuli
+public import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
+public import IntegrableSystems.Classification.CubeTypeHomogeneousProbes
 
 /-!
 # The declared class of the confluent Schwarzian BKP rule contains no homogeneous rule
@@ -25,6 +27,8 @@ admitted checkerboard twist). The lattice translation `latShift` is not a declar
 `sBKP_c` is a lattice translation of `sBKP`. Not a classification, not O2-complete, no BHCC
 statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConfluentSBKP
 

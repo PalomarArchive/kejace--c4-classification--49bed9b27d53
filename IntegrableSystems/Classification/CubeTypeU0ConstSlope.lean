@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0BaseSlope
-import IntegrableSystems.Classification.CubeTypeN2Linear
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0BaseSlope
+public import IntegrableSystems.Classification.CubeTypeN2Linear
 
 /-!
 # The constant-slope branch of `U₀` in total degree `≤ 2`
@@ -11,6 +13,8 @@ affine-linear and the branch is the affine rank-one family (`genericAgree_affine
 This settles one slope-support branch of `U₀` in total degree `≤ 2` only. It does not classify
 `U₀`, N2 or O2, and it is not a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

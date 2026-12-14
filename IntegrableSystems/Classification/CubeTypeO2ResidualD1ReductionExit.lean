@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionCubeJet
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction
-import IntegrableSystems.Classification.CubeTypeO2W2Mob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionCubeJet
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction
+public import IntegrableSystems.Classification.CubeTypeO2W2Mob
 
 /-!
 # Upstream D1 Exit Reductions for O2 `(R-ds)` (`docs/conjectures/o2-rds-astra.md` §§20–21)
@@ -40,6 +42,8 @@ This module discharges concrete upstream obligations of `D1NonbinaryExitExcluded
 Not claimed here: Theorem 127.2, Theorem 99.5, or higher-order §§21.2/21.4/23–25 Taylor reductions
 (see `CubeTypeO2ResidualD1ReductionTaylor`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

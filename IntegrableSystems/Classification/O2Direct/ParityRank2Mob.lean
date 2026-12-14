@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
-import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
-import IntegrableSystems.Classification.CubeTypeCornerReversal
-import IntegrableSystems.Classification.CubeTypeParityPencil
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
+public import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
+public import IntegrableSystems.Classification.CubeTypeParityPencil
 
 /-!
 # Unconditional Common Möbius & Corner-Reversal Transport for Irreducible Full-Support GA Rules
@@ -17,6 +19,8 @@ and therefore admits unconditional common Möbius transport (`cubePull P (fun _ 
 Also proves `irrClass_revPoly_iff : IrrClass (revPoly P) ↔ IrrClass P` and unconditional algebraic
 independence of the reflected 4-cube datum `revCoord P` (`aeval_revCoord_injective`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

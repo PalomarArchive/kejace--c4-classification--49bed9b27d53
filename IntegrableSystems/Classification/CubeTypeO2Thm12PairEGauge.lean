@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
 
 /-!
 # Theorem 10 (e): the `G₅` normalisation at the pivots of the class `(1, 1)` (ticket O2F-23)
@@ -12,6 +14,8 @@ The stage `M1M1M1S1` normalises the five pivots lower `{0,1}, {0,4}, {1,2}, {1,7
 
 Not claimed: any stage fact.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairEGauge
 

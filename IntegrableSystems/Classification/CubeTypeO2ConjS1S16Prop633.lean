@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
 
 /-!
 # S1.6, Proposition 63.3 (`Prop63_3Sing`, lane L59)
@@ -29,6 +31,8 @@ Proves **`prop63_3Sing`** (`Prop63_3Sing`):
      - Lemma 56.5 (`lemma56_5`) then yields `∂₀ e = ∂₁ e = 0` ⇒ `L563Hyp ∨ T631Hyp 4`, contradiction.
 * Mirror class `(16, 16)` follows immediately via `σ₂ = Symmetry.gen 2` (`CubeTypeO2ConjS1S16Sigma`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

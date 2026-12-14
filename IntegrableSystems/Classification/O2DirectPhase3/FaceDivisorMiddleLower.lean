@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
 
 /-!
 # The literal middle-face divisor and its four finite lower solves
@@ -12,6 +14,8 @@ The face supported on cube slots `{0,1,3,5}` occupies raw slots
 This is the lower-chart part of other-face-placements draft 1, Lemma 1.
 Every map is the original ordered cube map; no symmetry of GenericAgree is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

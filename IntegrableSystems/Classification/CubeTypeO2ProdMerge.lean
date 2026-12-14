@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2SepQuartic
-import IntegrableSystems.Classification.CubeTypeHomRedQuartic
-import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepQuartic
+public import IntegrableSystems.Classification.CubeTypeHomRedQuartic
+public import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
 
 /-!
 # `∏_v X_v − κ` is declared equivalent to the binomial `X₁X₂X₃X₇ − X₀X₄X₅X₆`
@@ -20,6 +22,8 @@ inversion of the odd slots maps `X₁X₂X₃X₇ − εX₀X₄X₅X₆` (`ε =
 So `∏X − κ` is not a separate family of the declared (or pt) list: it lies in the class of the
 binomial `B_{1237}(1)`. Not claimed: O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ProdMerge
 

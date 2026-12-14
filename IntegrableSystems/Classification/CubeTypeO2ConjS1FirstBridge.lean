@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupBridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupBridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
 
 /-!
 # S1.8: the first pair bridge at `Z_up = {1, …, 6}` (O2F-83h)
@@ -16,6 +18,8 @@ next `ε`-coefficient of the pair tower is the `PolarCons` identity (`pairTower_
   `eD(a) ≠ 0`.
 * **`firstPairBridge`** (characteristic zero): `FirstPairBridge`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

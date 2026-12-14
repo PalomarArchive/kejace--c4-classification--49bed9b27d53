@@ -1,8 +1,12 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Util
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Util
 
 /-!
 # Phase 3 (`FaceRank2_13Kill`): Non-Univariate Case Kills for `Face13RankLE2`
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

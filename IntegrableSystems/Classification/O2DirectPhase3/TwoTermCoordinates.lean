@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorThreeSlotEscape
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorThreeSlotEscape
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
 
 /-!
 # Eight independent coordinates for the two-term branch
@@ -15,6 +17,8 @@ Theorem B. It uses characteristic zero, irreducibility, full support,
 separate affinity and regularity, but not generic agreement or algebraic
 closure. The subsequent two-term functional identity is a separate step.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoTermCoordinates
 

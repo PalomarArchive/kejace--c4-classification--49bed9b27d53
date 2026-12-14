@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocal
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocal
 
 /-!
 # Common translation in the one-slot endgame
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotReciprocal
 Polynomial transport of the affine reciprocal `e*t+f` to the normalized
 coefficient ratios. This is the final coordinate change in dossier §10.8.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotTranslation
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part2
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part2
 
 /-!
 # Universal Möbius exclusions
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.O2Direct.ParityRank2Case2Part2
 Part 3 of `ParityRank2Case2`. Helpers live in `ParityRank2Case2Proof`; the original public theorem
 retains its namespace and signature.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

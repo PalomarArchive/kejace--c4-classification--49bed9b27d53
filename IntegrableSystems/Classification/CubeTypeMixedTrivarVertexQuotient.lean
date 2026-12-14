@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeOddSupportCommonOrbit
-import IntegrableSystems.Classification.CubeTypeMixedBivarVertexQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeOddSupportCommonOrbit
+public import IntegrableSystems.Classification.CubeTypeMixedBivarVertexQuotient
 
 /-!
 # The original declared quotient of arbitrary trivariate odd vertex content
@@ -8,6 +10,8 @@ Content on slots `1,2,3` has eight independent multiaffine coefficients. The exa
 declared action is common dilation, a nonzero scalar, and the allowed reflection.
 No factorization or homogeneity of the content is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedTrivarVertexQuotient
 

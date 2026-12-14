@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.O2Param.ParamMiwa
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.O2Param.ParamMiwa
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
 
 /-!
 # O2-P: Degree ≤ 2 Covariant Classification on the 4-Cube
@@ -38,6 +40,8 @@ We analyze the 4-dimensional space of reflection-antisymmetric `(-1, -1, -1)` mu
   any `σ ≠ 0` (in particular `σ = ±1`), the parameterized edge quadric
   `fun _ b _ ↦ evalP (u0EdgeQuad 1 (r b) (k b))` is not `S3Covariant` with character `σ`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

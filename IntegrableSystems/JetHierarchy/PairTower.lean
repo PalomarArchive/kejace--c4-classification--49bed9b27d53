@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2PairTower
-import IntegrableSystems.Classification.CubeTypeO2PairTable
-import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
-import IntegrableSystems.Classification.CubeTypeO2Thm12Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2PairTower
+public import IntegrableSystems.Classification.CubeTypeO2PairTable
+public import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Pair
 
 /-!
 # Jet hierarchy: pair towers (two-rule systems)
@@ -18,6 +20,8 @@ Facade for the jet tower of a *pair* `(P_lo, P_up)` of rules, the lower and uppe
 * `pairJet_eq_zero`, `pairGens_eval_eq_zero`: the pair jet criterion (analogue of the
   point-jet criterion for pairs).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.JetHierarchy
 

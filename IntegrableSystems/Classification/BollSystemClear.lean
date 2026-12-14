@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACDiag
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACDiag
 
 /-!
 # S3.N2-Boll: cleared regularity, cross and tetrahedron polynomials of a Boll system
@@ -23,6 +25,8 @@ numerators `clrCA, clrCB, clrCC` and slopes `clrSA, clrSB, clrSC`.
 Scope: infrastructure for Boll systems (consumer: the flip). Not a classification; N2, O2 and
 BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

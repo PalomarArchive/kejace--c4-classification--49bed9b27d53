@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Face.FaceDefs
-import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
+module
+
+public import IntegrableSystems.Classification.O2Face.FaceDefs
+public import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
 
 /-!
 # O2-F: 8-Face and Mixed-Support 4-Face Quartic Binomial Systems
@@ -20,6 +22,8 @@ We establish complete necessary-and-sufficient 4-cube consistency laws for:
      (faces 0, 1), rigid `B_{2467}` (face 2), and weight-6 `B_{0257}` (face 3) agrees iff
      `κ 0 ^ 2 = 1 ∧ κ 1 ^ 2 = κ 3 ^ 2`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Face
 

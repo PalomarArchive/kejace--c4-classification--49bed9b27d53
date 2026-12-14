@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCovectors
-import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCovectors
+public import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
 
 /-!
 # Constant-exit zero-gradient exclusion without singular-fibre flatness
@@ -10,6 +12,9 @@ by the rule-level difference-factor exclusions. Universal Hessian rigidity
 weighted cross obstruction. No four-cubic condition or singular-fibre flatness
 assumption is required.
 -/
+
+@[expose] public section
+
 namespace IntegrableSystems.CubeType.O2ResidualWeightedZeroGrad
 open MvPolynomial O2ResidualWeightedNormal O2ResidualWeightedFactors
 open O2ResidualWeightedCovectors O2ResidualCovectorsDirect O2ConjSInfra

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN1Quad
-import IntegrableSystems.Classification.CubeTypeN2T0Global
-import IntegrableSystems.Classification.CubeTypeN2Residual
+module
+
+public import IntegrableSystems.Classification.CubeTypeN1Quad
+public import IntegrableSystems.Classification.CubeTypeN2T0Global
+public import IntegrableSystems.Classification.CubeTypeN2Residual
 
 /-!
 # An edge family in the full-support stratum `U₀` with slope `b (a X₀ + b X₂ + c)`
@@ -21,6 +23,8 @@ Blueprint chapter `Classification_CubeTypeU0EdgeQuad`. Vertices of the 3-cube in
 Scope: one explicit family. Nothing here classifies a branch of `U₀`, N2 or O2, and nothing
 here is a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

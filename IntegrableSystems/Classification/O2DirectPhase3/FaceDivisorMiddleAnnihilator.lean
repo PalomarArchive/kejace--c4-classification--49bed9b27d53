@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleAffineDescent
-import IntegrableSystems.Classification.O2DirectPhase3.CoprimePairBounds
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleAffineDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.CoprimePairBounds
 
 /-!
 # The original middle-face annihilator and affine face equation
@@ -13,6 +15,8 @@ b(X2,X4) B+a(X2,X4) A. The original h divides it, so h is multiaffine
 and has degree exactly one in its active slot5. No transferred graph
 association is assumed, and no singular first-upper branch is discarded.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

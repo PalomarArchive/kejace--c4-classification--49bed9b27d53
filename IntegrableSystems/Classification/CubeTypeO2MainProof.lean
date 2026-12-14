@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjSProof
-import IntegrableSystems.Classification.CubeTypeO2ResidualRDs
-import IntegrableSystems.JetHierarchy
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjSProof
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRDs
+public import IntegrableSystems.JetHierarchy
 
 /-!
 # Unconditional O2 Classification of Multiaffine Cube-Type Equations
@@ -18,6 +20,8 @@ to establish the complete, unconditional O2-decl classification theorem `o2_main
 2. **Soundness**: every member of `O2List (IrrList (K := K))` satisfies `GenericAgree`.
 3. **Separation**: `SeparationInputs (O2List (IrrList (K := K))) U0DeclEquiv O2SepAssembly.O2Rel`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2MainProof
 

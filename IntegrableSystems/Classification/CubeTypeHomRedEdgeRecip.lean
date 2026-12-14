@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeQuad
-import IntegrableSystems.Classification.CubeTypeHomRedLinPull
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
-import IntegrableSystems.Classification.CubeTypeU0DeclBridge
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedLinWitness
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeQuad
+public import IntegrableSystems.Classification.CubeTypeHomRedLinPull
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
+public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Edge kernels at content degrees four and five by inversion
@@ -18,6 +20,8 @@ degree four). Under generic agreement both directions are declared steps, so the
 classified by the known orbits `ELOrbit` / `EQOrbit` (characteristic zero). One kind of the
 reducible list; not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeRecip
 

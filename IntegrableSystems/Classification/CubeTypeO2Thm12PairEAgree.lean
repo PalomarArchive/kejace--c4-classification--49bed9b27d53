@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairECoef
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairECoef
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
 
 /-!
 # Theorem 10 (e): agreement of a stage-frame pair with the candidates (ticket O2F-23)
@@ -14,6 +16,8 @@ import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
 Also `stage_existsE` (the stage frame of a pair in the form (N) at `(1, 1)` with the pivots of
 `G5PivE` zero) and `pair_transport4` (rigidity in the original frame from agreement up to size `4`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairEAgree
 

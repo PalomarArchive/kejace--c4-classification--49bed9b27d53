@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualHessian
-import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJFamily
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualHessian
+public import IntegrableSystems.Classification.CubeTypeO2ResidualCovectorsDirect
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJFamily
 
 /-!
 # Paper Proposition 37.1 for every `O2ResidualHessian.ReducedShape`
@@ -9,6 +11,8 @@ Closes Proposition 37.1 of `docs/conjectures/o2-rds-astra.md` for every non-excl
 `(a, b, c, d)` over any characteristic-zero field `L`, directly via
 `O2ResidualCovectorsDirect.dominant_and_rigid`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantReduced
 

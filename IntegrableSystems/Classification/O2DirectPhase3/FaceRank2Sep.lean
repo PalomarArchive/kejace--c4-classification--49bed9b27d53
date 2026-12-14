@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2SingleCube
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2SingleCube
 
 /-!
 # Phase 3 (`FaceRank2Sep`): Single-Cube Slope Separation for `Face12RankLE2` and `Face13RankLE2`
@@ -18,6 +20,8 @@ decompositions purely in `RatF (Fin 4) K` from the 4-cube slope identities:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

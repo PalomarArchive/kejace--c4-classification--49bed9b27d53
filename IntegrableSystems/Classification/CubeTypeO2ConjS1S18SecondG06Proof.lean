@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG04Proof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG04Proof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
 
 /-!
 # S1.8, O2F-86c: `SecondPairConstG06` and full `SecondPairConst` via 4-cube reversal (lane L46)
@@ -21,6 +23,8 @@ When `κ` is not `TypeL` (`κ 0 0 + κ 0 1 ≠ 0 ∨ κ 1 0 + κ 1 1 ≠ 0`), we
 `(i, j)`, hence via `τ` to `PairCons (rename σ P) (rename σ Q)`. Applying `secondPairConstG04`
 closes `SecondPairConstG06` and assembles `secondPairConst : SecondPairConst`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

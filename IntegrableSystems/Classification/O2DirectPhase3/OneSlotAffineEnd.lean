@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotTranslation
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotTranslation
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 
 /-!
 # The exact affine one-slot endgame
@@ -13,6 +15,8 @@ transport through its arbitrary initial common Möbius frame. This is reviewed
 §10.8 together with the determinant covariance in §10.1. The separate
 `OneSlotNormalFormProp` is not assumed to be proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAffineEnd
 

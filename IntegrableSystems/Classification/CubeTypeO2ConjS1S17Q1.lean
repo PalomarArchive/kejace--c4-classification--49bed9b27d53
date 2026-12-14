@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LL
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LL
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
 
 /-!
 # S1.7, case (L), `c_s ≡ 0`: tools at the rule (O2F-82, lane L52)
@@ -24,6 +26,8 @@ Theorem 64.5 (L)).
   with level-one vectors `c`, `c′`, if `λ′₆c₁ ≠ 0`, or `λ′₄c₃ ≠ 0`, or `λ′₆c₂ ≠ 0` and `c′₁ = 0`, or
   `λ′₄c₂ ≠ 0` and `c′₃ = 0`, then `ε′₀ = 0` and `c′ = 0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PointJet
 
 /-!
 # `KernelZero` from point-jet certificates
@@ -19,6 +21,8 @@ The proof of the bridge: the point jet of order `k − 1` is the `δ`-coefficien
 table `L(1_S) + δ Q(1_S)` (substitution `δ ↦ ε^{k−1}`), and that table cross is the evaluation of
 `crossPolyV (dTab P Q)` (`eval_crossPolyV`, `homogVF_residual`). Not claimed: any certificate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5KernelBridge
 

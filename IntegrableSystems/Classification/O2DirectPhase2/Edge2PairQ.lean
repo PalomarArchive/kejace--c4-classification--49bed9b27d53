@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairBase
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Pure 4-Variable `Q(Y₀, Y₁, Y₂, Y₃)` Classification
@@ -19,6 +21,8 @@ Main theorem:
 Pure 4-variable polynomial algebra using `pair_pencil_dichotomy` and 6 explicit 3×3 minors —
 ZERO 1-forms, ZERO divisors, ZERO jet tower.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

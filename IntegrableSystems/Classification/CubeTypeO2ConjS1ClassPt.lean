@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
-import IntegrableSystems.Classification.CubeTypeO2ConjS1LevelScale
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1LevelScale
 
 /-!
 # Class representatives: the pair equations at a numeric point (O2F-84)
@@ -8,6 +10,8 @@ The generated certificate modules `CubeTypeO2ConjS1Class*` (Theorem 55.1, the ei
 moduli) use the equations of `PairCons` at numeric points `z`: this file packages the pointwise
 form `pairCons_cross_eq` for two `bRule`s.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

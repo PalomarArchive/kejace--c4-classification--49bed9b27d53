@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedTwistedOrbit
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedTwistedOrbit
 
 /-!
 # Pole-rich sources: the twisted class is the declared class
@@ -18,6 +20,8 @@ is reached by original declared steps.
 The pole hypothesis is on the source only. It cannot be dropped: a vertex kernel with a constant
 solved value has common Möbius data without witness.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedTwistedPole
 

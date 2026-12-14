@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.TwoSlotTypeC
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoSlotTypeC
 
 /-!
 # Phase 3 (`TwoSlotTypeCWrap`): Universal 2-Slot Type-C Wrapper (`ParityRankLE2`)
@@ -15,6 +17,8 @@ then `ParityRankLE2 P`!
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

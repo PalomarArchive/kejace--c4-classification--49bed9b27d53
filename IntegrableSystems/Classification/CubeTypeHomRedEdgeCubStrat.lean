@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCub
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuadNadm
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCub
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuadNadm
 
 /-!
 # The top-edge kernel with cubic content on the palindromic stratum
@@ -12,6 +14,8 @@ Scope: one kind of the reducible quartic list (top-edge kernel × cubic content)
 `h ∈ V`). Characteristic zero where stated. Not a classification of reducible forms, not
 O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeCubStrat
 

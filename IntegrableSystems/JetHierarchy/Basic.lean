@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
-import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
-import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
 
 /-!
 # Jet hierarchy: first jets, the dilation tower and rigidity
@@ -19,6 +21,8 @@ is proved in this file.
   once `D_L` is injective in all higher degrees (up to `8`, the number of variables).
 * **Normalisation** (Theorem 5 set-up).  A regular jet can be moved to a Segre-parametrised one.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.JetHierarchy
 

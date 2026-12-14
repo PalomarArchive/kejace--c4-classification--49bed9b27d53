@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusInversion
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusRoots
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusInversion
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusRoots
 
 /-!
 # The class `(+++)`: root patterns of the diagonal polynomial
@@ -23,6 +25,8 @@ Scope: necessary conditions for cross vanishing only (which is implied by generi
 The finite cover over the algebraic closure, sufficiency on nonempty domains, the `(+++)`
 classification, O2 and BHCC are open. Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

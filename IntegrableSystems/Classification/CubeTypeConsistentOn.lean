@@ -1,5 +1,7 @@
-import IntegrableSystems.Cube.TripleCompletion
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Cube.TripleCompletion
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # Generic agreement and unique completion on the four-cube
@@ -21,6 +23,8 @@ Scope: the forward test only (the last vertex of each face is solved for). Nothi
 about unique solvability at an arbitrary missing vertex, the essential-dimension clause, the
 five-cube, O2, or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

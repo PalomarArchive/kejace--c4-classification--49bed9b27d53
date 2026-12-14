@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
 
 /-!
 # S1.8: the W-form for a single level-one support (O2F-86q)
@@ -19,6 +21,8 @@ level-one support `SingleSupp R E m v`: at the generic level point the lower 2-j
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

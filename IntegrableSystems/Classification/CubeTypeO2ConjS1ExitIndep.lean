@@ -1,6 +1,8 @@
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # S1 sub-case (A): the four exits are independent (ticket O2F-68)
@@ -22,6 +24,8 @@ At a fixed level point the lower cube `c = (ijk)` has the exit form
 * `exitsIndep`: in sub-case (A) there is a nonzero polynomial `D(t)` off whose zero set every `t`
   is the exit vector of some `ξ`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

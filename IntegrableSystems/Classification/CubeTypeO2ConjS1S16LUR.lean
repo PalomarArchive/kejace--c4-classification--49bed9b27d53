@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUK
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LUK
 
 /-!
 # S1.6, case (U): Remark 47.1 and the second pair at the rule (lane L33, `SecondPairR`)
@@ -20,6 +22,8 @@ Hence **`thm57U_of_cor47`**: `Cor47_4` gives `Thm57U` (characteristic zero).
 
 Not claimed: `Cor47_4` (lane L14).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

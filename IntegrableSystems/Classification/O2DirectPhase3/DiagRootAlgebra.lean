@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRoot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagRoot
 
 /-!
 # Elementary algebra for diagonal-root coefficient spaces
@@ -11,6 +13,8 @@ These interpolation lemmas concern affine polynomial substitutions. They do
 not assume cube consistency and do not close the diagonal-root conjecture.
 The module obeys the dependency restrictions of O2 Path A.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

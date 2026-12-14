@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymAff
 
 /-!
 # Level symmetries of the edge quadrics (T12.10, T12.11, kinds `.hom (.edge r)`, `.excEdge`)
@@ -14,6 +16,8 @@ For `A = E_{1,b,c} = (X₀ + bX₂ + c)(bX₇ + X₅ + c) − (X₁ + bX₄ + c)
   `t₀ + bt₁ = t₁ + bt₂ = (λ − 1)c`;
 * the twist is `λ² E_{1, bλ, bt₀ + c}`, an edge quadric: **`levSymTwist_u0EdgeQuad`**.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

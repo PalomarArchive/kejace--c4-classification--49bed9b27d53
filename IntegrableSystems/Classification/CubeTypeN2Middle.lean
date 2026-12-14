@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
 
 /-!
 # N2 middle square: the stratum `{2, 4, 6, 7}`
@@ -17,6 +19,8 @@ Blueprint chapter `Classification_CubeTypeN2Middle`.
 Scope: the staircase reduction, sufficiency of five families and one algebra lemma. The middle
 stratum is not classified (necessity is open); N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

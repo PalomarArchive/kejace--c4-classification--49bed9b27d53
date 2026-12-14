@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
-import IntegrableSystems.Classification.CubeTypeO2CommonMob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
+public import IntegrableSystems.Classification.CubeTypeO2CommonMob
 
 /-!
 # S1 sub-case (B): exit data exists, finite exit after a Möbius map (O2F-65)
@@ -25,6 +27,8 @@ Ticket `docs/formalization/o2-conjS-tickets.md` §7 (O2F-65); jet tower
 
 Not claimed: the other conclusions of S1 sub-case (B).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

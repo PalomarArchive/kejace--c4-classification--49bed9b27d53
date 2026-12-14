@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0DeclIff
-import IntegrableSystems.Classification.CubeTypeU0DeclAffine
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0DeclIff
+public import IntegrableSystems.Classification.CubeTypeU0DeclAffine
 
 /-!
 # The degree-two `U₀` moduli modulo the declared relation
@@ -34,6 +36,8 @@ Scope: `Infinite K` and `2 ≠ 0` for `not_signHom_of_comOrbit_affEss`, `u0DeclE
 `≤ 2` `U₀` only. Nothing here is a classification of the (1a) strata modulo `G`, a statement in
 total degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

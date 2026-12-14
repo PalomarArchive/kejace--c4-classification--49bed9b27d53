@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import Mathlib.RingTheory.Nullstellensatz
+module
+
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Specialization of a finite coefficient algebra
@@ -13,6 +15,8 @@ This is a standard algebraic ingredient for the proposed alternative descent
 in `docs/conjectures/o2-algebraic-descent-specialization-astra-20261201.md`;
 no rational-function descent or O2 conclusion is asserted in this module.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1LemmaA
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1LemmaA
 
 /-!
 # S1 sub-case (A): the pivot normalisation (ticket O2F-69, `PivotNormal`)
@@ -17,6 +19,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` Proposition 24.2 (A) and Lemma 39.1
   map"; the identity or the inversion suffices, and `GoodRule` transports along it without a
   witness (`goodRule_cubePull_const_of_gdet`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

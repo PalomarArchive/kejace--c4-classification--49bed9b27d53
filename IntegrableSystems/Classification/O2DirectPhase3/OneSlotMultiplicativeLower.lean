@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveCube
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeSupport
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveCube
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
 
 /-!
 # Lower coefficients on the multiplicative slice
@@ -13,6 +15,8 @@ The two lower cubes meeting x14 have the same surviving coefficient form.
 Nonzero numerator and denominator coefficients give finite nonzero roots
 on both cubes, with all monomial factors explicitly cancelled (§10.6).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeLower
 

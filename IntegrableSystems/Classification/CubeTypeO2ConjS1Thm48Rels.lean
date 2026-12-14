@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Gen
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Gen
 
 /-!
 # S1: the §48 relations at the eleven subspaces (O2F-73)
@@ -10,6 +12,8 @@ were found with sympy (restricted before expanding) and are checked by `linear_c
 
 Theorem 48.2 itself: `CubeTypeO2ConjS1Thm48Proof`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

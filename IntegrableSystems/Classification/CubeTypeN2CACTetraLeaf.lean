@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeN2CACCover
-import IntegrableSystems.Classification.CubeTypeN2CACMobius
-import IntegrableSystems.Classification.CubeTypeN2CACRecip
-import IntegrableSystems.Classification.CubeTypeN2CACRegular
-import IntegrableSystems.Classification.CubeTypeN2CACTetra
-import IntegrableSystems.Classification.CubeTypeN2CACMonomial
-import IntegrableSystems.Classification.BollSystemClear
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACCover
+public import IntegrableSystems.Classification.CubeTypeN2CACMobius
+public import IntegrableSystems.Classification.CubeTypeN2CACRecip
+public import IntegrableSystems.Classification.CubeTypeN2CACRegular
+public import IntegrableSystems.Classification.CubeTypeN2CACTetra
+public import IntegrableSystems.Classification.CubeTypeN2CACMonomial
+public import IntegrableSystems.Classification.BollSystemClear
 
 /-!
 # The tetrahedron property of CAC leaves (S3.TD, single equation)
@@ -25,6 +27,8 @@ Blueprint chapter `Classification_CubeTypeN2CACTetraLeaf`.
 Scope: transport of Boll's tetrahedron property under common Möbius maps and the tetrahedron
 dichotomy of the CAC leaves; no classification; not N2, O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

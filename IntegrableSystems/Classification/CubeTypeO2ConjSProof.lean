@@ -1,13 +1,15 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Direct
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47Direct
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Prop632
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Prop633
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondMProof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm40Proof
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Direct
-import IntegrableSystems.Classification.CubeTypeO2Thm12Input
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Direct
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47Direct
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LE
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Prop632
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Prop633
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop643
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondMProof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm40Proof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Direct
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Input
 
 /-!
 # Proof of Conjecture S (`ConjS1`, `ConjS2`, and `conjS`)
@@ -23,6 +25,8 @@ generically agreeing cube rules of type `(α)`:
   `conjS2_direct` (via `W2Blowup + W2RootRigid`, superseding the legacy 44-module Case `Σ` proof).
 * `o2_main_decl_of_residual`: O2-decl reduced solely to the `residual` branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS
 

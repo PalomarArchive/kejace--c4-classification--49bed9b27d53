@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACLeaves
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACLeaves
 
 /-!
 # S3.N2-CAC (e): the case-I mixed leaf and the two `τ = id` difference leaves
@@ -18,6 +20,8 @@ Scope: each theorem concerns its displayed family only; the reductions leading t
 (the fully split case tree, the T1 branch with `τ = id`) are not formalized. Not a CAC, N2 or O2
 classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

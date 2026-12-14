@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2T0
-import Mathlib.Algebra.MvPolynomial.Nilpotent
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T0
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # N2 support `{1, …, 7}`, class T0: global PL34 and the exclusion of T0
@@ -29,6 +31,8 @@ Blueprint chapter `Classification_CubeTypeN2T0Global`.
 Scope: the residual T0 part is excluded (assembly proved). T1, the N2 cover, O2 and BHCC stay
 open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

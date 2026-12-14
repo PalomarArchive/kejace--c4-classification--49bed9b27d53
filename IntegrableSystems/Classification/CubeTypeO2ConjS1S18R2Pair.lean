@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Pat
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Bridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Pat
 
 /-!
 # S1.8: the first pair for a lower rule of type (L), at every point (lane L32)
@@ -15,6 +17,8 @@ upper value `K′(u_{l′})` is zero, so `K′(u_l)·𝒜(u_{l′}) = 0` for eve
 `docs/conjectures/o2-jet-tower.md` ("part I on two regular cubes"), in the form suggested by lane L20
 (research record `docs/research/O2/attempts/20261126T080626Z-l20-…`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

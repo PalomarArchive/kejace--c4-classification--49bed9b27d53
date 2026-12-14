@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.IndependentFieldIntersection
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.IndependentFieldIntersection
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
 
 /-!
 # Removing one input from an affine rational value
@@ -13,6 +15,8 @@ makes their quotient a ratio of coefficients. All other evaluated inputs
 may lie in an arbitrary intermediate field. The surviving denominator
 is explicit, and the proof does not assume a nonzero affine slope.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.AffineRatioDescent
 

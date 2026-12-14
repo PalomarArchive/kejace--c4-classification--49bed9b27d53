@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
 
 /-!
 # Reducible homogeneous cubic forms: the two shapes
@@ -26,6 +28,8 @@ imported here); the combined iff is not stated. Not proved here: the irreducible
 full support (the `U₀` degree-three case), an explicit list of the contents `A` of shape (i),
 any statement modulo the declared relation, N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

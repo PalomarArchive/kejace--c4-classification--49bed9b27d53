@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.O2Face.FaceMixedAffEdge
-import IntegrableSystems.Classification.O2Face.FaceBinomial
-import IntegrableSystems.Classification.O2Face.FaceMiwa8
-import IntegrableSystems.Classification.O2Face.FaceSBKP8
+module
+
+public import IntegrableSystems.Classification.O2Face.FaceMixedAffEdge
+public import IntegrableSystems.Classification.O2Face.FaceBinomial
+public import IntegrableSystems.Classification.O2Face.FaceMiwa8
+public import IntegrableSystems.Classification.O2Face.FaceSBKP8
 
 /-!
 # O2-F Complete `7 × 7` Mixed-Family Matrix on the 4-Cube
@@ -41,6 +43,8 @@ Settles every remaining off-diagonal pair in the `7 × 7` matrix:
 * `not_genericAgreeS_mixed_aff_edge_AAAB` (`Affine + Edge` on `AAAB`, contrasting with `AABB`!)
 * `not_genericAgreeS_mixed_essD0_edge_AABB` (`essD0 + Edge` on `AABB`)
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Ext
 

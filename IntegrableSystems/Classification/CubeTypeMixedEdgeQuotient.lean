@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedEdgeCollision
-import IntegrableSystems.Classification.CubeTypeMixedPairQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedEdgeCollision
+public import IntegrableSystems.Classification.CubeTypeMixedPairQuotient
 
 /-!
 # The declared quotient of arbitrary content times an edge kernel
@@ -23,6 +25,8 @@ At `p = 1` the even case also admits `a d + b c = 0`, and at `p = -1` every datu
 kernel back to `(a d - b c) (X₇ - X_e)`, so every face pullback is sign-homogeneous; those two
 strata are not treated here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedEdgeQuotient
 

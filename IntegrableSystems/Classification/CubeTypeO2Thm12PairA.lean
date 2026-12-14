@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairRig
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairRig
 
 /-!
 # Theorem 10 (a): consistent pairs off the line `p = 1` and off the sign classes (T12.6)
@@ -22,6 +24,8 @@ The proof matches the five gauge pivots by `M_s` (the `5 × 5` gauge system has 
 
 Not claimed: the kernel statements themselves (see the generated modules).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairA
 

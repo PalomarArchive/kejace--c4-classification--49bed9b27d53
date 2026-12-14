@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LD
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sing
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerProof
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LD
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sing
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerProof
 
 /-!
 # S1.6, case (L): reduction of `Prop63_2R` and `Prop63_3R` to `Prop63_2Sing`, `Prop63_3Sing` (lane L58)
@@ -16,6 +18,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §63 (Propositions 63.2, 63.3).
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairField
-import IntegrableSystems.Classification.O2DirectPhase3.PartialPolynomialDegree
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairField
+public import IntegrableSystems.Classification.O2DirectPhase3.PartialPolynomialDegree
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 
 /-!
 # Bounded polynomial representatives in the temporary coefficient field
@@ -13,6 +15,8 @@ The original multi-affine lower cube gives separately affine numerator
 and denominator in the two private coordinates. This is an explicit
 substitution, before specializing its coefficients back to the base field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor.Context
 

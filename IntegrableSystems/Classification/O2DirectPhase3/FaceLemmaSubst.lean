@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaNV
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaNV
 
 /-!
 # O2 Direct-Proof Phase 3 — `FaceLemmaSubst`: partial substitution of constant slots
@@ -21,6 +23,8 @@ For derivations `δ` of a field `L`, a point `g` whose entries outside the slots
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceLemmaAux
 

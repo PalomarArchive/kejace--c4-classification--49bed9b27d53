@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphCycle
-import IntegrableSystems.Classification.O2DirectPhase3.TwoGraphDecomposition
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphCycle
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoGraphDecomposition
 
 /-!
 # The actual fixed-graph or two-term polynomial normal form
@@ -14,6 +16,8 @@ two-term form of private-graph Lemma 8(c,d), with nonzero coefficients
 supported on the four middle slots. The fixed case retains the single
 graph normal form needed by the reflection argument.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

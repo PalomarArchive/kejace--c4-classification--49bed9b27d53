@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSupportReduction
-import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSupportReduction
+public import IntegrableSystems.Classification.O2DirectPhase3.CubeRootDerivative
 
 /-!
 # The transferred graph stays outside the third split determinant
@@ -15,6 +17,8 @@ only y123 moves, with nonzero fourth determinant and velocity. This
 contradiction proves D3 survives on upper cube four, and consequently
 the private graph cannot divide D3.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

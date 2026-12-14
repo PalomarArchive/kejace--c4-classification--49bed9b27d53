@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUpTan
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUpCore
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUpTan
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUpCore
 
 /-!
 # S1.8: the upper 3-jet under `K′ = 0` (O2F-83f `UpNF2c`, O2F-83g `UpNF2m`)
@@ -21,6 +23,8 @@ under `KpZero`, the tangency relations `kpZero_tangent` along the two curves of 
 The hypothesis "`jet R b ψ(b₁) 2 = 0`" of `UpNF2c`/`UpNF2m` is not used: `KpZero` enters through the
 derivative of `K′` along `Ψ` (the tangency relations), which also forces the value at `b`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

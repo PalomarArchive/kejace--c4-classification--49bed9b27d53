@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaAssembly
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedZeroGrad
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaAssembly
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedZeroGrad
 
 /-!
 # Unconditional Constant-Exit Doubly Singular D2 Exclusion
@@ -15,6 +17,8 @@ to unconditionally exclude every `GoodRule R` over a characteristic-zero field w
 `y₀`, nonzero lower level pivot (`HasLowerPivotNonzero R`), and doubly singular upper pivot
 (`HasDoublySingularUpperPivot R y₀`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedComplete
 

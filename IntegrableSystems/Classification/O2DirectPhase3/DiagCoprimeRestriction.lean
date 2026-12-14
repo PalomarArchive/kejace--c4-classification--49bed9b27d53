@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
 
 /-!
 # Coprime polynomial pairs with a saturated degree bound
@@ -12,6 +14,8 @@ The homogeneous relation `n*A + d*B = 0` for a coprime pair `(n,d)` forces
 the multiplier is a scalar. This is the polynomial-division part of the
 diagonal-root restriction calculation, with no cube-consistency assumption.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagCoprimeRestriction
 

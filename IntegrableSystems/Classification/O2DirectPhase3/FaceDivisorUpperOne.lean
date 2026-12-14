@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSuccessor
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorSuccessor
 
 /-!
 # The first upper cube after main-face support reduction
@@ -13,6 +15,8 @@ moves x12 through the active x coordinate of the actual divisor. This
 formalizes the chart in private-graph Lemma 5(b), without assuming a
 rational parametrization of that divisor.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

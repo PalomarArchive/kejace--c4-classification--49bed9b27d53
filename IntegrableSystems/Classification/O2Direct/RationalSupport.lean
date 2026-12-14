@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2Direct.FracPDeriv
+module
+
+public import IntegrableSystems.Classification.O2Direct.FracPDeriv
 
 /-!
 # Renaming and variable support of rational functions
@@ -13,6 +15,8 @@ corresponding partial derivatives, and omit all other coordinates. In
 characteristic zero, vanishing derivatives recover the smaller rational
 function field. No consistency or classification conclusion is asserted here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct.RationalSupport
 

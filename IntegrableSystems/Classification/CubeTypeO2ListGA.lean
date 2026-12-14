@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2MainConditional
-import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
-import IntegrableSystems.Classification.PlusClass
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2MainConditional
+public import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
+public import IntegrableSystems.Classification.PlusClass
 
 /-!
 # Sufficiency for the expected O2 list: products, pole-rich closure, and a limit
@@ -21,6 +23,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §10.
 Not claimed: pole-richness of the other base families, the level twists `sBKP^γ` as polynomials
 (Lemma 11 of the jet tower), O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListGA
 

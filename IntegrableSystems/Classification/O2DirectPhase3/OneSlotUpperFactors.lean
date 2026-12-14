@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSeparatedProducts
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSeparatedProducts
 
 /-!
 # Raw and solved factors on the actual upper cubes
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSeparatedProducts
 The factorizations and nonvanishing needed for the composed-ratio
 conditions (Y), reviewed dossier §10.3.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotUpperFactors
 

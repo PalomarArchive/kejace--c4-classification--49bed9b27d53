@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderP45
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderP45
 
 /-!
 # Lemma 12.1, Theorem 106.1, Theorem 3.1, Corollary 4.1, and Lemma 9.1 for Nonconstant-Exit D2
@@ -7,6 +9,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderP45
 Built on `CubeTypeO2ResidualD2FirstOrderP45.lean` (rational partial derivatives, universal GA cross
 identity, `Symmetry.gen 2` transport, Wronskian nonvanishing, and Theorems 105.1–105.2).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 800000

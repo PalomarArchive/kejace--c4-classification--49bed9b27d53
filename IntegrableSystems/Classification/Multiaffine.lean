@@ -1,12 +1,14 @@
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Geometry.SingleSite
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Geometry.SingleSite
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # The full finite-site multiaffine ansatz and its local completion domain
@@ -21,6 +23,8 @@ It proves no bounded classification, multidimensional consistency, or impossibil
 result. In particular the coefficient count does not identify coefficients under
 symmetry, normalization, or changes of field variable.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Multiaffine
 

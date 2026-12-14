@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComplete
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagNonAff
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagType
-import IntegrableSystems.Classification.O2DirectPhase3.Phase3BranchBParts
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComplete
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagNonAff
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBDiagType
+public import IntegrableSystems.Classification.O2DirectPhase3.Phase3BranchBParts
 
 /-!
 # Independent O2 Path A modulo its two remaining obligations
@@ -16,6 +18,8 @@ are also checked. The remaining inputs are the face-type factor step and
 full diagonal-root closure. The theorems here retain those inputs explicitly;
 they do not prove the unconditional independent classification.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

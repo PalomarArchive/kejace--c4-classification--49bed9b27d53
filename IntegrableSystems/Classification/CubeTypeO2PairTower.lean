@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2PairTable
-import IntegrableSystems.Classification.CubeTypeO2Thm12Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2PairTable
+public import IntegrableSystems.Classification.CubeTypeO2Thm12Pair
 
 /-!
 # The level-datum pair tower vanishes (O2F-09)
@@ -23,6 +25,8 @@ jet tower `docs/conjectures/o2-jet-tower.md` §8.2 (Proposition 8.1), §13.1.
 
 Not claimed: Theorem 8.2, 9, 10, 12.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2PairTower
 

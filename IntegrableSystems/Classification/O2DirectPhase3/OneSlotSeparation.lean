@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCocycle
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCocycle
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRational
 
 /-!
 # Common rational factor of the affine one-slot coefficients
@@ -12,6 +14,8 @@ This module connects the actual cube coefficient identities to the abstract
 multiplicative cocycle theorem. It develops the first-order separation step
 of the reviewed dossier §10.8.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotSeparation
 

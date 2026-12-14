@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2CACMobius
-import IntegrableSystems.Classification.CubeTypeN2CACBaseSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACMobius
+public import IntegrableSystems.Classification.CubeTypeN2CACBaseSlope
 
 /-!
 # Composition of common Möbius pullbacks, translated base slopes, a reciprocal obstruction
@@ -23,6 +25,8 @@ Scope: transport infrastructure and one stratum corollary (slopes `κ (X₀ - r)
 terminal obstruction; the reduction of other strata to these is not proved. Not a CAC, N2 or O2
 classification, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

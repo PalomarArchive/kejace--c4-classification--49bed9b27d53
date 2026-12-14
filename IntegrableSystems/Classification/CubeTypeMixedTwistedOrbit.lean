@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedEdgeQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedEdgeQuotient
 
 /-!
 # Declared classes as common orbits of parity-twisted sources
@@ -27,6 +29,8 @@ and edge modules. On the exceptional strata `tw g` varies with `g`.
 The converse (sufficiency) needs pole witnesses at the twisted sources; see
 `CubeTypeMixedTwistedPole`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedTwistedOrbit
 

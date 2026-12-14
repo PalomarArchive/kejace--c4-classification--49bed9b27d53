@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
 
 /-!
 # Finite root transfer for the fixed-graph normal form
@@ -14,6 +16,8 @@ All statements work over an arbitrary field extension. They are the elementary
 algebra used in Lemma 1 of the reviewed fixed-graph reflection round, draft 1;
 no diagonal-factor or face-type conclusion is asserted here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FixedGraphTransfer
 

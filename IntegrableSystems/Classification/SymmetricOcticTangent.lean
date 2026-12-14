@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.SymmetricOctic
-import IntegrableSystems.Classification.LinearCube
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import IntegrableSystems.Classification.SymmetricOctic
+public import IntegrableSystems.Classification.LinearCube
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # The tangent branch of Conjecture S8: generic agreement of the tangent model
@@ -27,6 +29,8 @@ Scope: generic agreement of the tangent model and of the tangent coefficient vec
 characteristic-`0` field (the tangent half of S8 sufficiency). Not the S8 iff, not the `(+++)`
 classification, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SymmetricOctic
 

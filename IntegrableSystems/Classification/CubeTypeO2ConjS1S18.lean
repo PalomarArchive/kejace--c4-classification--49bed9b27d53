@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
-import IntegrableSystems.Classification.CubeTypeO2ConjS1
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1
 
 /-!
 # S1.8 (Corollary 87.6): the named Props and the assembly (O2F-86)
@@ -22,6 +24,8 @@ pass of O2F-86). Jet tower `docs/conjectures/o2-jet-tower.md` §§59, 65, 86, 87
 
 Not claimed: any of the named Props (only `generic3_or` and `s1_8_of` are theorems).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

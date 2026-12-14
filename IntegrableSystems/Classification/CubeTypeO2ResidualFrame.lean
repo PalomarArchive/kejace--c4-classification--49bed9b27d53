@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualFactors
-import IntegrableSystems.Classification.CubeTypeO2CommonMob
-import IntegrableSystems.Classification.CubeTypeO2RootCalc
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualFactors
+public import IntegrableSystems.Classification.CubeTypeO2CommonMob
+public import IntegrableSystems.Classification.CubeTypeO2RootCalc
 
 /-!
 # Normal frame and singular upper-pivot divisibility for O2 `(R-ds)` (Lemma 90.2, Prop 94.2)
@@ -39,6 +41,8 @@ This module closes the two explicit prerequisites left open in `CubeTypeO2Residu
 
 Not claimed: `(R-reg)`, `(R-ds)`, `conjS`, or Case Σ.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

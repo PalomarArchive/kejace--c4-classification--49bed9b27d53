@@ -1,6 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeSymmetry
-import IntegrableSystems.Classification.CubeTypeCertificates
-import IntegrableSystems.Classification.PlusClass
+module
+
+public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import IntegrableSystems.Classification.PlusClass
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # The sign class `(−++)`: constant data, the Möbius normal forms, first exclusions
@@ -30,6 +33,8 @@ Scope: sufficiency results for explicit members and a reduction lemma. The neces
 of Tsarev–Wolf Theorem 2 for `(−++)` is open. Everything concerns 4D agreement of a 3D cube
 equation; nothing here is a statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

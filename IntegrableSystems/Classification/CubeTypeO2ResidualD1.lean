@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Model
-import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
-import IntegrableSystems.Classification.CubeTypeO2RootCalc
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Model
+public import IntegrableSystems.Classification.CubeTypeO2ResidualDivisor
+public import IntegrableSystems.Classification.CubeTypeO2RootCalc
 
 /-!
 # Nonzero-coupling exclusion for the alternating D1 family (Theorem 40.1, `N ≠ 0`)
@@ -28,6 +30,8 @@ branch exclusion** with no unproved hypotheses:
 Not claimed: the zero-coupling (`N₀₁ = N₁₀ = 0`) branch of Theorem 40.1, upstream reduction to
 (40.1), or final `(R-ds)`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

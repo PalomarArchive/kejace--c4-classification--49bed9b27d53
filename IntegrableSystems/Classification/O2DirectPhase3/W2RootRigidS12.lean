@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidSlice
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidSlice
 
 /-!
 # Phase 3 (`W2RootRigidS12`): the slice `S₁₂ = {x₁ = x₂}` and lemma G1
@@ -13,6 +15,8 @@ any nonzero parallel pair `(n, d)` (`s12_cross`).
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

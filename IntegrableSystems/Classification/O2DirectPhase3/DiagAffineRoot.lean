@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
-import IntegrableSystems.Classification.O2DirectPhase3.DiagConstantRoot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootNormalize
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagConstantRoot
 
 /-!
 # Diagonal root pairs of degree at most one
@@ -12,6 +14,8 @@ Affine polynomial pairs include both constant projective roots and invertible
 Möbius roots. The two checked cases give closure without a genericity condition
 on the pair coefficients. The full degree-two problem remains separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagAffineRoot
 

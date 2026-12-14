@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
 
 /-!
 # S1.6: the singular sub-branches of Propositions 63.2, 63.3 (named Props; lane L58 / L59)
@@ -17,6 +19,8 @@ equations of the singular face (`esc_of_not_regular`, module `CubeTypeO2ConjS1S1
 
 Not claimed: the Props.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

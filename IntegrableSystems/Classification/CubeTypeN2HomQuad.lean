@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeU0R2
-import IntegrableSystems.Classification.CubeTypeN2SquareCover
-import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
-import IntegrableSystems.Classification.CubeTypeN2CACMonomial
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
-import IntegrableSystems.Classification.CubeTypeU0Top
-import IntegrableSystems.Classification.CubeTypeTauBKP
-import IntegrableSystems.Classification.CubeTypeSymmetry
-import IntegrableSystems.BHCC.MultiaffineFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import IntegrableSystems.Classification.CubeTypeN2SquareCover
+public import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
+public import IntegrableSystems.Classification.CubeTypeN2CACMonomial
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+public import IntegrableSystems.Classification.CubeTypeU0Top
+public import IntegrableSystems.Classification.CubeTypeTauBKP
+public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.BHCC.MultiaffineFactor
 
 /-!
 # The homogeneous quadratic rung: irreducible GA forms of degree two
@@ -36,6 +38,8 @@ infinite for sufficiency. Nothing here is a statement about reducible homogeneou
 a classification modulo the declared relation (O2-E), a higher rung of the N2 product programme,
 N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

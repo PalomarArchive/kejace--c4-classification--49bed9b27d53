@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeU0R2
-import IntegrableSystems.Classification.PlusClass
-import IntegrableSystems.Classification.MiwaCube
-import IntegrableSystems.Classification.LinearCube
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeU0ConstSlope
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
-import IntegrableSystems.Classification.CubeTypeU0SpanIff
-import IntegrableSystems.Classification.CubeTypeU0TopAffine
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import IntegrableSystems.Classification.PlusClass
+public import IntegrableSystems.Classification.MiwaCube
+public import IntegrableSystems.Classification.LinearCube
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeU0ConstSlope
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+public import IntegrableSystems.Classification.CubeTypeU0SpanIff
+public import IntegrableSystems.Classification.CubeTypeU0TopAffine
 
 /-!
 # Top dependence of the degree-two `U₀` branches
@@ -34,6 +36,8 @@ Scope: statements about normal-form representatives, the fixed face order and `t
 here is an O2-E separation, a classification of `U₀` in higher degree, an N2/O2 result, or a BHCC
 result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

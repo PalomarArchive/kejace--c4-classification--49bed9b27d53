@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
-import IntegrableSystems.Classification.CubeTypeReversalTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
 
 /-!
 # Unconditional Mixed-Row Exclusion (`docs/conjectures/o2-rds-astra.md` §16, Theorem 16.3)
@@ -23,6 +25,8 @@ hypotheses or CAS certificates):
    generically agreeing rule `R` has a regular lower level datum with lower gradient
    `G = ![a, -a, 0, u, 0, v]` (`a u v ≠ 0`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

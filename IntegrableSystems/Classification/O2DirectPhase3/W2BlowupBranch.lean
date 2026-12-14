@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranchAlg
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranchAlg
 
 /-!
 # Phase 3 (`W2BlowupBranch`): root rigidity ⇒ Case J or parity rank ≤ 2 (Theorem B)
@@ -21,6 +23,8 @@ The remaining input, `W2RootRigidity K` (Theorem A, 4-cube slices), is NOT prove
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

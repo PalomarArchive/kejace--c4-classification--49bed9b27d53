@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairStep1
-import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairStep1
+public import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
 
 /-!
 # O2 Direct Proof Phase 2 — Antipodal-Pair Rank ≤ 2 Master Classification (`AntipodalPair`)
@@ -30,6 +32,8 @@ vertex pairs `(0,7), (1,6), (2,5), (3,4)`):
 
 Zero jet-tower imports, zero Singular certificates, pure-kernel Lean 4.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

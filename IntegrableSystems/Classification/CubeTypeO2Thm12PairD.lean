@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S1
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S3
-import IntegrableSystems.Classification.CubeTypeO2Thm5CaseD
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S1
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S3
+public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseD
 
 /-!
 # Theorem 10 (d): the sign class `(1, −1)` for pairs (ticket O2F-22)
@@ -30,6 +32,8 @@ the last two after the `G₅` with `s = (0,0,0,−μ,−μ)`.  A candidate satis
 
 Not claimed: any stage fact beyond the stage modules.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairD
 

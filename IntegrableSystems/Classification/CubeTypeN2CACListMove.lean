@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2CACCover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACCover
 
 /-!
 # Moves inside the CAC normal-form list under common Möbius maps
@@ -16,6 +18,8 @@ Blueprint chapter `Classification_CubeTypeN2SquareDecl`, section `sec:sqd_moves`
 Scope: statements about the CAC normal-form list under common Möbius maps only. No
 classification modulo the declared relation, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

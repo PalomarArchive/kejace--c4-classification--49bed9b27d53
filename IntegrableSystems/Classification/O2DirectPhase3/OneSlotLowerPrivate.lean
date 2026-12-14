@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticCancellation
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticCancellation
 
 /-!
 # Private projective preimages on actual lower cubes
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticCancellat
 Transfer of reviewed Lemma 10.3 from an irreducible affine pencil to the
 actual lower-face coordinate embeddings, preserving every root condition.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotLowerPrivate
 

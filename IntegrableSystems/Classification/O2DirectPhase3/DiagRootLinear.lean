@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.LinearAlgebra.Dimension.Free
-import Mathlib.LinearAlgebra.Dimension.Finite
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootAlgebra
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.LinearAlgebra.Dimension.Free
+public import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!
 # Linear reconstruction for diagonal-root coefficient spaces
@@ -14,6 +16,8 @@ The results here are standard linear algebra interfaces. A proof that the
 actual diagonal-root space has the required injective coordinate map is a
 separate obligation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagRootLinear
 

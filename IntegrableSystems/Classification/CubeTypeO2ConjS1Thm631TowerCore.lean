@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerAlg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerAlg
 
 /-!
 # The tower step of Theorem 63.1: the power-series computation on the data family `G`
@@ -14,6 +16,8 @@ Their `ε⁴` coefficients are `μ²·eD′·(P_i Ω_i D_j − P_j Ω_j D_i)` (`
   first-order slopes, from the explicit first-order data of `R` at the lower and upper level
   points.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

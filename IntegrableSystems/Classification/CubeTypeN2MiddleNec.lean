@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Middle
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Middle
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
 
 /-!
 # N2 middle square: the flattening identities (necessity, Steps 1–2)
@@ -24,6 +26,8 @@ Blueprint chapter `Classification_CubeTypeN2MiddleNec`.
 Scope: necessary identities only (and their verification on the seeds). Sufficiency of the
 identities is not proved, and the middle stratum is not classified; N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

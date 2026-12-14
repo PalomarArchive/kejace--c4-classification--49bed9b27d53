@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorFixedRoots
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorFixedRoots
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
 
 /-!
 # The fixed-graph twisted reflection
@@ -19,6 +21,8 @@ This formalizes Lemma 3 of the independently reviewed fixed-graph reflection
 round, draft 1. The wrapper retains its finite-chart hypotheses through
 `fixed_face_identity_of_factor`; no arbitrary specialized pivot is cancelled.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FixedGraphReflection
 

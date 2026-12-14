@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
-import IntegrableSystems.Classification.CubeTypeJetCertificate
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
+public import IntegrableSystems.Classification.CubeTypeJetCertificate
 
 /-!
 # Point jets: the dilation jet tower at integer points, as kernel-computable data
@@ -21,6 +23,8 @@ syntactically (they enter above `ε^N`), so a family may list every monomial at 
 These generators feed the chain certificates of `CubeTypeJetCertificate` (`Step`, `chainOk`).
 Scope: infrastructure; no exclusion or classification is proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5PointJet
 

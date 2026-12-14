@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin562
 
 /-!
 # S1.6, case (L): regular upper cubes of a pair of linear rules (second half of Lemma 56.2;
@@ -21,6 +23,8 @@ is the vector of values of the upper face (the lower values `η = linVal e₀ c 
     `L₃ = L₄ = 0`, `L₁ = L₆c₄` (`s = 4`), is impossible (`s = 5`), gives `L₁ = L₆ = 0`, `L₃ = L₄c₆`
     (`s = 6`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedTrivarVertexQuotient
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedTrivarVertexQuotient
 
 /-!
 # Arbitrary declared targets of trivariate odd vertex content
@@ -8,6 +10,8 @@ For a nonzero multiaffine content `A` supported on slots `1,2,3`, the entire ori
 reflection, with nonzero top numerator coefficient. The admission proof keeps the original
 nineteen-pole witness. This is one mixed-content sector, not an exhaustion of O2.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.OddSupportMixedTargets
 

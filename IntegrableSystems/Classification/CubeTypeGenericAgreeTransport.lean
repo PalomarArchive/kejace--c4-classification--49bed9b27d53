@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusPatterns
-import Mathlib.Algebra.MvPolynomial.Monad
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusPatterns
+public import Mathlib.Algebra.MvPolynomial.Monad
 
 /-!
 # Transport of generic agreement along Möbius maps and value twists
@@ -27,6 +29,8 @@ Möbius transport is false (`Q f = f₇` under inversion has no regular datum). 
 exclusion concerns the checkerboard character on an unrestricted multi-affine `Q`; other
 characters are not treated. This is not an O2 classification and not a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

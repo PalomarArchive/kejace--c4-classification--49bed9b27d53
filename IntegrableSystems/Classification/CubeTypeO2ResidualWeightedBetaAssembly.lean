@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaPair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaPair
 
 /-!
 # Unconditional constant-exit reduction to zero lower gradient (beta branch assembly)
@@ -20,6 +22,8 @@ level pivot (`HasLowerPivotNonzero R`), and doubly singular upper pivot
 This reduces the entire constant-exit doubly singular beta branch directly to primary's
 `O2ResidualWeightedZeroGrad.false_of_goodRule_constantExit_zeroGrad`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaAssembly
 

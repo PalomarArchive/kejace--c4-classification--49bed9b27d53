@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
 
 /-!
 # `ConjS2` from the two S2 cases
@@ -10,6 +12,8 @@ By Theorem 13 (2) a rule of order two is `w2Poly F`; with `f := -F 0 0`, `S₁ :
 
 Not claimed: `S2CaseJ`, `S2CaseSigma` themselves.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

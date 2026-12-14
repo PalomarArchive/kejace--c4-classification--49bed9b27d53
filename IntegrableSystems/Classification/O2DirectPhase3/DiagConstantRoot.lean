@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagGraphKernel
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSpace
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotProjectiveFibres
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagGraphKernel
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSpace
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotProjectiveFibres
 
 /-!
 # Constant projective roots on diagonal surfaces
@@ -14,6 +16,8 @@ polynomial. Graph divisibility and the two-edge degree obstruction control
 its kernel. These statements include the root at infinity and unreduced
 polynomial representatives of a root.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagConstantRoot
 

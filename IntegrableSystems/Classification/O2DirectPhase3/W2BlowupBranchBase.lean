@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2Blowup
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2Blowup
 
 /-!
 # Phase 3 (`W2BlowupBranchBase`): root rigidity of `W₂` and the algebra of one diagonal root
@@ -26,6 +28,8 @@ with `(N₁, D₁) = (w2A1 P, w2B1 P)`, `(N₂, D₂) = (w2A2 P, w2B2 P)`, `(N�
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

@@ -2,10 +2,14 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBounds
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationBounds
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 
 /-! # Bounded base-field quotients by specialization -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2RecipWitness
-import IntegrableSystems.Classification.CubeTypeN2RecipIrred
-import IntegrableSystems.Classification.CubeTypeN2HomRedIff
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2RecipWitness
+public import IntegrableSystems.Classification.CubeTypeN2RecipIrred
+public import IntegrableSystems.Classification.CubeTypeN2HomRedIff
 
 /-!
 # Reciprocity of the homogeneous rungs and the rungs `m = 6, 7`
@@ -26,6 +28,8 @@ irreducible full-support strata (`U₀`) stay open. These are statements about h
 not a classification of general `Q`, not modulo the declared relation, not about the `U₀` strata,
 not N2/O2-complete, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

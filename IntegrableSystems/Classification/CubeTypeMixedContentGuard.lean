@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedEdgeGuard
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedEdgeGuard
 
 /-!
 # O2M-C with explicit guards on the squares and the vertex
@@ -17,6 +19,8 @@ principal support `U_u`, `u ≠ 0`, in the normal form of its stratum, and the k
 
 Not claimed: the declared quotient, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedContentGuard
 

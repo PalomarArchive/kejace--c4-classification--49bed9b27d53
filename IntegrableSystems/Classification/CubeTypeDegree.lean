@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeTop
+module
+
+public import IntegrableSystems.Classification.CubeTypeTop
 
 /-!
 # The top vertex of a cube-type equation has degree at most two in a weight-one value
@@ -14,6 +16,8 @@ The bound is sharp: for `∏ odd - ∏ even` the common top has denominator of e
 degree two in each `xᵢ` (computer-algebra evidence in `scripts/cas/cube3/degrees.py`).
 So no tetrahedron-type independence follows from the degree count alone.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

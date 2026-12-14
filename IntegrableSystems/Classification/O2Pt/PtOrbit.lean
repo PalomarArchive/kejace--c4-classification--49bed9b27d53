@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeU0PtMerge
-import IntegrableSystems.Classification.CubeTypeO2SepFamilies
-import IntegrableSystems.Classification.CubeTypeO2SepAssembly
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0PtMerge
+public import IntegrableSystems.Classification.CubeTypeO2SepFamilies
+public import IntegrableSystems.Classification.CubeTypeO2SepAssembly
 
 /-!
 # O2-pt Core Orbit Infrastructure and the `LatticeClosed` Barrier
@@ -28,6 +30,8 @@ affine lattice point transformations `LatticeStep`):
   entire `U0PtEquiv` class reduces purely to checking `cubePull R (v ↦ m^{|v|}) ∈ ComOrbit 𝓡`
   for `m` in the common Möbius stabilizer of `R ∈ 𝓡`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Pt
 

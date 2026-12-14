@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFLam
 
 /-!
 # S1.8: the zero patterns of `λ_a` and `μ_{a′}` at the generic point (O2F-83j)
@@ -18,6 +20,8 @@ simultaneously zero or nonzero at the generic point:
 * **`patGenericConst`**, **`patGenericMob`**, **`patGenericMob2`**: `PatGenericConst`,
   `PatGenericMob`, `PatGenericMob2` (`CubeTypeO2ConjS1S18Rule`), characteristic zero.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

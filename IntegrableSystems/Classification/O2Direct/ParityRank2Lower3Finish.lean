@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot2
-import IntegrableSystems.Classification.O2Direct.ParityRank2Sep
-import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
-import IntegrableSystems.Classification.CubeTypeConjEBlowup
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot2
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Sep
+public import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
+public import IntegrableSystems.Classification.CubeTypeConjEBlowup
 
 /-!
 # O2-PAR2 Case 0 (`r₁ = 3`) Finish: Prop 6.3, Universal Slot-0 Pole Lemma, Thm 6.4
@@ -24,6 +26,8 @@ multi-affine generically agreeing parity-rank-2 rules `P` with `d.IsLowerRank3`:
    `P.totalDegree ≤ 1` (`irrClass_of_totalDegree_le_one`) and `(A3, B3)` to complementary
    binomials (`irrClass_of_complementary_binomial`), proving `irrClass_of_isLowerRank3`!
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

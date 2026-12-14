@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part1
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part1
 
 /-!
 # Additive obstructions and linear classification
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1Part1
 Part 2 of `ParityRank2Pivot1`. Helpers live in `ParityRank2Pivot1Proof`; the original public theorem
 retains its namespace and signature.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

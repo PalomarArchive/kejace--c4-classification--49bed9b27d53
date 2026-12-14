@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
-import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
-import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3
 
 /-!
 # O2-PAR2 Case 1 Base (`s₀ = 1` ⇒ Separated Rational Pencils)
@@ -29,6 +31,8 @@ Direct, purely algebraic proof of Steps 1–3 of Case 1 (`IsPivotRank1 d` with `
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

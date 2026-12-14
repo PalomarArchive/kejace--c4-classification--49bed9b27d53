@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairQ
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairQ
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Step 3 — `EqualSpan02`, `EqualSpan01`, and `Q` Reduction
@@ -27,6 +29,8 @@ this file proves:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

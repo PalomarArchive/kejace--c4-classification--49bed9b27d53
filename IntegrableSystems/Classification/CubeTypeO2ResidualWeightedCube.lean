@@ -1,7 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
-import IntegrableSystems.Classification.CubeTypeO2ResidualJacobianRational
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedDivisor
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantReduced
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+public import IntegrableSystems.Classification.CubeTypeO2ResidualJacobianRational
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedDivisor
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantReduced
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Actual formal upper inputs and conditional rule-level exclusion (§38.2)
@@ -38,6 +41,8 @@ jet data over a field extension `L` (`[Field L] [CharZero L] [Algebra K L]`) to 
    and `ReducedShape` / `FlatnessCubicsZero ∧ ¬ ExcludedShape` hypotheses. No preservation of
    irreducibility over `L` is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedCube
 

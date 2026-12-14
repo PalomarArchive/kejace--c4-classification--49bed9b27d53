@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollCornerDet
-import IntegrableSystems.Classification.BollLemma36
+module
+
+public import IntegrableSystems.Classification.BollCornerDet
+public import IntegrableSystems.Classification.BollLemma36
 
 /-!
 # S3.N2-CAC (ii), Boll Lemma 3.6 even half: transport of the reversed odd witness
@@ -18,6 +20,8 @@ Blueprint chapter `Classification_BollEvenWitness`.
 Scope: density-conditional. No existence of a nondegenerate consistent `q` is claimed; this is not
 an N2, O2 or CAC classification result, and BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

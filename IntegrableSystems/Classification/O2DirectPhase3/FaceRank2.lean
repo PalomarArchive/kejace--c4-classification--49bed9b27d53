@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_12
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_13
-import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_12
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2_13
+public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
 
 /-!
 # O2 Direct-Proof Phase 3 — Unified `FaceRankLE2 P → O2TriRankLE2 P`
@@ -21,6 +23,8 @@ theorem o2TriRankLE2_of_faceRankLE2
     O2TriRankLE2 P
 ```
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

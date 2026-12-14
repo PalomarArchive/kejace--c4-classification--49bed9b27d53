@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
-import IntegrableSystems.Classification.CubeTypeO2Residual
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+public import IntegrableSystems.Classification.CubeTypeO2Residual
 
 /-!
 # S1 (`ConjS1`): basic lemmas (O2F-61, O2F-62, O2F-64, O2F-72)
@@ -15,6 +17,8 @@ import IntegrableSystems.Classification.CubeTypeO2Residual
 
 Not claimed: `ConjS1`, any of the named Props of `CubeTypeO2ConjS1`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

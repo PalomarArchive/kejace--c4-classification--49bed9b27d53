@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchB
-import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchB
+public import IntegrableSystems.Classification.O2DirectPhase2.QuadOrbit
 
 /-!
 # O2 Direct-Proof Phase 3 — `BranchBSplit`: Branch B split into five exact named Props
@@ -54,6 +56,8 @@ surfaces are stated pointwise, so the assembly carries `[Infinite K]`.
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

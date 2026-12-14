@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedCubContent
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedCubContent
 
 /-!
 # The declared quotient of arbitrary content times a cubic face form
@@ -24,6 +26,8 @@ sign-homogeneous, the same condition for the twisted coefficients `cubSgn r`, i.
 `-r₀ + r₁ + r₂ - r₃ = 0`. On that stratum the face form is invariant under the translations
 `X ↦ X / (c X + 1)` and further sign-homogeneous data exist; it is not treated here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedCubQuotient
 

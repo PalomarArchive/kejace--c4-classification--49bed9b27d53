@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairGauge
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairComb
-import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRig
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairGauge
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairComb
+public import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRig
 
 /-!
 # Theorem 10: level Möbius maps on pairs, and pair rigidity from kernel certificates (T12.3, T12.4)
@@ -18,6 +20,8 @@ Notes `docs/conjectures/o2-thm12-lean.md`; jet tower `docs/conjectures/o2-jet-to
 
 Not claimed: any kernel computation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairRig
 

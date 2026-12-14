@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAffineDescent
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAnnihilator
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAffineDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAnnihilator
 
 /-!
 # Complete main-branch private-pair and face-degree package
@@ -13,6 +15,8 @@ and gives a nonzero annihilator divisible by the original face factor.
 The factor is multi-affine and linear in its active upper-face slot.
 This is not the face-type classification or either excluded branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2CACDiag
-import IntegrableSystems.BHCC.MultiaffineFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACDiag
+public import IntegrableSystems.BHCC.MultiaffineFactor
 
 /-!
 # S3.N2-CAC: the tetrahedron property of the affine and bilinear examples
@@ -24,6 +26,8 @@ Write `S_{αβδ} = BollSystem.single (affQuad α β (-(α * β)) δ)` (consiste
 Scope: decides the tetrahedron predicate for these two explicit families only. Not a CAC
 classification; N2-CAC (ii), N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

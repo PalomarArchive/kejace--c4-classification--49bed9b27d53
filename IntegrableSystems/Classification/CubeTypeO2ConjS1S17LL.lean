@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LU
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LU
 
 /-!
 # S1.7, case (L) (Theorem 64.5 (L)): named steps and the assembly (O2F-82, lane L34)
@@ -28,6 +30,8 @@ paper splits on the level-two part `c_s` of `c`:
 
 Not claimed: the named steps.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagAffineRoot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagAffineRoot
 
 /-!
 # Reduction to the quadratic diagonal-root case
@@ -13,6 +15,8 @@ coprime pairs with at least one quadratic member. This file states that last
 case as an explicit hypothesis. The downstream theorem `DiagRootClosure.nonconstantQuadratic`
 now discharges it; this reduction file retains its independent interface.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagQuadraticReduction
 

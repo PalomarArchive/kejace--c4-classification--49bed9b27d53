@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
-import IntegrableSystems.Classification.MiwaCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
+public import IntegrableSystems.Classification.MiwaCube
 
 /-!
 # The base-slope branch of the full-support stratum `U₀`
@@ -26,6 +28,8 @@ only the base vertex.
 Scope: one slope-support branch of `U₀`. Nothing here classifies `U₀`, N2 or O2, and nothing here
 is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

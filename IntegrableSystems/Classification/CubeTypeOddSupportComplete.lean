@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexTargets
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexTargets
 
 /-!
 # The complete odd-support stratum
@@ -10,6 +12,8 @@ coordinates forces `B/A` to be constant. Every such polynomial is a common trans
 trivariate vertex product, so its arbitrary declared targets are those of
 `OddSupportMixedTargets.u0DeclEquiv_trivar_target_iff`. Any infinite field is allowed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.OddSupportComplete
 

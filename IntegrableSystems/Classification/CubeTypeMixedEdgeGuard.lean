@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedSquareGuard
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedSquareGuard
 
 /-!
 # The explicit content guard of Möbius edge kernels, any degree
@@ -18,6 +20,8 @@ substitution with denominators cleared.
 
 Not claimed: the ideal form of the guard in Lean, the declared quotient, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedEdgeGuard
 

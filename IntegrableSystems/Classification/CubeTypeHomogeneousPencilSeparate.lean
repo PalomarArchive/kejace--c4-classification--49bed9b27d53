@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousCubicSeparate
-import IntegrableSystems.Classification.CubeTypeHomogeneousQuadMobClasses
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousCubicSeparate
+public import IntegrableSystems.Classification.CubeTypeHomogeneousQuadMobClasses
 
 /-!
 # Slot pencils separate the face-cubic, face-pairing and affine classes
@@ -20,6 +22,8 @@ one family modulo the declared relation, treats the full-support cubic, quartic 
 or proves O2 or BHCC. No invariance of degree, irreducibility or generic agreement under arbitrary
 Möbius maps is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

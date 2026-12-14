@@ -1,8 +1,10 @@
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Push
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Push
+public import Mathlib.Tactic.Ring
 
 /-!
 # Rank-two Plücker relations
@@ -11,6 +13,8 @@ The four-index relations underlying dKP and the general heavenly hierarchy.
 This file separates polynomial relations, decomposability, and a nonzero pivot.
 It makes no differential compatibility or discrete cube-completion claim.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Plucker
 

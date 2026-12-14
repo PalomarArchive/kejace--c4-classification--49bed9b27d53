@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMN
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM3
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMA
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMN
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstM3
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstMA
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC
 
 /-!
 # S1.8, first pair, Möbius exit (O2F-86b): assembly over the lower zero patterns
@@ -20,6 +22,8 @@ pattern: impossible when `λ₁λ₂(λ₁ + λ₂) ≠ 0`; `κ = 0` when `λ₁
   `FirstPairMob26`, `FirstPairMob36` (level-two zero `{6}` with level-one zero `∅`, `{2}`, `{3}`),
   open here; the other 14 patterns are proved.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

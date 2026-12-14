@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeU0RawFace
-import IntegrableSystems.Classification.CubeTypeU0RawShape
-import IntegrableSystems.Classification.CubeTypeU0SpanIff
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0RawFace
+public import IntegrableSystems.Classification.CubeTypeU0RawShape
+public import IntegrableSystems.Classification.CubeTypeU0SpanIff
 
 /-!
 # Slope reduction, raw case III: assembly and the raw-slope iff
@@ -19,6 +21,8 @@ A *raw slope* is `slopePoly R = C s₀ * X 0 + C s₁ * X 1 + C s₂ * X 2 + C s
 Scope: the raw supports of R2 only (`s₄ = s₅ = s₆ = 0`). Nothing here classifies `U₀`, N2 or O2,
 and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # S1.8 (`Z_up = {1, …, 6}`): forms, upper Taylor data and the normal-form Props (O2F-83)
@@ -18,6 +20,8 @@ O2F-83 … O2F-86). Jet tower `docs/conjectures/o2-jet-tower.md` §§59, 65, 86,
 
 Not claimed: any of these propositions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

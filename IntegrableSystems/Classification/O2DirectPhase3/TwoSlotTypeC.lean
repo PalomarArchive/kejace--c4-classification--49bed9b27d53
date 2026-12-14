@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
 
 /-!
 # Phase 3 (`TwoSlotTypeC`): Closed-Form `ParityRankLE2` from 2-Slot Type-C Vanishing
@@ -29,6 +31,8 @@ becomes `P'(X₁, a, a, a) = 0`. Using `S₄`-invariance of `ParityRankLE2` on t
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

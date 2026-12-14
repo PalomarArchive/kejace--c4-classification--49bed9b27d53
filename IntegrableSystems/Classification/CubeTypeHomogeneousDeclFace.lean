@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclSlot
-import IntegrableSystems.Classification.CubeTypeU0DeclModuli
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclSlot
+public import IntegrableSystems.Classification.CubeTypeU0DeclModuli
 
 /-!
 # Face pairings and face cubics modulo the declared relation
@@ -31,6 +33,8 @@ Scope: face pairings and face cubics only; characteristic zero where stated. Not
 declared classes of the Miwa, edge and affine kinds beyond `CubeTypeU0DeclModuli`; the full-support
 cubic; degrees four and five; other kinds; O2; BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

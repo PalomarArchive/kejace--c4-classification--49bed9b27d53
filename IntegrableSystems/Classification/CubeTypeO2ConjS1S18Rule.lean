@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
-import IntegrableSystems.Classification.CubeTypeO2ConjS1FirstBridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupBridge
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1FirstBridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupBridge
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56Mob
 
 /-!
 # S1.8: the rule-level assemblies 86e, 86g, 86l (O2F-86)
@@ -25,6 +27,8 @@ the normal forms as hypotheses, so it becomes unconditional once those land.
 
 Not claimed: the pair-level Props, the normal forms and `PatGeneric*`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

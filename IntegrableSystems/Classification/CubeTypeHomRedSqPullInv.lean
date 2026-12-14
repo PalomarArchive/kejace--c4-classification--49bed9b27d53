@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqPull
-import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuadRes
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqPull
+public import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuadRes
 
 /-!
 # Face pairings with cubic content: inversion of the linear kind
@@ -18,6 +20,8 @@ Blueprint chapter `Classification_CubeTypeHomRedSqPullInv` (queue Q18, O2-E (b2)
 Scope: one kind of the reducible list (face pairing × cubic content on `U_i`). Not a
 classification of reducible forms, not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqPullInv
 

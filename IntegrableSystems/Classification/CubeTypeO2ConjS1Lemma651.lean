@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Exit
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Exit
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Basic
 
 /-!
 # S1.8: Lemma 59.1 (1), the exit does not depend on `a₀` (first step of O2F-83b)
@@ -18,6 +20,8 @@ Ticket `docs/formalization/o2-conjS-S18-tickets.md` §2 (83b, `Lemma65_1a`). Jet
 
 Not claimed: the rest of `Lemma65_1a` (`e` free of `a₂`, `ψ` Möbius or constant).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

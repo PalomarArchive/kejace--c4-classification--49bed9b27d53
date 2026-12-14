@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairBase
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
-import IntegrableSystems.Classification.CubeTypeCornerReversal
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.AntipodalPairBase
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
 
 /-!
 # Phase 2 (`O2-ANTI-PAIR`, Steps 1–3): Lie Symmetries & Common Möbius Normal Form
@@ -32,6 +34,8 @@ Pure-kernel, chart-free Lie-symmetry alignment for `AntipodalPairRankLE2`:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

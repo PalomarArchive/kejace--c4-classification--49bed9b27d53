@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction13
-import IntegrableSystems.Classification.CubeTypeO2ResidualFrame
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1Reduction13
+public import IntegrableSystems.Classification.CubeTypeO2ResidualFrame
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Upstream D1 reduction for O2 `(R-ds)` (`docs/conjectures/o2-rds-astra.md` §§19–21, 23–28.1)
@@ -39,6 +41,8 @@ algebra and global exclusion theorems in `CubeTypeO2ResidualD1Reduction13`:
 Not claimed: `D1NonbinaryExitExcluded`, `D1BinaryAffineToAlternatingJet`, `(D2)`, `(R-reg)`,
 `conjS`, or Case Σ.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

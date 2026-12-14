@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1
 
 /-!
 # Zero-coupling exclusion for the alternating D1 family (Theorem 40.1, `N = 0`)
@@ -27,6 +29,8 @@ it with `O2ResidualD1.d1_coupling_eq_zero` to exclude all `(M, N₀₁, N₁₀,
 Not claimed: upstream reduction from an arbitrary doubly-singular D1 rule to `(40.1)`, or final
 `(R-ds)`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

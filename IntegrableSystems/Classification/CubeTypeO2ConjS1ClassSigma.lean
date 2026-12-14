@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassAllPairs
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassAllPairs
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
 
 /-!
 # `σ₂` direction-reversal symmetry for `Thm55Excl` class representatives (`ClassSigma`)
@@ -16,6 +18,8 @@ lower cube (`c ↦ 3 - c`) and every upper cube (`i ↦ 3 - i`). Consequently:
 * `classRep_16x16_of_34x34`: derives `ClassRep ![0, 1, 1, -1] ![0, 1, 1, -1]` from
   `ClassRep ![1, -1, 0, 1] ![1, -1, 0, 1]`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

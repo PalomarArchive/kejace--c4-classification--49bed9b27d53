@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Tops
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Tops
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
 
 /-!
 # S1.8: the cross-ratio family, algebra for the exact tops (lane L25, O2F-86n, 86s)
@@ -17,6 +19,8 @@ The family of Proposition 86.11 (`docs/conjectures/o2-jet-tower.md` §86.6, §87
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

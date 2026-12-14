@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaSteps
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaSteps
 
 /-!
 # O2 Direct-Proof Phase 3 — `FaceLemmaE7`: the E2 step (Corollary 6′ of draft 1)
@@ -17,6 +19,8 @@ nonzero unless `hh` lies on a face or an E2 escape holds (`e2_of_dvd`).
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceLemmaAux
 

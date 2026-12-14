@@ -2,11 +2,13 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRelations
-import Mathlib.Algebra.Polynomial.Homogenize
-import Mathlib.FieldTheory.Minpoly.Field
-import Mathlib.RingTheory.Algebraic.Integral
-import Mathlib.RingTheory.Localization.Integral
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRelations
+public import Mathlib.Algebra.Polynomial.Homogenize
+public import Mathlib.FieldTheory.Minpoly.Field
+public import Mathlib.RingTheory.Algebraic.Integral
+public import Mathlib.RingTheory.Localization.Integral
 
 /-!
 # Descent of rational-function roots by specialization
@@ -15,6 +17,8 @@ Homogenization turns a rational-function root into a polynomial relation
 between its numerator and denominator. The finite coefficient specialization
 then preserves that relation and a nonzero denominator.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

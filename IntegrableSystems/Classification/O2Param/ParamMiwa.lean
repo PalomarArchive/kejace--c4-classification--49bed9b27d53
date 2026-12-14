@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Param.ParamDefs
-import IntegrableSystems.Classification.MiwaCube
+module
+
+public import IntegrableSystems.Classification.O2Param.ParamDefs
+public import IntegrableSystems.Classification.MiwaCube
 
 /-!
 # O2-P: Parameterized Miwa / Bilinear Classification on the 4-Cube
@@ -31,6 +33,8 @@ of 3-faces carry the same normalized antipodal-pair rule
   satisfying `ParamGenericAgree` everywhere and reducing on the diagonal `a = b = c` to
   `miwa 1 (4 a²) (-4 a²) (4 a²)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

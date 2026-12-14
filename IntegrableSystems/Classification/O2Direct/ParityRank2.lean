@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Finish
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case3
-import IntegrableSystems.Classification.O2Direct.ParityRank2Case2
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Lower3Finish
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case3
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Case2
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot1
 
 /-!
 # O2-PAR2: Direct Classification of Parity-Flattening Rank ≤ 2 GA Cube Rules
@@ -35,6 +37,8 @@ lies in `IrrClass P`.
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

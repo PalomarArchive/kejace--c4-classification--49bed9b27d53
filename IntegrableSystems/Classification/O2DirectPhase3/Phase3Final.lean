@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchB
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Sep
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchB
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2Orbit2Sep
 
 /-!
 # O2 Direct-Proof Phase 3 — final assembly with `e2Orbit2Sep` filled in
@@ -21,6 +23,8 @@ and the `IrrClass` corollaries. The unconditional `o2TriRankLE2_of_genericAgree`
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

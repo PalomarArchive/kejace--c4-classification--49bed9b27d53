@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
 
 /-!
 # Generic agreement restricted to a subvariety of the data
@@ -25,6 +27,8 @@ parametrisation of the hyperplane `{z_a = z_b}` (coordinate `a` replaced by `t_b
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticProportional
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareDescent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticProportional
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareDescent
 
 /-!
 # Propagating scalar factors across a multiplicative pair
@@ -12,6 +14,8 @@ Reviewed pair lemma §10.4: a nonzero pair discriminant makes the remaining
 univariate factors proportional. The proof uses the actual discriminant
 identity and a nonvanishing specialization of the other coordinates.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotRestProportional
 

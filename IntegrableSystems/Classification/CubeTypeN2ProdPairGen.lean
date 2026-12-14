@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2ProdPair
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2ProdPair
 
 /-!
 # A content of any degree times a face pairing
@@ -29,6 +31,8 @@ pairing or a cubic face form), the analogous criterion for a content times `face
 quartics (full support, `U₀` degree `4`), any statement modulo the declared relation,
 N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJacobianRank
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJ
-import Mathlib.LinearAlgebra.Matrix.ToLin
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJacobianRank
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJ
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Direct universal dominance and common-invariant rigidity for bilinear Hessians
@@ -46,6 +48,8 @@ boundary families, we exploit the exact block structure of `blockDiffMatrix (hes
 * `O2ResidualCovectorsDirect.dominant_and_rigid_of_chart1`: direct 10-line proof on the open
   locus `a * b * (a + b) * (a + c) ≠ 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualCovectorsDirect
 

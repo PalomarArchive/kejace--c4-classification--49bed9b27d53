@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
-import IntegrableSystems.Classification.CubeTypeN2SupportRules
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+public import IntegrableSystems.Classification.CubeTypeN2SupportRules
 
 /-!
 # S1.8: the direction reversal `σ = Symmetry.gen 2` (O2F-83k = O2F-86t)
@@ -16,6 +18,8 @@ levelMap`) and the exit `ψ`.
   data (`λ′_v = λ_{σ v}`, same `eN`, `eD`).
 * **`sigmaS18`**: `SigmaS18` holds.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

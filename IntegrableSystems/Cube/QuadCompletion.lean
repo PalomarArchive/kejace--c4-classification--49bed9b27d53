@@ -1,9 +1,11 @@
-import IntegrableSystems.Cube.Basic
-import IntegrableSystems.Cube.Quad
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Tauto
+module
+
+public import IntegrableSystems.Cube.Basic
+public import IntegrableSystems.Cube.Quad
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Tauto
 
 /-!
 # From quad path agreement to unique cube completion
@@ -12,6 +14,8 @@ The bridge retains a face relation and an explicit domain on which its final ver
 equivalent to the update rule. Thus a rational update can certify a polynomial equation
 without declaring totalized division at zero to be a solution.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Cube.Quad
 

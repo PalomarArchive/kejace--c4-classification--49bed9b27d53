@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComposedRatios
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
-import Mathlib.Algebra.MvPolynomial.Nilpotent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComposedRatios
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Private-coordinate factors of a separated composed ratio
@@ -13,6 +15,8 @@ The divisor step in the reviewed zero/pole argument, dossier Lemma 10.3.
 A prime factor depending on a private coordinate must come from its
 one-coordinate factor, unless it cancels against the denominator.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPrivateFactors
 

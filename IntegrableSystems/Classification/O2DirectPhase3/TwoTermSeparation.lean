@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermPaths
-import IntegrableSystems.Classification.O2DirectPhase3.TwoGraphDecomposition
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermPaths
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoGraphDecomposition
 
 /-!
 # Multiplicative separation of the two-term coefficients
@@ -19,6 +21,8 @@ agreeing two-term rule in characteristic zero outside `EscapeE2_23_26`.
 This checks Step 3 of the reviewed private-graph Theorem B. The split
 determinant calculation and final `EscapeE2_12_24` witness remain separate.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoTermSeparation
 

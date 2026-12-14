@@ -1,8 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Param
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Param
 
 /-!
 # Theorem 5 (a), degree 4: packed guarded chain steps
 -/
+
+@[expose] public section
 
 set_option maxRecDepth 100000
 

@@ -1,5 +1,7 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 
 /-!
 # A Jacobian criterion for polynomial relations
@@ -20,6 +22,8 @@ characteristic zero, a polynomial relation `f(φ₁, …, φₙ) = 0` among poly
 
 Scope: a general algebraic lemma, not a statement about cube rules.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

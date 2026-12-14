@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Normal
-import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Normal
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
 
 /-!
 # Theorem 5: the list members of the sign-character cases in `IrrClass`
@@ -20,6 +22,8 @@ For a sign character with first jet `L = ∑ c_v X_v` (`c_v = ±1`, `c_7 = 1`):
 The declared steps use the zero datum as pole witness (`O2Thm5Normal.u0DeclEquiv_cubePull_zero`).
 Not claimed: any case of Theorem 5 (see `CubeTypeO2Thm5CaseD`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Ident
 

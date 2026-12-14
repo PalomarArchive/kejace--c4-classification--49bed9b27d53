@@ -1,11 +1,13 @@
-import IntegrableSystems.Classification.CubeTypeMixedContentGuard
-import IntegrableSystems.Classification.CubeTypeU0PtEquiv
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeU0PtMerge
-import IntegrableSystems.Classification.CubeTypeU0R2
-import IntegrableSystems.Classification.CubeTypeHomQuarticBinomialPoly
-import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
-import IntegrableSystems.Classification.PlusClass
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedContentGuard
+public import IntegrableSystems.Classification.CubeTypeU0PtEquiv
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeU0PtMerge
+public import IntegrableSystems.Classification.CubeTypeU0R2
+public import IntegrableSystems.Classification.CubeTypeHomQuarticBinomialPoly
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
+public import IntegrableSystems.Classification.PlusClass
 
 /-!
 # The O2 main assembly, conditional on named inputs
@@ -35,6 +37,8 @@ Proved here: `n2FullObligation_of_inputs`, `genericAgree_iff_sectors`, `o2_main_
 `o2_main_pt_of_inputs`. Not claimed: any of the inputs, the reducible declared quotient (O2M-Q),
 O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2MainConditional
 

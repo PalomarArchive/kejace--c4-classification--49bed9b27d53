@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
 
 /-!
 # The normalized one-slot endgame
@@ -13,6 +15,8 @@ This module develops the last polynomial comparison in dossier §10.8, case
 The preceding reduction to that form is a separate obligation. The ordinary
 argument is reviewed in `o2-branchB-oneslot-20261129`, draft 0 and cross review.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotNormalized
 

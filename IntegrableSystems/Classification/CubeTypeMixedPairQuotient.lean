@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
-import IntegrableSystems.Classification.CubeTypeMixedPairContent
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
+public import IntegrableSystems.Classification.CubeTypeMixedPairContent
 
 /-!
 # The declared quotient of arbitrary content times a face pairing
@@ -18,6 +20,8 @@ the common orbit of `checkerPoly (A * H)`.
   two branches. At `l = ±1` there are further sign-homogeneous data (`ad + bc = 0`); that
   exceptional stratum is not treated here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedPairQuotient
 

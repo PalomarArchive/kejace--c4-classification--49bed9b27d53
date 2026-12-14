@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegSetup
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerPS
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegSetup
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerPS
 
 /-!
 # Formal pairs at a regular level datum (`CubeTypeO2ResidualRRegPair`)
@@ -24,6 +26,8 @@ its formal solved series is `solvedPS P = -(dilate7 B) * (dilate7 A)⁻¹`.
 * `false_of_solvedPS_missing_var` (Lemma 90.3 (4)): if some `v : Fin 7` does not occur in any
   coefficient of `solvedPS (trAt x₀ R)`, then `R` cannot be both irreducible and of full support.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

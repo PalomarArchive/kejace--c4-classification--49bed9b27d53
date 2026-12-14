@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2SepFamilies
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepFamilies
 
 /-!
 # Rank-one affine rules are not declared equivalent to binomials
@@ -17,6 +19,8 @@ and is affine when neither datum has a pole (`affine_eval_cubePull`). A GA binom
 
 Not claimed: O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepAffine
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
 
 /-!
 # Content times a rank-one linear factor: the face polynomials of an arbitrary content
@@ -22,6 +24,8 @@ proved here: an explicit list of the quadratic `A` satisfying the upper conditio
 support of `b`, products with a quadratic `X₇`-factor, any statement modulo the declared
 relation, N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

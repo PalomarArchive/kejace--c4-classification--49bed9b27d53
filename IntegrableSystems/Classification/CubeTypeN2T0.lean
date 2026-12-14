@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2TripleDiag
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2TripleDiag
 
 /-!
 # N2 support `{1, …, 7}`, class T0: pair agreement and the face formulas
@@ -25,6 +27,8 @@ Blueprint chapter `Classification_CubeTypeN2T0`.
 
 Scope: tools for the T0 theorem and one excluded named family. The T0 theorem, the class T1, N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

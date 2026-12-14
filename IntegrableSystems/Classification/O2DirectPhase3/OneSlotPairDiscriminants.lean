@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairCoefficients
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadratics
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPairCoefficients
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadratics
 
 /-!
 # Equal pair discriminants for actual one-slot factor data
@@ -12,6 +14,8 @@ The first assertion of the reviewed pair lemma (§10.4): a double root on
 one side occurs exactly when it occurs on the other. The comparison is
 made for the actual split determinants and the extracted scalar factors.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPairDiscriminants
 

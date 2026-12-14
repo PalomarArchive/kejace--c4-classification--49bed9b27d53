@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermCoordinates
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermCoordinates
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairStep12
 
 /-!
 # The actual two-term four-path identity
@@ -17,6 +19,8 @@ identity in independent variables. This checks Step 2 and the initial
 identity of Step 3 of private-graph Theorem B; multiplicative separation
 and the final `E2_12_24` witness remain separate obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoTermPaths
 

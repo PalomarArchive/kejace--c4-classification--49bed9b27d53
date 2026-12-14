@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedPairCover
-import IntegrableSystems.Classification.CubeTypeOddSupportComplete
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedPairCover
+public import IntegrableSystems.Classification.CubeTypeOddSupportComplete
 
 /-!
 # Generic agreement of arbitrary (mixed-degree) content times a face pairing
@@ -11,6 +13,8 @@ the mirror pairing `compPair l i`. The homogeneity hypothesis of the existing cr
 degree one in the initial data, so a common scaling of a point where the cleared polynomials
 `pairUpperGen` do not vanish produces a regular point for arbitrary content.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedPairContent
 

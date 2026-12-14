@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperGraphKernel
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorUpperGraphKernel
 
 /-!
 # The second-stage annihilator is divisible by the actual private graph
@@ -12,6 +14,8 @@ in the original eight-variable polynomial ring. The original private graph
 divides it and D5, while its top slope survives. No nondivisibility by D3
 of the transferred graph is assumed or concluded.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

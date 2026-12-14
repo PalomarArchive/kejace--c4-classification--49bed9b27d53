@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDominance
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinateRoots
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDominance
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinateRoots
 
 /-!
 # Joint independent middle upper-comparison coordinates
@@ -13,6 +15,8 @@ actual normalized derivative in raw0, with implicit pivot raw7, moves
 only the root in this tuple. This identifies the two literal upper
 private triples and common pair(raw8,lower0), without any cube symmetry.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

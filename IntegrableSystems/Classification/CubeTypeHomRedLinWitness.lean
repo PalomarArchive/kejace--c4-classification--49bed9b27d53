@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCub
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinLowInv
-import IntegrableSystems.Classification.CubeTypeHomRedSqLinCub
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCub
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinLowInv
+public import IntegrableSystems.Classification.CubeTypeHomRedSqLinCub
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
 
 /-!
 # Pole witnesses for linear kernels
@@ -20,6 +22,8 @@ On a regular face the content cancels from the solved value, which is `-(∑_{s<
 so the four weight-three values and the four tops are linear forms in the eleven initial values,
 none of them zero. A generic point avoids them all. Not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedLinWitness
 

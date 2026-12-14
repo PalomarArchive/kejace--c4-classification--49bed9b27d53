@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Res
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Res
 
 /-!
 # Theorem 55.1: the first pair at the generic point (O2F-75, setup)
@@ -18,6 +20,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §55. Over `F = Frac K[z₀..z₁�
 
 Not claimed: Theorem 55.1 itself.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1.T55
 

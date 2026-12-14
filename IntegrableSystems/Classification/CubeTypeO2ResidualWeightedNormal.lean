@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 
 /-!
 # Generic-datum bridge, zero-gradient normal form (Lemma 111.2), and singleton-factor planes
@@ -37,6 +39,8 @@ obligations of `CubeTypeO2ResidualWeightedCube`:
    no-singleton-difference-factor obligation (`NoSingletonDiffFactor`) and `FlatnessCubicsZero`
    explicit (the former is tackled in `CubeTypeO2ResidualWeightedFactors`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedNormal
 

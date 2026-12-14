@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Sigma
 
 /-!
 # S1.8: the assemblies `ConstDvd` (O2F-86j) and `ExitConst` (O2F-86u)
@@ -12,6 +14,8 @@ named Props of `CubeTypeO2ConjS1S18`; the reversal `σ` is the proved `sigmaS18`
   `Prop86_8R`, `Prop86_9`, `Prop87_2`, `Prop87_4`, `WFormV`, `Prop86_11`, `Prop87_3` give
   `ExitConst`; the level-two zero `{6}` is reduced to `{4}` by `sigmaS18`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
-import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Tower
 
 /-!
 # Theorem 5 at a sign character: the generic assembly
@@ -20,6 +22,8 @@ For a sign character `χ` with first jet `cZ` (`c_v = ±1`):
 
 Not claimed: any instance (see `CubeTypeO2Thm5CaseC`, `CubeTypeO2Thm5CaseE`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5SignCase
 

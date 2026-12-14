@@ -1,4 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1Base
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1Base
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option linter.unusedVariables false

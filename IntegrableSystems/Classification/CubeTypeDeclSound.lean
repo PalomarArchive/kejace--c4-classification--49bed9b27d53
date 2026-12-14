@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2MiddleDecl
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2MiddleDecl
 
 /-!
 # Soundness of the declared relation for generic agreement
@@ -19,6 +21,8 @@ backwards: the step carries a pole witness `v` for `Q`, and the witness for the 
 Scope: soundness of GA along the declared relation only. No classification, no completeness
 of an invariant, not O2, no BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

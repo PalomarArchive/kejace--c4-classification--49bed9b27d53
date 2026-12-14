@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55ExclOf
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassSigma
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55ExclOf
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ClassSigma
 
 /-!
 # Direct pole-specialization proof of Theorem 55.1 excluded classes (`Thm55Excl`)
@@ -25,6 +27,8 @@ Replaces the 119 generated Nullstellensatz certificate modules (`CubeTypeO2ConjS
    symmetry transfers `classRep_16x16_of_34x34` and `classRep_16x1236_of_34x1234` via
    `thm55Excl_of`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

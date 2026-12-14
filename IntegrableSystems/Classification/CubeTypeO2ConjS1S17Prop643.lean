@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q3
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop644
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q6
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop582
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q3
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop644
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q6
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop582
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
 
 /-!
 # S1.7, Proposition 64.3 (`Prop64_3W`, `Prop64_3Wm`) and assembly `s1_7_of_thm55` (O2F-82)
@@ -18,6 +20,8 @@ Proves:
 * **`s1_7_of_thm55`**: full `S1_7` conditional only on `Thm55Excl` (combining `prop58_1`, `prop64_2`,
   `prop58_2R`, `prop64_3W`, `prop64_3Wm`, `prop64_4K`, `thm63_1`, `s1_7_of_steps4`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

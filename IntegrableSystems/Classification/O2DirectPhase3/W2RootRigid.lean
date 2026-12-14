@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidR2
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidR2
 
 /-!
 # Phase 3 (`W2RootRigid`): root rigidity of `W₂` (Theorem A)
@@ -17,6 +19,8 @@ Lane P6 (`docs/conjectures/o2-direct-phase3.md` §5.2, §5.4). The diagonal root
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

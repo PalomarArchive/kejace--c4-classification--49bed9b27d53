@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareRelations
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCocycle
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSquareRelations
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCocycle
 
 /-!
 # Products of one-coordinate rational functions
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotCocycle
 The separated products in reviewed dossier §10.3. The predicate admits
 zero; nonvanishing is stated separately whenever the unit group is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotSeparatedProducts
 

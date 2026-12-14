@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedMonomialClosure
-import IntegrableSystems.Classification.CubeTypeHomRedFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedMonomialClosure
+public import IntegrableSystems.Classification.CubeTypeHomRedFactor
 
 /-!
 # A mixed-degree content sector with no homogeneous representative
@@ -9,6 +11,8 @@ give three distinct projective roots for the same parity matrix. They cannot all
 homogeneous affine factors. This obstructs even the larger `ParOrbit`, and hence the
 original declared relation, without a proposed classification of mixed-degree rules.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedVertexObstruction
 

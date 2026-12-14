@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2T1
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T1
 
 /-!
 # N2 support `{1, …, 7}`, class T1: the case `δ₃ = 0` is excluded
@@ -19,6 +21,8 @@ Blueprint chapter `Classification_CubeTypeN2T1Exclude`.
 Scope: Case II (`δ₃ = 0`) only. Case I (`δ₃ ≠ 0`), the support theorem, N2, O2 and BHCC stay
 open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

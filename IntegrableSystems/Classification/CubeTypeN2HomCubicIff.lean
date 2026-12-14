@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2HomCubic
-import IntegrableSystems.Classification.CubeTypeN2HomCubicRed
-import IntegrableSystems.Classification.CubeTypeN2ProdPair
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomCubic
+public import IntegrableSystems.Classification.CubeTypeN2HomCubicRed
+public import IntegrableSystems.Classification.CubeTypeN2ProdPair
 
 /-!
 # Homogeneous cubic GA forms off the full irreducible case; the ends of the ladder
@@ -26,6 +28,8 @@ the full support (the `U₀` stratum in total degree `3`), an explicit list of t
 shape (i), rungs `4 ≤ m ≤ 7`, any statement modulo the declared relation, N2/O2-completeness, or
 a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

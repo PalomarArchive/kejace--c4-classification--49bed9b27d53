@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2Bilinear
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Bilinear
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # N2 support `{1, …, 7}`: outer top slopes, a second residual family, gauge orbits
@@ -25,6 +27,8 @@ fields; residual facts for the difference family; a normal form. General top slo
 single-vanishing-diagonal charts and the residual orbit cover stay open. Not an N2
 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeTop
-import IntegrableSystems.Classification.CubeTypeCertificates
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Classification.CubeTypeTop
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Classification of the four-coefficient Miwa cube equations
@@ -30,6 +32,8 @@ the remaining patterns `c₁ x x₁₂₃ + c₄ x₃ x₁₂` and `c₁ x x₁�
 regularity of `miwa` is `c₁ ≠ 0` plus base regularity (`miwa_eightSlopeRegular_iff_full`). It is the three-dimensional analogue of the four-dimensional opposite-vertex
 classification in `OppositeVertex4`. Direction-dependent coefficients are not covered.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

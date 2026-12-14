@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1PivotNormal
-import IntegrableSystems.Classification.CubeTypeO2ConjS1DataLine
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1PivotNormal
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1DataLine
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
 
 /-!
 # S1 sub-case (A): Lemma 14.1, the rigid exit on `Π₁` (ticket O2F-67)
@@ -25,6 +27,8 @@ Route (L12's plan, carried out). Fix a level point `a ∈ K³` at which the exit
 
 Main result: `lemma14_1 [CharZero K] : Lemma14_1 (K := K)`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

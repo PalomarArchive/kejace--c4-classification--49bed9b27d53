@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobCfg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18MobCfg
 
 /-!
 # S1.8, second pair, Möbius exit: per-pattern lemmas, part B (O2F-86d)
@@ -15,6 +17,8 @@ are nonzero (`hd…`), the slope of face `0` is nonzero (`hA0`), and the configu
 equations affine in `Kd`; an explicit combination of them is a nonzero multiple of `p₂` (`hF`). On
 `g′ = 0`, level two `∅`, two such combinations give `(a₂ − a₃)·g₁ = 0`, `(a₂ + 2a₃)·g₂ = 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

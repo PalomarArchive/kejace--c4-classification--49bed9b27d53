@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeHomRedDecl
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeHomRedDecl
 
 /-!
 # The vertex kernel with linear lower content modulo the declared relation
@@ -24,6 +26,8 @@ Blueprint chapter `Classification_CubeTypeHomRedVertex` (queue Q18).
 Scope: one kind of the reducible list (vertex kernel `X₇`, linear content on slots `0–3`, at least
 two nonzero coefficients). Not a classification of reducible forms, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedVertex
 

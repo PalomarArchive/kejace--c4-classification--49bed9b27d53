@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G2a
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G2b
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B4
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B5
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B6
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LK
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop582
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G2a
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1G2b
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B4
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B5
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17P1B6
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LK
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Prop582
 
 /-!
 # S1.7: Propositions 58.1 and 64.2 at pair level (O2F-82, lane L51)
@@ -31,6 +33,8 @@ of `λ | K`).
 
 * **`prop58_1`**, **`prop64_2`** (characteristic zero).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

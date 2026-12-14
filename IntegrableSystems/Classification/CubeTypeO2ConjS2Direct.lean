@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigid
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigid
 
 /-!
 # Direct Proof of Conjecture S2 (`conjS2_direct`) via Path A's `W₂` Blow-Up & Root Rigidity
@@ -20,6 +22,8 @@ with ZERO imports of any `CubeTypeO2ConjS2*` module.
 * `conjS2_direct`: drop-in replacement for `O2ConjS2.conjS2` with the exact same type
   `[CharZero K] [IsAlgClosed K] → ConjS2 (K := K)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS
 

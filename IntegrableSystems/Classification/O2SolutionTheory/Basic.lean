@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2SepIrr
-import IntegrableSystems.Classification.CubeTypeO2GuardQuotient
-import IntegrableSystems.Classification.CubeTypeO2ProdMerge
-import IntegrableSystems.Classification.CubeTypeO2CommonMob
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepIrr
+public import IntegrableSystems.Classification.CubeTypeO2GuardQuotient
+public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
+public import IntegrableSystems.Classification.CubeTypeO2CommonMob
 
 /-!
 # Foundations for the Solution Theory of O2 Cube-Type Equations
@@ -22,6 +24,8 @@ weight-ordered vertex convention of the O2 classification (`0 = 000, 1 = 100, 2 
 * integer-lattice induction helpers (`int_eq_zero_of_step`, `int_eq_of_step`) for proving exact
   completeness (`iff`) theorems on `ℤ³`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

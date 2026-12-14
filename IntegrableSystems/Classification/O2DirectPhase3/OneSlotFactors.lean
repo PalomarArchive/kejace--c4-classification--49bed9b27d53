@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
 
 /-!
 # Extracting the univariate factors in the one-slot regime
@@ -11,6 +13,8 @@ Unique factorization turns the actual `OneSlotSplitDets` hypothesis into a
 product of nonzero one-coordinate polynomials, with the inherited degree-two
 bounds. This is the factorization input to reviewed dossier §10.1–§10.5.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotFactors
 

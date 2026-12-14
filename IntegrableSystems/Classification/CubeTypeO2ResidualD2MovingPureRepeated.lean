@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureSimple
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Lemma151Cert
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingPureSimple
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingMixed
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Lemma151Cert
 
 /-!
 # Pure-Level-2 Repeated-Factor Exclusion (`docs/conjectures/o2-rds-astra.md` §§14–15 & Lemma 18.2)
@@ -23,6 +25,8 @@ This module proves the algebraic core of **§§14–15** and **Lemma 18.2**:
    - Any squarefree quadratic `Q` with `Q(V_i) P(V_j) = Q(V_j) P(V_i)` is a scalar multiple of `P`.
    - Any multiaffine homogeneous cubic `Q` with `Q(V_i) P(V_j) = Q(V_j) P(V_i)` is identically `0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranchBase
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranchBase
 
 /-!
 # Phase 3 (`W2BlowupBranchAlg`): the algebra of root rigidity (Theorem B, generic part)
@@ -20,6 +22,8 @@ rigidity of `P ∈ W₂` gives `IsW2CaseJ P ∨ ParityRankLE2 P`.
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

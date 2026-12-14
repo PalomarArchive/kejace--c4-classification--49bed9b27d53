@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
-import IntegrableSystems.Classification.CubeTypeOddSupportComplete
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCover
+public import IntegrableSystems.Classification.CubeTypeOddSupportComplete
 
 /-!
 # Upper-face substitutions of edge content: the collision ideals
@@ -18,6 +20,8 @@ collision ideals (`genericAgree_edge_product_iff_collision`, over an infinite fi
 collision pairs are tabulated in `collisionPairs_table` (checked by `decide`), matching
 `cas-data/o2-mixed/edge_collisions.log`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedEdgeCollision
 

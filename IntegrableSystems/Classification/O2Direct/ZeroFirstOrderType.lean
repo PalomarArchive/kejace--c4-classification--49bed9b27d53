@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.FourCubeRat
-import IntegrableSystems.Classification.O2Direct.MobiusOneForm
+module
+
+public import IntegrableSystems.Classification.O2Direct.FourCubeRat
+public import IntegrableSystems.Classification.O2Direct.MobiusOneForm
 
 /-!
 # Direct classification of uniform first-order type (`ρ₁ = 0`, Theorem `(T0)`)
@@ -20,6 +22,8 @@ Sanity checks (converse direction):
 * `zeroFirstOrderType_compBinom`: every GA complementary binomial (`prodPoly` and the 7 quartic
   binomials) has `ZeroFirstOrderType`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

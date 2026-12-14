@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBSplit
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS12
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBSplit
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS12
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
 
 /-!
 # O2 Direct-Proof Phase 3 — `BranchBDiagBase`: tools for the diagonal slices of Branch B
@@ -28,6 +30,8 @@ Theorems 9.1 (transfer) and 9.2 (root rigidity) on an **affine** diagonal `X_v =
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

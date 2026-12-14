@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermSeparation
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermDeterminants
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermEscape
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermSeparation
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermDeterminants
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermEscape
 
 /-!
 # The literal C two-cycle forces E2
@@ -13,6 +15,8 @@ Original generic agreement, the literal four-path identity, pair separation,
 and direct D1/D5 differentiation give E2_23_26 or E2_13_15.
 The normal form remains an explicit input for the actual face attachment.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleTwoTermEscape
 

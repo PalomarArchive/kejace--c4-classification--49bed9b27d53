@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairCases
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP2
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP3
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP4
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP5
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP6
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP7
-import IntegrableSystems.Classification.CubeTypeO2Thm12PP8
-import IntegrableSystems.Classification.CubeTypeO2Thm12PPB2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairCases
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP3
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP4
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP5
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP6
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP7
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PP8
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PPB2
 
 /-!
 # Theorem 9 (pair kernels), exact: the kernel statements from the generated certificates (T12.5)
@@ -28,6 +30,8 @@ Theorem 10 alone.
 
 Not claimed: `Thm12PairB … Thm12PairE`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairKernels
 

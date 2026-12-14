@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG04
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondG04
 
 /-!
 # S1.8, O2F-86c: assembly of `SecondPairConstG04` (pattern `{1,2,3,4}`; lane L46)
@@ -8,6 +10,8 @@ Assembles `secondPairConstG04 : SecondPairConstG04` from `sp2g4_cert` and `typeL
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

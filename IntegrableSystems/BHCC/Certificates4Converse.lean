@@ -1,4 +1,6 @@
-import IntegrableSystems.BHCC.Certificates4
+module
+
+public import IntegrableSystems.BHCC.Certificates4
 
 /-!
 # From consistency on the 5-cube back to the forward test
@@ -23,6 +25,8 @@ Scope: bridge results with exactly the stated hypotheses. The counterexample is 
 reads four vertices and is not a BHCC candidate. No candidate is shown consistent or
 inconsistent, and nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

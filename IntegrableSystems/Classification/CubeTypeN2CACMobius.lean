@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.BollReversalOpen
-import IntegrableSystems.Classification.CubeTypeN2CACFixed
+module
+
+public import IntegrableSystems.Classification.BollReversalOpen
+public import IntegrableSystems.Classification.CubeTypeN2CACFixed
 
 /-!
 # Common-Möbius transport of single-equation consistency (S3.N2-mob)
@@ -22,6 +24,8 @@ Scope: transport with an explicit regular-datum hypothesis on the pulled system.
 transport is false (`q = X₃`, `m = 1/y` gives `q' = X₀X₁X₂`, which has no regular datum). No
 tetrahedron transport; not a classification (no N2, O2 or CAC result); BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

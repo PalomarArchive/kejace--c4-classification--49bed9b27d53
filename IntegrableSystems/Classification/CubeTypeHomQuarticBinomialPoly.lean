@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomQuarticBinomials
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomQuarticBinomials
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 
 /-!
 # Polynomial properties of complementary quartic binomials
@@ -12,6 +14,8 @@ generic-agreement classification is exactly the seven indices proved in the
 companion module. This is a classification within complementary binomials;
 it does not cover arbitrary homogeneous quartics, complete O2, or solve BHCC.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2T0Global
-import IntegrableSystems.Classification.CubeTypeTorusDegeneration
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2T0Global
+public import IntegrableSystems.Classification.CubeTypeTorusDegeneration
 
 /-!
 # Conjecture E, Lemma B: cross vanishing is generic agreement for rules with `X₄, …, X₇`
@@ -26,6 +28,8 @@ shows directly that the slope polynomial would vanish on all of `K⁸` otherwise
 
 Scope: Lemma B only. No classification statement, no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.ConjE
 

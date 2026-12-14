@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRelations
-import Mathlib.Algebra.MvPolynomial.Degrees
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecializationRelations
+public import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-!
 # Degree bounds survive descent of a rational-function representation
@@ -13,6 +15,8 @@ cross relation with a base-field pair and cannot introduce new monomials.
 Thus no theorem about preserving coprimality under extension is needed to
 obtain a bounded pair over the base field.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

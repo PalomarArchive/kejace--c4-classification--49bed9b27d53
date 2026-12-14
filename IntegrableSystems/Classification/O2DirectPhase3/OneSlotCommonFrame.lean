@@ -2,10 +2,12 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticFrames
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeEnd
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveEnd
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotQuadraticFrames
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetMobius
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeEnd
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveEnd
 
 /-!
 # Applying a common frame to the actual one-slot factors
@@ -13,6 +15,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAdditiveEnd
 The factor-by-factor form of the reviewed covariance law (dossier §10.1).
 It connects scalar quadratic normalization to the two checked endgames.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotCommonFrame
 

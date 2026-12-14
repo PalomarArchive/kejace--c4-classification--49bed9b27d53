@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeTauBKP
-import IntegrableSystems.Classification.CubeTypeN2Linear
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeTauBKP
+public import IntegrableSystems.Classification.CubeTypeN2Linear
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import IntegrableSystems.Classification.CubeTypeGenericAgreeTransport
 
 /-!
 # The reflection-character class N1 and its quadratic members
@@ -22,6 +24,8 @@ reflections `v ↦ v ⊕ eᵢ` are `n1Reflect i`; the class `N1Class` consists o
 Scope: members and exclusions only. Nothing here classifies the class N1, the stratum `U₀`,
 N2 or O2, and nothing here is a solution of BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

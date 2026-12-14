@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleRegular
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleRegular
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3IrreducibleSlope
 
 /-!
 # Finite upper slopes on the middle face
@@ -13,6 +15,8 @@ The six independent entries outside slots 5 and 7 detect the nonzero
 literal private rows forces its slot-2 partial to vanish, a contradiction.
 No D6 divisibility, GenericAgree, or lower-root descent is needed here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

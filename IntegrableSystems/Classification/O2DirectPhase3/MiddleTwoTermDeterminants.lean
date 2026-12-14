@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermDeterminants
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
 
 /-!
 # Literal C two-term determinant identities
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
 Direct differentiation gives D1 and D5 for the05/27 two-cycle.
 No consistency or coordinate symmetry is used in these polynomial identities.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleTwoTermDeterminants
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN3Systems
-import IntegrableSystems.Classification.CubeTypeN2Cover
+module
+
+public import IntegrableSystems.Classification.CubeTypeN3Systems
+public import IntegrableSystems.Classification.CubeTypeN2Cover
 
 /-!
 # O2-P: Per-Direction Spectral Parameters on the 4-Cube — Core Definitions
@@ -30,6 +32,8 @@ each opposite pair of 3-faces `{x_l = 0}` and `{x_l = 1}` carries the **same** m
 * Cube symmetry & covariance predicates: `reflPerm`, `swapPerm12`, `swapPerm13`, `swapPerm23`,
   `ReflectionCovariant`, `S3Covariant`, `SignedReflCovariant`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Param
 

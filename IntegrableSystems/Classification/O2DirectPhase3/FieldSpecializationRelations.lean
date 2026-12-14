@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecialization
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FieldSpecialization
 
 /-!
 # Specialization preserves polynomial relations
@@ -12,6 +14,8 @@ all polynomial identities over the base polynomial ring, while keeping the
 second input nonzero. This is a standard Nullstellensatz consequence; it does
 not assume or assert an O2 private-root descent.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FieldSpecialization
 

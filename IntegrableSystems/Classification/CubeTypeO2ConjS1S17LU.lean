@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
 
 /-!
 # S1.7, case (U) (Theorem 64.5 (U)): the second pair on `E₄` (O2F-82, lane L34)
@@ -37,6 +39,8 @@ Check of the pair statements: `scripts/cas/o2-conjS1/s17/pair_e4_check.py` (exac
 
 Not claimed: the named steps.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

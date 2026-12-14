@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Second
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Second
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp2
 
 /-!
 # S1.8, Möbius exit, case (L), `K′ = 0`: the support `c = ψ′(a₁)e₂` (lane L32; Proposition 86.8)
@@ -20,6 +22,8 @@ eliminate `(J, K̇)` and leave `μ₄p₂c₃² = 0` resp. `μ₆p₂c₁² = 0`
 * Unconditional (char 0, with `upNF`, `upNF2c`, `upNF2m`): `prop86_5Kp`, `prop86_5C0`, `prop86_5c`, `prop86_8Kp`,
   `prop86_8Supp`, `prop86_8R`, `prop87_2S1`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

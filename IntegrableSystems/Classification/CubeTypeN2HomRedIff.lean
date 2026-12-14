@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
-import IntegrableSystems.Classification.CubeTypeN2ProdCubGen
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomRedSplit
+public import IntegrableSystems.Classification.CubeTypeN2ProdCubGen
 
 /-!
 # Homogeneous GA forms of any degree: the reducible iff
@@ -25,6 +27,8 @@ about the irreducible full-support forms (`U₀`, any degree), any statement mod
 relation, an explicit description of the linear shape's content condition
 (`prodUpper A b u ≠ 0` stays implicit), N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

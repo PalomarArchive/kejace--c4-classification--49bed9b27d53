@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2HomCubic
-import IntegrableSystems.BHCC.Spec
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2HomCubic
+public import IntegrableSystems.BHCC.Spec
 
 /-!
 # The full reciprocal: support, degree and irreducibility
@@ -19,6 +21,8 @@ support is necessary for irreducibility: `X₀ + X₁` is irreducible but its fu
 `(X₀ + X₁) X₂ ⋯ X₇`. Nothing here concerns GA; this is not a classification modulo the declared
 relation, not N2/O2, and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

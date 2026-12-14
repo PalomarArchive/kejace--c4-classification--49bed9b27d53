@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeN2CACRecip
-import IntegrableSystems.Classification.CubeTypeN2CACRegular
-import IntegrableSystems.Classification.CubeTypeN2CACX2
-import IntegrableSystems.Classification.BollReversalAssembly
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACRecip
+public import IntegrableSystems.Classification.CubeTypeN2CACRegular
+public import IntegrableSystems.Classification.CubeTypeN2CACX2
+public import IntegrableSystems.Classification.BollReversalAssembly
 
 /-!
 # Pair-free monomial supports: split slices after the reciprocal pullback
@@ -32,6 +34,8 @@ Scope: the nonzero minors are explicit hypotheses; zero minors (fully split slic
 `{1,2}` and the `{0,3}` exclusion (T1) are not treated. Not a CAC, N2 or O2 classification, and
 not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairEAgree
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEAgree
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 
 /-!
 # Theorem 10 (e): the sign class `(1, 1)` for pairs (ticket O2F-23)
@@ -16,6 +18,8 @@ pivots of `G5PivE` (`g5_normaliseE`). With `β = c 33`:
 * `β = 0`: `agreeE_zero` (up to size `4`, `pair_transport4`); candidate `oddP cZe σ`, `σ² = −c 7`: the
   binomial `.binom 15 1` if `σ ≠ 0`, the affine representative if `σ = 0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairE
 

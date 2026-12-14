@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypePoleCross
-import IntegrableSystems.Classification.CubeTypeU0Slope46
-import IntegrableSystems.Classification.CubeTypeU0RawCase
+module
+
+public import IntegrableSystems.Classification.CubeTypePoleCross
+public import IntegrableSystems.Classification.CubeTypeU0Slope46
+public import IntegrableSystems.Classification.CubeTypeU0RawCase
 
 /-!
 # Slope reduction: type A (`s₄ = 0 ≠ s₅`) and type B (`s₆ = 0 ≠ s₅`)
@@ -21,6 +23,8 @@ face `123`, solved for `x₁₃ = w₆`:
 Scope: an exclusion for one family of slopes. Nothing here classifies `U₀`, N2 or O2, and
 nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

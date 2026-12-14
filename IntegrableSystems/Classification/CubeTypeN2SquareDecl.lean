@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeN2SquareCover
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeN2SquareCover
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Outer square strata modulo the declared relation: shape
@@ -21,6 +23,8 @@ Blueprint chapter `Classification_CubeTypeN2SquareDecl`.
 Scope: content-free outer square strata only; shape lemmas toward the classification modulo
 `U0DeclEquiv`. No class table, no content `A`, no middle square, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

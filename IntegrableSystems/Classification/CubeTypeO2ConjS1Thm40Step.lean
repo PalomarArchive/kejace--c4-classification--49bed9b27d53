@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma141
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma141
 
 /-!
 # S1 sub-case (A): Theorem 40 Steps 1 and 2 (ticket O2F-69, analytic part)
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma141
 Jet tower `docs/conjectures/o2-jet-tower.md` §40 Steps 1, 2; gap note
 `docs/conjectures/o2-conjS-gaps.md` §§4.1, 4.2 (and §7.4 items 2, 3 of the tickets).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

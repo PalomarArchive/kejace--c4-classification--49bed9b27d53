@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Proof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Proof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
 
 /-!
 # S1.6, S1.7: the first pair dichotomy at the rule (O2F-81, O2F-82)
@@ -27,6 +29,8 @@ for generic `a`; by Theorem 55.1 (or the classification of §55) one of (U), (L)
 
 Not claimed: `Thm55Excl`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

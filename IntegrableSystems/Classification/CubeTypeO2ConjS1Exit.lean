@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # S1: the exit point is generic when the exit depends on `a₀` (O2F-76)
@@ -26,6 +28,8 @@ Wronskian `N′D − ND′` (which is `D²·∂₀e`), so in characteristic zero
 Not claimed: the paper statements that use these lemmas (Prop 45.2 (2), Lemmas 56.5, 59.1, 65.1);
 they need the pair results of the (B) branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Segre
 
 /-!
 # Theorem 5, layer 2: normalisation to the form (N) and the five cases
@@ -21,6 +23,8 @@ position of `(p, q, r)` (`thm5_of_cases`):
 These five are named hypotheses here, not theorems. Not claimed: any of the five cases, O2,
 BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Cases
 

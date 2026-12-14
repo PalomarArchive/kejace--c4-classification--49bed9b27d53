@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDescentStep
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDescentStep
 
 /-!
 # An actual polynomial relation for the private lower root
@@ -12,6 +14,8 @@ and `y124` from `D₅(u₄)=0`. The three other relevant upper entries have
 a triangular Jacobian over those constants. This implements the relation
 extraction in Lemma 4 of the reviewed specialization-descent proof.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

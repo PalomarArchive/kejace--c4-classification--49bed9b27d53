@@ -1,6 +1,8 @@
-import Mathlib.Algebra.Polynomial.Div
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic
 
 /-!
 # Lowest-coefficient certificates for polynomial substitutions
@@ -11,6 +13,8 @@ rules therefore remain valid on every coefficient stratum, including degenerate
 ones. This module is algebraic infrastructure; it makes no cube-classification
 or generic-agreement assertion.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.LowestCoefficient
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermCoordinates
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermCoordinates
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
 
 /-!
 # Literal middle two-cycle independence
@@ -12,6 +14,8 @@ The actual lower123 and lower234 roots join six raw coordinates.
 The only possible zero Jacobian minor gives the literal E2_23_26 escape.
 No permutation of GenericAgree is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleTwoTermCoordinates
 

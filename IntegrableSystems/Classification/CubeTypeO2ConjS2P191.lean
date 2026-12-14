@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
-import IntegrableSystems.Classification.CubeTypeO2CommonMob
-import IntegrableSystems.Classification.CubeTypeO2ConjS2GraphB
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2FamilyEval
+public import IntegrableSystems.Classification.CubeTypeO2CommonMob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2GraphB
 
 /-!
 # Proposition 19.1 (Proposition 17.3): the adjacent transpositions (O2F-42, O2F-43)
@@ -32,6 +34,8 @@ the claim needs a symmetry GA does not have. An enumeration of all set-partition
 reduces to `S₂`: only `S₁`, `S₃` occur. `prop191_of`, `prop191V_of` (and the ticket forms
 `prop191`, `prop191V`) assemble Proposition 19.1 from these open parts.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

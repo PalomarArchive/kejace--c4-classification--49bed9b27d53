@@ -2,7 +2,9 @@
 Copyright (c) 2026. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionTaylor
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionTaylor
 
 /-!
 # Affine-Binary D1 Higher Taylor Reductions (`docs/conjectures/o2-rds-astra.md` §23)
@@ -38,6 +40,8 @@ sums of `C₂|_H`).
      of pure left/right blocks `Q₀ 1 2 = Q₀ 1 3 = Q₀ 2 3 = Q₀ 4 5 = Q₀ 4 6 = Q₀ 5 6 = 0`, and
      vanishing of all row and column sums of the reduced bilinear form `M_H` of `C₂|_H`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermPaths
-import IntegrableSystems.Classification.O2DirectPhase3.TwoTermSeparation
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleTwoTermPaths
+public import IntegrableSystems.Classification.O2DirectPhase3.TwoTermSeparation
 
 /-!
 # Separation for the literal C coefficient pairs
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.TwoTermSeparation
 Only a polynomial identity is relabeled to the existing separation algebra.
 No GenericAgree premise is transported through this permutation.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleTwoTermSeparation
 noncomputable section

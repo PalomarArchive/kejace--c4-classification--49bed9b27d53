@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1P1S1
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1P1S2
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1P1S1
-import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1P1S2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1P1S1
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1P1S2
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1P1S1
+public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1M1P1S2
 
 /-!
 # Theorem 10 (c): the sign classes `(−1, ±1)` for pairs (ticket O2F-21)
@@ -20,6 +22,8 @@ needed. After `G₅` (`PairSign.g5_normalise`, pivots lower `{0,1}, {0,b}, {0,4}
 sides; the candidate is the diagonal binomial pair `(oddP cZ σ, oddP cZ σ)`, `σ² = c₀c₁c₂ w`, and
 `PairKerHi` gives rigidity in degrees `4..8` (`PairSign.pair_sign_case`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairC
 

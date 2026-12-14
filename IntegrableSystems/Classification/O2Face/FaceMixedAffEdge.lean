@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.O2Face.FaceDefs
-import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
-import IntegrableSystems.Classification.CubeTypeU0DeclAffine
-import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
-import IntegrableSystems.Classification.CubeTypeU0Top
-import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
+module
+
+public import IntegrableSystems.Classification.O2Face.FaceDefs
+public import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
+public import IntegrableSystems.Classification.CubeTypeU0DeclAffine
+public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
+public import IntegrableSystems.Classification.CubeTypeU0Top
+public import IntegrableSystems.Classification.CubeTypeQuarticBinomialDecl
 
 /-!
 # O2-F: Mixed-Family 3D Boll Systems, 4-Face Edge Quadrics, Affine Systems, and No-Go Theorems
@@ -40,6 +42,8 @@ no-go theorems:
    * `not_genericAgreeS_mixed_sbkp_aff_AABB`
    * `not_genericAgreeS_mixed_sbkp_binom_AABB`
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Face
 

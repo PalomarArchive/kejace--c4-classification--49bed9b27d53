@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedOddParityStrict
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedOddParityStrict
 
 /-!
 # Original declared classes of odd-supported polynomials stay in common orbits
@@ -7,6 +9,8 @@ An admitted checkerboard twist of a common pullback is itself another common pul
 when the source uses only odd slots. The four unused even denominators contribute a
 cancelling sign. Characteristic two is treated by the literal checkerboard identity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.OddSupportCommonOrbit
 

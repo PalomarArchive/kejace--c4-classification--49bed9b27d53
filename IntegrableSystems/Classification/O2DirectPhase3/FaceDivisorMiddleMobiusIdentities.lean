@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMobius
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMobius
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphTransfer
 
 /-!
 # Exact middle Mobius graph identities
@@ -12,6 +14,8 @@ The chosen graph on slots05 determines the actual private relation in
 the first input and the original output annihilator on slots27. All
 identities retain the same graph scaling and actual evaluated denominator.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 open Function Finset MvPolynomial O2Direct FaceLemmaAux DiagTypeAux

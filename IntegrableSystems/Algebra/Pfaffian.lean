@@ -1,8 +1,10 @@
-import IntegrableSystems.Algebra.Plucker
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
+module
+
+public import IntegrableSystems.Algebra.Plucker
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Recursive finite Pfaffians
@@ -19,6 +21,8 @@ The definition uses the upper entries of a matrix. Its interpretation as a
 Pfaffian concerns alternating matrices; general permutation covariance and the
 equivalence with Okada's matching sum are separate proof obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.Pfaffian
 

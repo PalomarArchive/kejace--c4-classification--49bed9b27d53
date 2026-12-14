@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Base
-import IntegrableSystems.Classification.O2Direct.ZeroFirstOrderType
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Base
+public import IntegrableSystems.Classification.O2Direct.ZeroFirstOrderType
 
 /-!
 # O2-PAR2 Separated-Pencil Bridge to `ZeroFirstOrderType` (`ParityRank2Sep`)
@@ -22,6 +24,8 @@ multiplicative form) straight into Theorem `(T0)` (`irrClass_of_zeroFirstOrderTy
 Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`, `CubeTypeO2Residual*`, or
 `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

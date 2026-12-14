@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupCaseJ
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupCaseJ
 
 /-!
 # Phase 3 (`W2Blowup`): `MemW2 P → ParityRankLE2 P`, reduced to an exact named open Prop
@@ -13,6 +15,8 @@ written rigorously. We therefore isolate exactly what is missing as `W2NonCaseJC
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

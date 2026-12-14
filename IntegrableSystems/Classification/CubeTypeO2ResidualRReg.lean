@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegFace
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegFace
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegVertex
 
 /-!
 # Theorem 94.1: Exclusion of Regular Level Data (`O2Residual.RReg`)
@@ -17,6 +19,8 @@ propositions `Prop931` and `Prop933` from `CubeTypeO2ResidualRRegVertex.lean`
 * `not_edge` (Theorem 92.4) excludes `IsEdge4`, `IsEdge5`, `IsEdge6`;
 * `not_vertex` (Theorem 93.4) excludes `IsVertex` given `Prop931` and `Prop933`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

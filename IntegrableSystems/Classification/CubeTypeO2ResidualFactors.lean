@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Residual
-import IntegrableSystems.Classification.CubeTypeO2ConjS2L196
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Residual
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2L196
 
 /-!
 # Split-level factorization and elementary D1/D2 factor dichotomy for O2 `(R-ds)`
@@ -48,6 +50,8 @@ Not proved here (left as explicit named propositions / external steps):
   vanishing on the irreducible hypersurface `V(c₀)`).
 * The final `(R-ds)` proof is NOT claimed here.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.BollTetraAssembly
+module
+
+public import IntegrableSystems.Classification.BollTetraAssembly
 
 /-!
 # S3.N2-CAC: split slices with a nondegenerate cofactor are not consistent
@@ -23,6 +25,8 @@ Blueprint chapter `Classification_CubeTypeN2CACX2`.
 Scope: finite `a₀` only; the `d`-split slice (T1), the slice at `∞` and fully split slices are
 not treated. Not a CAC classification; N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

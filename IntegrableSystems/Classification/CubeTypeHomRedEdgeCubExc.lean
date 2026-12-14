@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubStrat
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeCubStrat
 
 /-!
 # The top-edge kernel with Möbius-covariant cubic content
@@ -12,6 +14,8 @@ sub-stratum left open by `CubeTypeHomRedEdgeCubStrat`: `p² = 1` and all pair su
 zero where stated. Not a classification of reducible forms, not O2-complete, not a BHCC
 statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedEdgeCubExc
 

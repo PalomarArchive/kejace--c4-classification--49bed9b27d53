@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeN2CACX2
-import IntegrableSystems.Classification.CubeTypeN2CACRecip
-import IntegrableSystems.Classification.CubeTypeN2CACRegular
-import IntegrableSystems.Classification.CubeTypeN2CACTranslate
-import IntegrableSystems.Classification.CubeTypeN2CACFixed
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACX2
+public import IntegrableSystems.Classification.CubeTypeN2CACRecip
+public import IntegrableSystems.Classification.CubeTypeN2CACRegular
+public import IntegrableSystems.Classification.CubeTypeN2CACTranslate
+public import IntegrableSystems.Classification.CubeTypeN2CACFixed
 
 /-!
 # S3.N2-CAC: split slices in the middle slots, and two steps of the T1 exclusion
@@ -24,6 +26,8 @@ Blueprint chapter `Classification_CubeTypeN2CACAdjacent`.
 Scope: slot-1/2 split slices with `δ ≠ 0` and finite `b₀`/`c₀`. T1 is NOT excluded (the
 diagonal-line lemma is open). Not a CAC classification; N2, O2 and BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

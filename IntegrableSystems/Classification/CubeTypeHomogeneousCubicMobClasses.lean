@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0SeparateMain
-import IntegrableSystems.Classification.CubeTypeN2HomCubic
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+public import IntegrableSystems.Classification.CubeTypeN2HomCubic
 
 /-!
 # One Möbius class for the listed homogeneous face cubics
@@ -21,6 +23,8 @@ This does not classify parameters under the declared relation, separate this
 class from every other homogeneous list, assert degree or GA preservation
 under arbitrary Möbius maps, or settle the full cubic/quartic gaps, O2 or BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 open Finset MvPolynomial

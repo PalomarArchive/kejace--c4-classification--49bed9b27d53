@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPair
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPair
 
 /-!
 # Additive pair lemma in the frame with double roots at infinity
@@ -12,6 +14,8 @@ opposite slot force the mixed coefficient to vanish and the two linear
 coefficient forms to be parallel. This is the infinity-frame version of the
 reviewed pair lemma (§10.4), proved with polynomial derivatives and brackets.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditivePair
 

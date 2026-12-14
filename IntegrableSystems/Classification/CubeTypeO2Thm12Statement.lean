@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
-import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12FirstJet
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
 
 /-!
 # The `thm12` input: skeleton (O2F-18) and the normalisation `Thm12Norm` (T12.2)
@@ -26,6 +28,8 @@ Proved here:
 
 Not claimed: `Thm12Pair`, `Thm12Close`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeInversion
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComplementaryFactors
-import IntegrableSystems.Classification.O2DirectPhase3.SplitDetCoordinateMobius
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotMultiplicativeInversion
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotComplementaryFactors
+public import IntegrableSystems.Classification.O2DirectPhase3.SplitDetCoordinateMobius
 
 /-!
 # The actual multiplicative frame is a complementary binomial
@@ -13,6 +15,8 @@ This closes reviewed dossier §10.6, including transport of E2 to the
 original frame. Root alignment and the common-frame construction are not
 assumed to have been proved by this result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotMultiplicativeEnd
 

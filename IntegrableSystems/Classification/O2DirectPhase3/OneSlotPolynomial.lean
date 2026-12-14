@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotConstant
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotConstant
 
 /-!
 # Polynomial normalization of the one-slot endgame
@@ -12,6 +14,8 @@ This module formalizes the divisibility and multi-affine degree step in dossier
 The preceding rational separation and common translation remain separate.
 The ordinary argument was reviewed in `o2-branchB-oneslot-20261129`, draft 0.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPolynomial
 

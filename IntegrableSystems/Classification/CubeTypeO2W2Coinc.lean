@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Defs
 
 /-!
 # Coincidence reductions on `W₂`; uniqueness of the normal form
@@ -7,6 +9,8 @@ Ticket O2F-31 of `docs/formalization/o2-tickets.json`: the nine double-coinciden
 single-coincidence reductions of `w2Poly F` (Lemmas 17.1, 18.1, 19.3 of the jet tower) and
 `w2Poly_injective`, the uniqueness half of Theorem 13 (2).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

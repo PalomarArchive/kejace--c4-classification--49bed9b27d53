@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDominance
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMoving
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleDominance
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleMoving
 
 /-!
 # The literal edge15 chart and all-support middle-face reduction
@@ -15,6 +17,8 @@ vector even when the original divisor uses only slots `{1,5}`.
 This completes the chart portion of other-face-placements draft1 Lemma3;
 it does not close either resulting regular or singular residual branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

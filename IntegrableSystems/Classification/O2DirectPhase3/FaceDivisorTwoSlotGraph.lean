@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorThreeSlotEscape
-import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorThreeSlotEscape
+public import IntegrableSystems.Classification.O2DirectPhase3.RationalGraphSupport
 
 /-!
 # The actual private graph has exactly two slots
@@ -13,6 +15,8 @@ from a chosen reduced private-root pair. In particular the pair and its
 upper annihilator can be retained when the graph is reduced to slots 0,4.
 No choice of an unrelated successor factor is used.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

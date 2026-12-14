@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0SeparateMain
-import IntegrableSystems.Classification.CubeTypeU0Top
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0SeparateMain
+public import IntegrableSystems.Classification.CubeTypeU0Top
 
 /-!
 # Parameters of the `U₀` families modulo the declared relation: the converse steps
@@ -21,6 +23,8 @@ Scope: sufficiency steps inside the Miwa and edge families only. Nothing here is
 statement about the affine family, a classification of the (1a) strata modulo `G`, a statement
 in total degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

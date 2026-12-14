@@ -1,12 +1,14 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Mob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstProof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Prop874
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Prop659
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsK3L4Proof
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Main
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Mob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstProof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Prop874
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Prop659
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfgV1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WForm
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsK3L4Proof
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Main
 
 /-!
 # S1.8, O2F-86d/l/u & full `S1_8`: closing `SecondPairMob34`, `SecondPairMob16`, `ExitConst`, and `S1_8`
@@ -29,6 +31,8 @@ Assemblies:
 * `exitConst : ExitConst` (O2F-86u — Theorems 65.11, 86.10, 87.5),
 * **`s1_8 : S1_8`** (Corollary 87.6 — 100% of S1.8 closed!).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 1200000

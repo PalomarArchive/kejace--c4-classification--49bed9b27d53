@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q3
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q3
 
 /-!
 # S1.7, case (L), `c_s ≢ 0`: pointwise algebra on `B_s` (O2F-82, lane L52)
@@ -18,6 +20,8 @@ In `B_s` (`λ_s ≡ 0`, `s ∈ {4, 5, 6}`) a linear rule has the vector `c = (c�
   deviations), and the nine equations give `ε′₀ = 0`, `c′₁ = c′₂ = c′₃ = 0` and `c′_s·c_p = 0`
   (`p = 3, 2, 1` for `s = 4, 5, 6`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

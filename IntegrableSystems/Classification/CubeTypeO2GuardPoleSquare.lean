@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2SepAssembly
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepAssembly
 
 /-!
 # Pole-richness of the square-kernel guarded sources
@@ -26,6 +28,8 @@ The slot tables are checked by `decide` (`SqTables`, `sqTables_one/two/three`).
 
 Not claimed: O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2GuardPoleSquare
 

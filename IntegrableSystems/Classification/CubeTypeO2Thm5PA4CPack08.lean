@@ -1,3 +1,5 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08a
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08b
-import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08c
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08a
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08b
+public import IntegrableSystems.Classification.CubeTypeO2Thm5PA4CPack08c

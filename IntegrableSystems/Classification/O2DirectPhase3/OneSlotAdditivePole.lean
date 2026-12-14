@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
 
 /-!
 # The lower poles in the additive normal form
@@ -10,6 +12,8 @@ import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTools
 Explicit rational roots of the lower output slopes, and the nonvanishing
 facts used when specializing the cleared upper equations in dossier §10.7.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditivePole
 

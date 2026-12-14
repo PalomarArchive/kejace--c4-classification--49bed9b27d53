@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R3Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R2Mob
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R3Pair
 
 /-!
 # S1.8, Möbius exit, `Z_lo = {1,2,3,4}`, case (L): the supports `{2}`, `{3}` (lane L49; Proposition 87.2 Step 2)
@@ -23,6 +25,8 @@ alternatives are closed conditions, so one of them holds at the generic point (`
 
 * **`prop87_2S2`**, **`prop87_2`** (Proposition 87.2, characteristic zero).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

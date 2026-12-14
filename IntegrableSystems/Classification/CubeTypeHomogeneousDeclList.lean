@@ -1,14 +1,16 @@
-import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
-import IntegrableSystems.Classification.CubeTypeHomogeneousPencilSeparate
-import IntegrableSystems.Classification.CubeTypeU0DeclIff
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
-import IntegrableSystems.Classification.CubeTypeN2RecipWitness
-import IntegrableSystems.Classification.CubeTypeN2HomRecip
-import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
-import IntegrableSystems.Classification.CubeTypeHomogeneousQuadMobClasses
-import IntegrableSystems.Classification.CubeTypeHomogeneousCubicMobClasses
-import IntegrableSystems.Classification.CubeTypeHomogeneousFaceEquiv
-import IntegrableSystems.Classification.CubeTypeU0SpanIff
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
+public import IntegrableSystems.Classification.CubeTypeHomogeneousPencilSeparate
+public import IntegrableSystems.Classification.CubeTypeU0DeclIff
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+public import IntegrableSystems.Classification.CubeTypeN2RecipWitness
+public import IntegrableSystems.Classification.CubeTypeN2HomRecip
+public import IntegrableSystems.Classification.CubeTypeHomogeneousReciprocalEquiv
+public import IntegrableSystems.Classification.CubeTypeHomogeneousQuadMobClasses
+public import IntegrableSystems.Classification.CubeTypeHomogeneousCubicMobClasses
+public import IntegrableSystems.Classification.CubeTypeHomogeneousFaceEquiv
+public import IntegrableSystems.Classification.CubeTypeU0SpanIff
 
 /-!
 # The homogeneous quadric and face-cubic lists modulo the declared relation
@@ -35,6 +37,8 @@ to a quadric of the list, a septic to a linear form.
 * `exists_homDeclRep`, `homogeneous_classification_declared`: every form in scope reaches exactly
   one class of the list (`K` algebraically closed of characteristic zero).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # S1: the second pair, the next `ε`-coefficient of a pair tower (O2F-77)
@@ -33,6 +35,8 @@ Check: `scripts/cas/o2-conjS1/pair2_check.py` (exact mirror at integer data): `c
 Not claimed: Corollary 47.4 (O2F-78), and that the second-order upper form of a rule in S1 (B) is
 `c0Form` (paper Remark 47.1; it is the input of O2F-78).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

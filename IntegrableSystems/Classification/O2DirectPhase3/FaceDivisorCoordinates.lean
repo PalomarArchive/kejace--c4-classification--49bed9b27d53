@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDominance
-import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorDominance
+public import IntegrableSystems.Classification.O2DirectPhase3.DerivationAdjoin
 
 /-!
 # Normalized coordinate derivatives on a divisor
@@ -14,6 +16,8 @@ the pivot. Any injective family of nonpivot coordinates is algebraically
 independent. This works before linearity or rationality of the divisor
 has been proved, and does not assert independence including the pivot.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

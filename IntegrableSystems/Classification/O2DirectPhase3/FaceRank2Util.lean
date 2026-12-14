@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Sep
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceRank2Sep
 
 /-!
 # Phase 3 (`FaceRank2Util`): Shared Univariate-Slope & 4-Cube Evaluation Toolkit
@@ -8,6 +10,8 @@ Exports the shared univariate rational-function evaluation toolkit (`evalUnivar`
 `face_coupled_gradP_ratios`) and the universal univariate-slope → `ZeroFirstOrderType` bridge
 (`zeroFirstOrderType_of_univar_slopes_and_R3_eq_R4`), shared by `FaceRank2_13` and `FaceRank2_12`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

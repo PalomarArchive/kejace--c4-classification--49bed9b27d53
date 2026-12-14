@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualR84
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegUnconditional
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectCollapse
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Complement
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Const00Bridge
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedComplete
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualR84
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegUnconditional
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1DirectCollapse
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Complement
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Const00Bridge
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedComplete
 
 /-!
 # Final Assembly Bridge for `O2Residual.RDs` and `residual`
@@ -22,6 +24,8 @@ to reduce both `O2Residual.RDs` and the exact `residual` input of
 1. `D1BinaryAffineToAlternatingJet K` (binary D1 higher Taylor + pair-zero),
 2. `D2MovingExcluded K` (nonconstant-exit D2 exclusion, Theorem 18.3).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

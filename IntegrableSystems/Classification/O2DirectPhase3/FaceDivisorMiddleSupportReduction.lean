@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperDescent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperDescent
 
 /-!
 # Original middle-face support reduction
@@ -13,6 +15,8 @@ Only slot3 moves in the dominant first upper cube. Its nonzero D3 forces
 that velocity to vanish, so original h omits slot3. No graph association
 or rational parametrization of the face is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

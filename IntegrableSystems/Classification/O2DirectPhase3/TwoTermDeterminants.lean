@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.MobiusGraphFactor
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
 
 /-!
 # Split determinants of a two-term graph form
@@ -13,6 +15,8 @@ used in the final two-term E2 escape. The identities hold over every
 field with the displayed normal form, multiaffinity of P and coefficient
 support in {1,2,5,6}; no generic agreement or irreducibility is needed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.TwoTermDeterminants
 

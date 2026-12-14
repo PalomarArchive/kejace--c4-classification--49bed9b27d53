@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Pat
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Rels
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Pat
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Rels
 
 /-!
 # S1.8, first pair: the relation at points of `L = Frac K[x, y, t]` (O2F-86a/b)
@@ -9,6 +11,8 @@ are quotients `N/D` of polynomials, for the pair `(0, j)` (`s18FRel_of_polarCons
 
 Not claimed: `FirstPairConst`, `FirstPairMob` (see `CubeTypeO2ConjS1S18First`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

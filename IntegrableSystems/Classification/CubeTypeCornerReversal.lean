@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeRationalDominance
-import IntegrableSystems.Classification.CubeTypeWeightPropagation
+module
+
+public import IntegrableSystems.Classification.CubeTypeRationalDominance
+public import IntegrableSystems.Classification.CubeTypeWeightPropagation
 
 /-!
 # O2: generic agreement is invariant under the corner reversal `ρ : k ↦ 7 − k`
@@ -34,6 +36,8 @@ Jacobian (characteristic `0`); the left-inverse form needs no assumption on the 
 
 Scope: the reversal lemma only. No classification statement, not C3, no O2 or BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.CornerReversal
 

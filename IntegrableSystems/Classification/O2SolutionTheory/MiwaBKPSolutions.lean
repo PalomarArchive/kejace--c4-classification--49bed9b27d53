@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
-import IntegrableSystems.Classification.CubeTypeU0Top
-import IntegrableSystems.Examples.BKPPfaffian
-import IntegrableSystems.Algebra.PfaffianPlucker
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
+public import IntegrableSystems.Classification.CubeTypeU0Top
+public import IntegrableSystems.Examples.BKPPfaffian
+public import IntegrableSystems.Algebra.PfaffianPlucker
 
 /-!
 # Exact Solution Theory of the Miwa / Discrete BKP Equation `M_{1, r}`
@@ -39,6 +41,8 @@ equation `u0MiwaPoly 1 r = X₀ X₇ + r X₁ X₆ - r X₂ X₅ + r X₃ X₄`:
      cube evolution, yielding a positive integer Laurent polynomial over the monomial denominator
      `x₀₀₀ x₁₀₀ x₀₁₀ x₀₀₁ x₀₁₁ x₁₀₁ x₁₁₀`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

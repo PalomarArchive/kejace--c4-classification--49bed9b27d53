@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2OuterSlope
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2OuterSlope
 
 /-!
 # N2 support `{1, …, 7}`: the triple-diagonal class T0
@@ -24,6 +26,8 @@ Scope: the T0 normal form and its diagonal reduction; exclusions of three named 
 over infinite fields (characteristic `0` for the two examples); residual facts. The T0 theorem,
 the class T1, orbit distinctness and N2 stay open. Not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

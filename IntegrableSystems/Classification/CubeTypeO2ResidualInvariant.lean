@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2RootCalc
-import IntegrableSystems.Classification.CubeTypeO2ResidualJacobian
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeighted
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2RootCalc
+public import IntegrableSystems.Classification.CubeTypeO2ResidualJacobian
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeighted
 
 /-!
 # Common rational invariants of polynomial maps and the §37 differential criterion
@@ -36,6 +38,8 @@ This module establishes the reusable differential machinery supplying `CommonRat
      `H(P, Q, R) = H(P, Q, P - Q + R) = H(P, R, P - Q + R) = H(Q, R, P - Q + R)` force `H` to be
      constant in `L`, even though the intersection of the four function fields is 3-dimensional).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariant
 

@@ -1,8 +1,10 @@
-import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
-import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
-import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
-import IntegrableSystems.Classification.CubeTypeO2MainConditional
-import IntegrableSystems.Classification.CubeTypeO2IrrFullList
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
+public import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
+public import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
+public import IntegrableSystems.Classification.CubeTypeO2MainConditional
+public import IntegrableSystems.Classification.CubeTypeO2IrrFullList
 
 /-!
 # O2M-Q: the declared quotient of the guarded sector
@@ -34,6 +36,8 @@ support `U_u`, `u ≠ 0`, in its stratum normal form, and content `A` satisfying
 Not claimed here: an enumeration of the reached twisted data `TwReach` for the mixed kernels
 (the relation is the twisted class itself); O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2GuardQuotient
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
-import IntegrableSystems.Classification.CubeTypeU0DeclAffine
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
+public import IntegrableSystems.Classification.CubeTypeU0DeclAffine
 
 /-!
 # Solution Theory of the Rank-One Affine Family (`u0AffPoly 1 p q r c`)
@@ -21,6 +23,8 @@ for the rank-one affine cube equations `u0AffPoly 1 p q r c`:
 * **4D lattice lifts** (`IsLatticeSol4D`) for general `(p, q, r)` pair modes and isotropic
   `p = q = r` six-mode superpositions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

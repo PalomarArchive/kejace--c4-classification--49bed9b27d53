@@ -2,11 +2,13 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2CocycleBase
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2SepRank
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairJ
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairSlopes
-import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairT0
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2CocycleBase
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2SepRank
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairJ
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairSlopes
+public import IntegrableSystems.Classification.O2DirectPhase3.EscapeE2PairT0
 
 /-!
 # O2 Direct-Proof Phase 3 — the two branches of the E2 cocycle dichotomy (lane P4)
@@ -30,6 +32,8 @@ reduce the parts of `EscapeE2CocycleBase` to them.
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

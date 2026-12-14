@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphReflection
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FixedGraphReflection
 
 /-!
 # The literal middle-face twisted pullback
@@ -12,6 +14,8 @@ This polynomial is the cleared substitution
 Only coordinatewise Mobius algebra is reused from the first-face proof.
 No symmetry of GenericAgree is assumed.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.MiddleFixedGraphReflection
 noncomputable section

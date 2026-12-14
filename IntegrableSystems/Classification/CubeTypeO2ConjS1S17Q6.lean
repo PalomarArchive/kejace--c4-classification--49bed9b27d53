@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q5
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56g
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q5
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LR
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56g
 
 /-!
 # S1.7 (Theorem 64.5) from its remaining named steps (O2F-82, lane L52)
@@ -11,6 +13,8 @@ import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56g
 Proposition 64.4 (`CubeTypeO2ConjS1S17Q5`) and `Thm63_1`. `Thm64L1Reg` (`thm64L1Reg`) and
 `Lemma56_3g` (`lemma56_3g`) are proved.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

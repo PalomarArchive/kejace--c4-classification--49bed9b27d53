@@ -1,6 +1,8 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.LinearAlgebra.Matrix.Nondegenerate
-import IntegrableSystems.Classification.CubeTypeCertificates
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+public import IntegrableSystems.Classification.CubeTypeCertificates
 
 /-!
 # First-order consequences of path agreement on the 4-cube
@@ -38,6 +40,8 @@ Scope: necessary conditions for generic agreement, of first order only. Nothing 
 the `Q` that satisfy them, no particular `Q` is excluded in this file, and nothing here is a
 statement about BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

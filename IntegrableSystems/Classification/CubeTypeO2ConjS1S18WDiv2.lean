@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv14
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv14
 
 /-!
 # Proposition 86.11, GA step for `v = 2`, and the assembly (O2F-86r)
@@ -19,6 +21,8 @@ algebraically independent family (`ga_engine`); no derivation along the data is 
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

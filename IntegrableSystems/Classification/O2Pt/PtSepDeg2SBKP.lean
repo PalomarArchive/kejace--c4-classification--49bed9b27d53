@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Pt.PtOrbit
-import IntegrableSystems.Classification.CubeTypeO2SepAffine
+module
+
+public import IntegrableSystems.Classification.O2Pt.PtOrbit
+public import IntegrableSystems.Classification.CubeTypeO2SepAffine
 
 /-!
 # O2-pt Separation for Schwarzian BKP, Miwa, Double-Root Essential Affine, and Homogeneous Linear
@@ -31,6 +33,8 @@ Using the `LatticeClosed` barrier (`latticeClosed_of_stabilizer` and `comOrbitSe
    - `u0PtEquiv_homAff_iff`: `U0PtEquiv` iff `∃ μ ≠ 0, (p', q', r') = (μ p, μ q, μ r) ∨ (μ r, μ q, μ p)`.
    - `not_u0PtEquiv_homAff_binomialPoly`: separated from all GA quartic binomials.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Pt
 

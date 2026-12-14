@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Gen
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Gen
 
 /-!
 # Theorem 55.1: the four forms `λ_c` as vectors (O2F-75, Lemma 55.0 in the form used)
@@ -15,6 +17,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §55, Lemma 55.0 and Step 0 (c). Fo
 
 Not claimed: Theorem 55.1 itself.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1.T55
 

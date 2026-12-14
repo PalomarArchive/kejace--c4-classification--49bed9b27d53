@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.UpperPrivateGraph
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.UpperPrivateGraph
 
 /-!
 # The actual common upper output lies in the common two-input field
@@ -18,6 +20,8 @@ This theorem uses NoE3All to ensure finite upper slopes. It does not yet
 assert separate affine degree bounds for the new two-input quotient, nor
 the face-type propagation theorem.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

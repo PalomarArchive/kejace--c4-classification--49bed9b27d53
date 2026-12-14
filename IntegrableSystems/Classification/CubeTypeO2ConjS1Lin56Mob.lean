@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56
 
 /-!
 # S1 sub-case (B): the Möbius part of Lemma 56.5 (O2F-80)
@@ -13,6 +15,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §56, Lemma 56.5 (last sentence).
 
 Not claimed: the other statements of §56.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

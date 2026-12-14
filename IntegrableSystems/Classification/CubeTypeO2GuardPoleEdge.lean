@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2GuardQuotient
-import IntegrableSystems.Classification.CubeTypeMixedSquareGuard
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2GuardQuotient
+public import IntegrableSystems.Classification.CubeTypeMixedSquareGuard
 
 /-!
 # Pole-richness of guarded sources from top certificates; the edge kernels
@@ -22,6 +24,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §17; blueprint `thm:o2m_quot
 
 `SquarePoleRich` is proved in `CubeTypeO2GuardPoleSquare`. Not claimed: O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2GuardPoleEdge
 

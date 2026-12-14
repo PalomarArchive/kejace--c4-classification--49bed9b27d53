@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualRRegEdge
 
 /-!
 # Theorem 91.5: Exclusion of Face Types `(F)`
@@ -14,6 +16,8 @@ cannot have a `SplitDatum R` of face type (`IsFaceP`, `IsFaceQ`, or `IsFaceR`):
 * `faceq_kernel_zero` (Proposition 91.4, rigidity half + `degreeOf 0 ≤ 1` killing `κ = 1`).
 * `not_faceq` and `not_face` (Theorem 91.5).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

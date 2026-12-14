@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairNormalForms
-import IntegrableSystems.Classification.O2DirectPhase3.GraphOrbitAlgebra
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPairNormalForms
+public import IntegrableSystems.Classification.O2DirectPhase3.GraphOrbitAlgebra
 
 /-!
 # The nonfixed actual graph returns after two steps
@@ -14,6 +16,8 @@ must be the original graph up to a nonzero scalar. This is the map
 comparison of the reviewed private-graph Lemma 8(d), without a third
 rational-field descent.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

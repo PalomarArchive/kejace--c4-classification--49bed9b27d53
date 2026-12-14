@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsK3L4
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsK3L4
 
 /-!
 # S1.8: Plane configurations `K3L4CfgA`, `K3L4CfgB` and Proposition 87.3 (O2F-86s)
@@ -13,6 +15,8 @@ Closes the two plane configurations of `CubeTypeO2ConjS1TopsK3L4`:
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

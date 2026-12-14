@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 
 /-!
 # Parameters of the affine `U₀` family modulo the declared relation
@@ -28,6 +30,8 @@ and `u0DeclEquiv_u0AffPoly_of_rho` are proved.
 Scope: the affine family only. Nothing here is a classification of the (1a) strata modulo `G`, a
 statement in total degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

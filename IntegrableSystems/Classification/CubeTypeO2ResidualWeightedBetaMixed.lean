@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaLead
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaLead
 
 /-!
 # Unconditional exclusion of all mixed lower gradients (§32 and §42.1)
@@ -24,6 +26,8 @@ via directional-derivative annihilation along the kernels of submersive linear u
 4. `a = 0 ∧ c ≠ 0 ∧ u ≠ 0 ∧ v ≠ 0` (§32.2): `U₀, U₁, U₃` submersive force `D_lead = C d * X 5 ^ r`,
    contradicting `Q ^ r = C c₀₃ * R ^ r`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedBetaMixed
 

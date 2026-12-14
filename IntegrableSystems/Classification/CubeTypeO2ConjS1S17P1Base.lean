@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LU
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17LU
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Cor47
 
 /-!
 # S1.7: configuration lemmas for Propositions 58.1 and 64.2 at pair level (O2F-82, lane L51)
@@ -18,6 +20,8 @@ but one is a nonzero polynomial (shown by one evaluation, or two evaluations and
 Variables of the families: `X 0, X 1, X 2 = z₁, z₂, z₄` (level-one data, `z₃ = 0`), `X 3, X 4 = s, r`,
 `X 5` a free level-two datum.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option linter.unusedVariables false

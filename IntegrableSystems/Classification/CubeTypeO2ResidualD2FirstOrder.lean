@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderBlind
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrderBlind
 
 /-!
 # Unconditional Nonconstant-Exit D2 First-Order Table (`docs/conjectures/o2-rds-astra.md` §9)
@@ -29,6 +31,8 @@ blindness/regularity consequences):
    outer edge `e₄` (with `L₂₃` blindness and `(H1)`), or outer edge `e₆` (with `L₁₂` blindness and
    `(H3)`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 set_option maxHeartbeats 1200000

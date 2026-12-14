@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairRed
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase2.Edge2PairRed
 
 /-!
 # Phase 2 (`O2-EDGE2-PAIR`): Steps 1–2 & Pure 4-Variable `EqualSpan02` Bridge
@@ -23,6 +25,8 @@ This file provides:
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase2
 

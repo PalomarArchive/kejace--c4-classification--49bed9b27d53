@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Defs
 
 /-!
 # Lemma 55.0 (O2F-75, part)
@@ -14,6 +16,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §55. The four linear forms `λ_c` 
 Not claimed: Theorem 55.1 (the named Prop `Thm55_1` stays open): the bridge from `PairCons` to the
 regularity statements along the `H_c` is not formalised here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 open MvPolynomial

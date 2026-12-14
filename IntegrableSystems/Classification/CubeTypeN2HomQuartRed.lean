@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
-import IntegrableSystems.Classification.CubeTypeN2HomCubicIff
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2ProdPairGen
+public import IntegrableSystems.Classification.CubeTypeN2HomCubicIff
 
 /-!
 # Reducible homogeneous quartic forms: the three shapes
@@ -34,6 +36,8 @@ here. Irreducible GA forms of degree `≥ 4` have full support, i.e. lie in the 
 which is not classified here (not `U₀` in degree four). Not proved here: any statement modulo
 the declared relation, N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

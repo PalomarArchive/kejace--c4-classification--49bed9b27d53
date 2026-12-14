@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2ProdFaces
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2ProdFaces
 
 /-!
 # A linear content times a face pairing
@@ -22,6 +24,8 @@ Not proved here: contents of degree `≥ 2` times a face pairing, the shape theo
 homogeneous cubics (chapter `Classification_CubeTypeN2HomCubicRed`), any statement modulo the
 declared relation, N2/O2-completeness, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfg
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsCfg
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18WDiv2
 
 /-!
 # S1.8: Propositions 86.9 and 87.3 from configurations of the cross-ratio family (O2F-86n, 86s)
@@ -22,6 +24,8 @@ cross-ratio family `R = Q⁴𝔞 + Q⁵𝔟` (Proposition 86.11, `prop86_11_of`)
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

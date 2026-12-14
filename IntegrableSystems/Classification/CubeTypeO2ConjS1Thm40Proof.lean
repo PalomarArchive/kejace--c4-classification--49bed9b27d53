@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm40Step
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm40Step
 
 /-!
 # S1 sub-case (A): Theorem 40 algebraic part and `S1NoA` (O2F-69)
@@ -29,6 +31,8 @@ sub-case (A) is empty.
    Thus all `2 × 2` minors of `[lg0; lg1]` vanish on a dense open subset of `K³`, giving `FixedExit R`,
    contradicting `SubA R`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

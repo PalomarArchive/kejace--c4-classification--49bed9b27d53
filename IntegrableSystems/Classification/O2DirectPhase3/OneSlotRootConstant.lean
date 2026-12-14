@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTransfer
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotPoleTransfer
 
 /-!
 # The common output root is constant
@@ -11,6 +13,8 @@ Step 1 of the additive argument in dossier §10.7. The transferred root first
 loses its third base variable. Its two remaining cube evaluations then agree
 on bases with independent coordinates, forcing every derivative to vanish.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotRootConstant
 

@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperGraph
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphTransfer
-import IntegrableSystems.Classification.O2DirectPhase3.IndependentFieldIntersection
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUpperGraph
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphTransfer
+public import IntegrableSystems.Classification.O2DirectPhase3.IndependentFieldIntersection
 
 /-!
 # The literal common upper field on the regular middle face
@@ -15,6 +17,8 @@ private triples intersect only in the common pair `(x23,y123)`.
 The actual common upper output therefore belongs to that rational field.
 The first upper slope remains explicit to preserve the singular branch.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

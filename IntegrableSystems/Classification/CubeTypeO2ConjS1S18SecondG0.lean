@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondCfg
 
 /-!
 # S1.8, second pair, constant exit, `g′ ≡ 0`: level-two part `∅` and `{5}` (O2F-86c)
@@ -12,6 +14,8 @@ configuration of `CubeTypeO2ConjS1S18SecondCfg` have nonzero numerators (if one 
 evaluations give the rank condition); the configuration lemmas then give linear equations that force
 `β = 0`, as in `CubeTypeO2ConjS1S18SecondPat`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

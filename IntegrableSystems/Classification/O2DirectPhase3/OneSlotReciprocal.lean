@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSeparation
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotSeparation
 
 /-!
 # The affine reciprocal in the one-slot endgame
@@ -11,6 +13,8 @@ The common rational coefficient factor comes from the first-order separation
 module. Mixed top derivatives force its reciprocal to have zero second
 derivative; characteristic zero then makes that reciprocal affine.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotReciprocal
 

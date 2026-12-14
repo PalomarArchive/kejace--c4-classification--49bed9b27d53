@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeMixedVertexObstruction
+module
+
+public import IntegrableSystems.Classification.CubeTypeMixedVertexObstruction
 
 /-!
 # A projective parameter modulus in a mixed-degree vertex family
@@ -8,6 +10,8 @@ nonzero scaling of the two shifts, with their interchange under reflection.
 Zero parameters are retained. This is an exact quotient among the displayed
 family members, rather than an arbitrary-target orbit closure.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.MixedVertexQuotient
 

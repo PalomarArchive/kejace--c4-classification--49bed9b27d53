@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2Products
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Products
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 
 /-!
 # N2 cover: content factorization, support strata and the conditional cover theorem
@@ -20,6 +22,8 @@ degree at most one in every variable (`PolyMA`).
 Scope: a conditional cover; not an N2 classification. The images under `T₁₂` and the flip are
 not treated. Not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

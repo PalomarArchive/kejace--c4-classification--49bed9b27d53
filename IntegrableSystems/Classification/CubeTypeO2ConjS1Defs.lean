@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS
-import IntegrableSystems.Classification.CubeTypeO2PairTower
-import IntegrableSystems.Classification.CubeTypeCornerReversal
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS
+public import IntegrableSystems.Classification.CubeTypeO2PairTower
+public import IntegrableSystems.Classification.CubeTypeCornerReversal
 
 /-!
 # S1 (`ConjS1`): definitions (O2F-60)
@@ -12,6 +14,8 @@ the normal form `bRule` of a (B) blow-up rule (§40) and the cleared pair identi
 
 Not claimed: any theorem about these definitions.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

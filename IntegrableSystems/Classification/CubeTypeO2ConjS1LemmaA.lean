@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitIndepPar
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitIndepPar
 
 /-!
 # S1 sub-case (A): Lemma 14.1 and Theorem 40 as named Props (tickets O2F-67, O2F-69)
@@ -21,6 +23,8 @@ level point in sub-case (A) (`exitsIndep`, O2F-68), so it is not a hypothesis be
   and keeps GA, irreducibility, full support, order one and sub-case (A) (Prop 24.2 (A), O2F-27).
 * `s1NoA_of`: `PivotNormal → Thm40 → S1NoA`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

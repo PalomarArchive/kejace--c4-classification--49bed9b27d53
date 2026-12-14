@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateDescent
-import IntegrableSystems.Classification.O2DirectPhase3.CoprimePairBounds
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorLower
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorPrivateDescent
+public import IntegrableSystems.Classification.O2DirectPhase3.CoprimePairBounds
 
 /-!
 # Face-divisor annihilator and divisor degree bounds
@@ -29,6 +31,8 @@ define the annihilator
 No rationality or isomorphism of the face function field is asserted here.
 There are no imports from the excluded O2 classification routes.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

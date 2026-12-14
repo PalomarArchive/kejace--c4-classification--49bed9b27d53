@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Face.FaceDefs
-import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+module
+
+public import IntegrableSystems.Classification.O2Face.FaceDefs
+public import IntegrableSystems.Classification.O2Param.ParamSBKPRigidity
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
 
 /-!
 # O2-F: 8-Face Schwarzian BKP — Complete `sBKP^γ` Rigidity vs `PGL₂³` Two-Twist Family
@@ -25,6 +27,8 @@ We resolve the full 8-face non-autonomous 3D cube problem for level-twisted Schw
    Immediate corollary for 4-face opposite-equal `sBKPγ4System γ`:
    `GenericAgreeS (sBKPγ4System γ) ↔ ∀ ℓ, PEq (γ ℓ) (γ 0)`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Face
 

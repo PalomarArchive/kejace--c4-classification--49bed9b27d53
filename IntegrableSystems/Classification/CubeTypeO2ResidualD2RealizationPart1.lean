@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 
 /-!
 # Formal derivations, Taylor calculus, and moving-exit derivatives
@@ -7,6 +9,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 Part 1 of `CubeTypeO2ResidualD2Realization`. Defines formal level derivatives and Taylor
 extraction, then derives the moving-exit package.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Realization
 

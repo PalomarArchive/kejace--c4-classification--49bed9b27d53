@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeHomRedSqQuadInv
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedSqQuadInv
 
 /-!
 # Face pairings under two-parity pulls: homogeneity and stabilisers
@@ -10,6 +12,8 @@ face pairing under a two-parity slot datum (`A` on the even slots, `B` on the od
 stabiliser input for the upper bounds of the Q18 k2 stratum. No classification claim, not
 O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqStab
 

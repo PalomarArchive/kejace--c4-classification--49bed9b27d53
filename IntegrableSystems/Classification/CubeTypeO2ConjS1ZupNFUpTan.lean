@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
-import Mathlib.RingTheory.PowerSeries.Inverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ZupNFUp
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18Rule
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # S1.8: `K′ = 0` along `Ψ` gives the tangency relations of the upper 3-jet (O2F-83f, O2F-83g)
@@ -20,6 +22,8 @@ Tools: `ps_taylor1` (first-order Taylor coefficient of `aeval x H` in `K⟦s⟧`
 `clrPoly_map` (the cleared numerator under any `K`-algebra map with invertible denominators),
 `eq_zero_of_generic3`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

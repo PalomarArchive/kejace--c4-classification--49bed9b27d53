@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2Direct.FourCubeRat
-import Mathlib.RingTheory.Localization.AtPrime.Basic
+module
+
+public import IntegrableSystems.Classification.O2Direct.FourCubeRat
+public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-!
 # O2 Direct-Proof Phase 3 — `FaceLemmaAlg`: algebraic tools for the face lemma
@@ -24,6 +26,8 @@ Generic algebra used by the proof of the face lemma (`FaceLemma*.lean`, draft 1 
 Dependency discipline: ZERO import of `CubeTypeO2MainProof*`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob*`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceLemmaAux
 

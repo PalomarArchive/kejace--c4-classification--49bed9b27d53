@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJCert
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJCert
 
 /-!
 # Complete §37.3 rigidity for the exceptional `J` Hessian `K = (-1, 1; 1, 0)`
@@ -21,6 +23,8 @@ machinery in `CubeTypeO2ResidualInvariant`:
   (hessianW (-1) 1 1 0)` over any characteristic-zero field `L`, retaining the essential ordered
   same-function condition via `O2ResidualInvariant.cocycle_same_function_rigid`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantJ
 

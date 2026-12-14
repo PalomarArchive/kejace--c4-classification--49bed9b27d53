@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q5
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerProof
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16Sigma
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S17Q5
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm631TowerProof
 
 /-!
 # S1.7, Proposition 64.4 (`Prop64_4K`, O2F-82): the `κ`-branch
@@ -26,6 +28,8 @@ Proves **`prop64_4K`** (`Prop64_4K`): in `E₄` with `λ_s = 0` (`s ∈ {4, 5, 6
    - `family_cross_dom` forces `(∂_o k)(a₁, a₂, φ(a₂)) = 0` generically. Since `k = X_o · kB + kA` with
      `kA, kB` in `(X₀, X_s)` only and `φ` nonconstant, `kB = 0`, then `kA = 0`, so `k = 0` and `κ ≡ 0`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitData
-import IntegrableSystems.Classification.CubeTypeO2ConjSLead
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Exit
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1ExitData
+public import IntegrableSystems.Classification.CubeTypeO2ConjSLead
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Exit
 
 /-!
 # S1 sub-case (B): the Hessian normal form at `Φ` and the first pair (O2F-70, O2F-71)
@@ -30,6 +32,8 @@ is the exit at a point `a` with `eD(a) ≠ 0`, and `ε = ∇e(a)` (`ExitData.exi
 
 Not claimed: any classification of the pairs (Thm 48.2, 55.1) and the second pair.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

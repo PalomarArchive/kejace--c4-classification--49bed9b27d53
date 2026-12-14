@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeCrossInitialArithmetic
-import IntegrableSystems.Classification.CubeTypeSparseSupport
-import IntegrableSystems.Classification.CubeTypeHomCubicInitial
+module
+
+public import IntegrableSystems.Classification.CubeTypeCrossInitialArithmetic
+public import IntegrableSystems.Classification.CubeTypeSparseSupport
+public import IntegrableSystems.Classification.CubeTypeHomCubicInitial
 
 /-!
 # Formal-coefficient initial certificates for sparse cleared crosses
@@ -15,6 +17,8 @@ Scope: certificate infrastructure; excludes only the stated coordinate strata; n
 does not discharge `SupportCover`, no O2 or BHCC result; weight packets are external
 data, the Lean computation is the proof.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.TropicalCross
 

@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2W2Mob
-import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
-import IntegrableSystems.Classification.CubeTypeO2Thm5Family
-import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
-import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
-import IntegrableSystems.Classification.CubeTypeO2RootCalc
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2W2Mob
+public import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Family
+public import IntegrableSystems.Classification.CubeTypeO2Thm5Cases
+public import IntegrableSystems.Classification.CubeTypeO2ConjSFamily
+public import IntegrableSystems.Classification.CubeTypeO2RootCalc
 
 /-!
 # Common Möbius transport (ticket O2F-27)
@@ -33,6 +35,8 @@ slots, cleared) and what it preserves.
 
 Scope: transport infrastructure; no case of `ConjS1` or `ConjS2` is proved here.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjSInfra
 

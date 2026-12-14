@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
 
 /-!
 # Exact Global Solution Theory of the Seven Complementary Quartic Binomials and `∏ X − κ`
@@ -33,6 +35,8 @@ additive / tropicalization lifts in any `AddCommGroup G`.
    - `isAddBinomSol_15_iff`: exact complete additive/tropical general solution for `i = 15` in
      any `AddCommGroup G`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

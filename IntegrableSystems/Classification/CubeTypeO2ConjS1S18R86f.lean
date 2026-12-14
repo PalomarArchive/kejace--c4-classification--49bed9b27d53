@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18R86h
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin2
 
 /-!
 # S1.8, constant exit: case (L) gives `K ≡ 0` (O2F-86f)
@@ -18,6 +20,8 @@ review `o2-jet-tower-review-63-70.md` note 7.
 
 Not claimed: `LowNF` (O2F-83d), `Prop86_5Kp`, `Prop86_5C0`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

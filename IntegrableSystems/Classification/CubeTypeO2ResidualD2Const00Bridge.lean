@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaAssembly
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedBetaAssembly
 
 /-!
 # Bridge from `IsD2Const00Shape` to Constant-Exit Zero-Gradient Data
@@ -17,6 +19,8 @@ and `O2ResidualWeightedZeroGrad.false_of_goodRule_constantExit_zeroGrad`:
   every `GoodRule R` with `IsD2Const00Shape R` has `∃ y₀, HasLowerPivotNonzero R ∧
   HasDoublySingularUpperPivot R y₀ ∧ HasConstantExitZeroGrad R y₀`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

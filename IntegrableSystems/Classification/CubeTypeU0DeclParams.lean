@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeU0Separate
-import IntegrableSystems.Classification.CubeTypeU0DeclBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0Separate
+public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
 
 /-!
 # Parameters of the `U₀` families modulo the declared relation: the Miwa ratio
@@ -38,6 +40,8 @@ Scope: the Miwa family and necessity for the edge family (no edge sufficiency, n
 parameters, no Miwa iff across different translations, nothing about `MobEquiv`). Nothing here is a classification of the (1a) strata modulo `G`, a statement in total
 degree `≥ 3`, N2/O2-complete, or a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

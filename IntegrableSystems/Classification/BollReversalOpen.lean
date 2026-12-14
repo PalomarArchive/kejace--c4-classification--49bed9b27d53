@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.BollReversal
+module
+
+public import IntegrableSystems.Classification.BollReversal
 
 /-!
 # S3.N2-CAC (ii), even half: the reversal-good set is open
@@ -20,6 +22,8 @@ Blueprint chapter `Classification_BollReversalOpen`.
 Scope: openness and density from one point. Which `q` have a reversal-good point is the subject
 of `BollCornerDet`; nothing here classifies a quad. Not an N2, O2 or CAC result; BHCC stays open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

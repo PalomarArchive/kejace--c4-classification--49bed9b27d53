@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRootConstant
-import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAffineEnd
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotRootConstant
+public import IntegrableSystems.Classification.O2DirectPhase3.OneSlotAffineEnd
 
 /-!
 # Completion of the additive infinity-frame reduction
@@ -13,6 +15,8 @@ with its constancy theorem, this removes every mixed term involving slot 7
 and one of 4,5,6. This proves the additive case of dossier §10.7, after the
 common root has already been placed at infinity.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotAdditiveEnd
 

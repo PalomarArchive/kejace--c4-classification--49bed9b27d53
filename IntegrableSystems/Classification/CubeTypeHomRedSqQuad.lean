@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedEdgeQuad
-import IntegrableSystems.Classification.CubeTypeHomRedSqMono
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedEdgeQuad
+public import IntegrableSystems.Classification.CubeTypeHomRedSqMono
 
 /-!
 # Face pairings with quadratic content
@@ -13,6 +15,8 @@ stratum `l = ±1`, `αδ + βγ = 0`, `q` complement-symmetric or complement-ant
 (`SqNadm`). Not the declared classification of the kind (no iff modulo `U0DeclEquiv` here), not a
 classification of reducible forms, not O2-complete, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedSqQuad
 

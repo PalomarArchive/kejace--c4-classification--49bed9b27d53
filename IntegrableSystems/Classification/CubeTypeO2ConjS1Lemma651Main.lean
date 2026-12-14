@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Gauss
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651Gauss
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Pair
 
 /-!
 # S1.8: Lemma 65.1 (1), the exit is `ψ(a₁)` (O2F-83b, `Lemma65_1a`)
@@ -18,6 +20,8 @@ Proof, in the paper's order.
 
 * **`lemma65_1a`** (characteristic zero): `Lemma65_1a`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

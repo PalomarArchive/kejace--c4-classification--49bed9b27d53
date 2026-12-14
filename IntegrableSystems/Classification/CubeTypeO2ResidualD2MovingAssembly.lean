@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrder
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Cases
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2Complement
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2MovingSetup
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2FirstOrder
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Cases
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2Complement
 
 /-!
 # Unconditional Nonconstant-Exit D2 Exclusion (Theorem 18.3 and Corollary 18.4)
@@ -23,6 +25,8 @@ consequence excluding constant-exit degree-1/2 D2 shapes (**Corollary 18.4**,
 4. `CubeTypeO2ResidualD2Complement.d2_constPosD1_false_of_movingExcluded` transports the
    exclusion by vertex complementation (`revPoly`) to constant-exit D2 shapes with `1 ≤ deg(p)`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

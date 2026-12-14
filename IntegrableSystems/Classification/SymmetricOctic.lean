@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.PlusClass
-import Mathlib.Algebra.Polynomial.Eval.Defs
-import Mathlib.Algebra.Polynomial.Coeff
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+module
+
+public import IntegrableSystems.Classification.PlusClass
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 /-!
 # The fully symmetric multi-affine octic: exact probes toward Conjecture S8
@@ -25,6 +27,8 @@ For `α : Fin 9 → K` the symmetric octic is `Q_α(f) = ∑_{S ⊆ Fin 8} α_{|
 Scope: ingredients only. Not Conjecture S8, not necessity for general α (the
 generic-agreement → star bridge, gauge normalization, multiplicities 2–7 are open), not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SymmetricOctic
 

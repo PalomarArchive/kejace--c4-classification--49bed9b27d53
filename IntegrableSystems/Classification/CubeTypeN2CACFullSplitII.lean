@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeN2CACCover
-import IntegrableSystems.Classification.CubeTypeN2CACLeaves
-import IntegrableSystems.Classification.CubeTypeN2CACX2
-import IntegrableSystems.Classification.CubeTypeN2CACT1
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2CACCover
+public import IntegrableSystems.Classification.CubeTypeN2CACLeaves
+public import IntegrableSystems.Classification.CubeTypeN2CACX2
+public import IntegrableSystems.Classification.CubeTypeN2CACT1
 
 /-!
 # S3.N2-CAC (f): fully split slices — the case-II leaves
@@ -25,6 +27,8 @@ off the pole locus and extended by `eq_zero_of_eval_eq_zero_on_nonzero_locus`.
 Scope: case-II leaves in coefficient form and transport tools; no CAC, N2 or O2 classification,
 and not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

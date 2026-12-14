@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUnivariate
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphActivity
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactorAlg
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleUnivariate
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphActivity
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBFactorAlg
 
 /-!
 # Invertible Möbius graphs on the actual middle branch
@@ -14,6 +16,8 @@ graphs of invertible Möbius maps between slots 0 and 5. This does not
 identify those two maps, assert a diagonal-type placement, or supply
 the remaining coefficient normal form.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

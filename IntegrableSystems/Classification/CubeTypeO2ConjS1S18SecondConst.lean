@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondPat
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondDep
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondPat
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18SecondDep
 
 /-!
 # S1.8, O2F-86c `SecondPairConst`: assembly from the zero patterns
@@ -22,6 +24,8 @@ Lane L42 (hand-written below the generated part): `secondPairConst34`, `secondPa
 
 The generated part comes from `scripts/cas/o2-conjS1/s18/sp2gen/gendisp.py`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

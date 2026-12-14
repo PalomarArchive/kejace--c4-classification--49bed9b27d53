@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSpace
-import IntegrableSystems.Classification.O2DirectPhase3.DiagTwoSlices
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootSpace
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagTwoSlices
 
 /-!
 # Four-coordinate representations of odd multi-affine sections
@@ -12,6 +14,8 @@ The sixteen coefficients here are extracted from the actual polynomial. They
 connect elementary interpolation to the section-space API, without assuming
 the diagonal-root dimension bound.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.DiagTwoSlices
 

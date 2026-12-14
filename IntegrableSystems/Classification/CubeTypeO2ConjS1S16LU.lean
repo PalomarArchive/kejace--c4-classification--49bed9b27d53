@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
-import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1KZero
 
 /-!
 # S1.6, case (U) of Theorem 57.1 (lane L33, leaf `Thm57U` of `s1_6_of`)
@@ -22,6 +24,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §45 (Proposition 45.2 (2), Lemma 4
 
 Not claimed: `Thm57UK`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1FirstBridge
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1FirstBridge
 
 /-!
 # S1.8: the first pair bridge for every pair of upper faces (lane L32)
@@ -15,6 +17,8 @@ tower for every `(i, j)`, and `pairTower_next7` gives the cleared first pair for
 * `PolarConsAll`: `PolarCons` for every pair `(i, j)`.
 * **`firstPairBridgeAll`** (characteristic zero): `FirstPairBridgeAll`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

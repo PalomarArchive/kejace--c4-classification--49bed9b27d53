@@ -1,11 +1,13 @@
-import IntegrableSystems.Examples.MultiplicativeMixedDifference
-import IntegrableSystems.Cube.Basic
-import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
-import Mathlib.Algebra.MvPolynomial.Funext
-import IntegrableSystems.Classification.SchwarzianBKP.Defs
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.Algebra.MvPolynomial.Nilpotent
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+module
+
+public import IntegrableSystems.Examples.MultiplicativeMixedDifference
+public import IntegrableSystems.Cube.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import IntegrableSystems.Classification.SchwarzianBKP.Defs
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 
 /-!
 # The BHCC specification
@@ -50,6 +52,8 @@ Schwarzian BKP equation (`not_isBHCCPoly_sbkpLift`). Both controls still fail
 Nothing in this file is a BHCC solution. A positive claim must prove `IsBHCCPoly` (or
 `IsBHCCStrictPoly`) and state its flags.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.BHCC
 

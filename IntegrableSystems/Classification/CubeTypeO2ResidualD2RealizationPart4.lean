@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart3
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart3
 
 /-!
 # Outer-edge Möbius bridges and middle-edge rigidity
@@ -6,6 +8,8 @@ import IntegrableSystems.Classification.CubeTypeO2ResidualD2RealizationPart3
 Part 4 of `CubeTypeO2ResidualD2Realization`. Constructs the outer-edge realizations and proves
 degree-one rigidity for the middle edge.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualD2Realization
 

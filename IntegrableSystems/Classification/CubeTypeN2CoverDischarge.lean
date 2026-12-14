@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2Cover
-import IntegrableSystems.Classification.CubeTypeN2T1Close
-import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Cover
+public import IntegrableSystems.Classification.CubeTypeN2T1Close
+public import IntegrableSystems.Classification.CubeTypeN2MiddleConverse
 
 /-!
 # The N2 cover with the support and middle-stratum obligations discharged
@@ -18,6 +20,8 @@ classification of the strata `u ∈ {0, 1, 2, 3}`) as a hypothesis.
 Scope: the hypotheses `u = 0, 1, 3` are open; this is a conditional cover, not an N2
 classification. Forward test only; not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.FracPDeriv
-import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
-import IntegrableSystems.Classification.CubeTypeFirstOrderStarCycle
+module
+
+public import IntegrableSystems.Classification.O2Direct.FracPDeriv
+public import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
+public import IntegrableSystems.Classification.CubeTypeFirstOrderStarCycle
 
 /-!
 # Generic 4-cube solutions in the rational function field `RatF (Fin 11) K`
@@ -9,6 +11,8 @@ Shared algebraic infrastructure for the direct O2 classification programme (`Zer
 and `ParityRank2`). Zero dependency on `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

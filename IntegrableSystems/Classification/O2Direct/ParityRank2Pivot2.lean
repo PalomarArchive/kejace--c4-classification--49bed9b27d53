@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
-import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
+public import IntegrableSystems.Classification.O2Direct.IrrClassHelpers
 
 /-!
 # O2-PAR2 Case 2 (`s₀ = 2` or `s₇ = 2`): Direct Exclusion
@@ -13,6 +15,8 @@ all have total degree `≤ 2` and a nonzero coefficient of `X 4`, `X 5`, or `X 6
 immediately contradicting `slopePoly_mem_span_of_genericAgree` (which requires
 `slopePoly P ∈ span {1, X 0, X 2}`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

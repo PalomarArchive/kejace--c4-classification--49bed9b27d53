@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariant
 
 /-!
 # Exact `ℤ[t]` left-inverse certificate for the parameter-uniform `J` family (`K = (-1, 1; 1, t)`)
@@ -18,6 +20,8 @@ Specializing to any `[CommRing L]` and `t : L` yields `liftTMat_mul_blockDiffMat
 left-inverse certificate required by `CubeTypeO2ResidualInvariantJacobianRank` and
 `CubeTypeO2ResidualInvariantJFamily`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantJFamily
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LC
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56g
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S16LC
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lin56g
 
 /-!
 # S1.6: Theorem 57.1, case (L), off the singular sub-branches (`Thm57LReg`; O2F-81, lane L50)
@@ -17,6 +19,8 @@ Jet tower `docs/conjectures/o2-jet-tower.md` §57, Theorem 57.1 (L).
 * **`s1_6_of_L`**: `S1_6` from `Thm55Excl`, `Thm57U`, `Prop63_2R`, `Prop63_3R`, `Thm63_1` (with
   `thm57LReg` and `lemma56_3g`).
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

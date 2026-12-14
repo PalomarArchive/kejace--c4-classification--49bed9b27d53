@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranch
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranch
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
 
 /-!
 # Phase 3 (`W2RootRigidBase`): the tools of the 4-cube slice argument for root rigidity
@@ -25,6 +27,8 @@ pairs through the Boolean homogenization `homog (evalP P) n d`, which is affine 
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

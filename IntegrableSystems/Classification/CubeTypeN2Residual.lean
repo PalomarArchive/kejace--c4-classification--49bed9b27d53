@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2Coincide
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Coincide
 
 /-!
 # N2 support `{1, …, 7}`: the exact residual and top slopes in slot 2
@@ -19,6 +21,8 @@ Scope: exclusion over infinite fields for irreducible multi-affine `R` with supp
 `{1, …, 7}` and top slope in `X₂` only; every other top slope stays open. Not an N2
 classification, not O2, not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

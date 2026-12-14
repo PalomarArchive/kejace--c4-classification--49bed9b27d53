@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedNormal
-import IntegrableSystems.Classification.CubeTypeO2ConjS2Sigma
-import IntegrableSystems.Classification.CubeTypeReversalTransport
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedNormal
+public import IntegrableSystems.Classification.CubeTypeO2ConjS2Sigma
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
 
 /-!
 # No singleton difference factor for good rules (tower Lemma 111.1) and factor-free exclusion
@@ -36,6 +38,8 @@ R.vars = Finset.univ ∧ GenericAgree (evalP R)`), this module proves:
    - Eliminates `NoSingletonDiffFactor (evalAtExit R y₀)` from
      `O2ResidualWeightedNormal.false_of_constantExit_zeroGrad_of_noDiffFactor`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeightedFactors
 

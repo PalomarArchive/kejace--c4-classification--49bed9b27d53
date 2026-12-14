@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinateRoots
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorCoordinateRoots
 
 /-!
 # Independence for comparing the third and fourth upper cubes
@@ -12,6 +14,8 @@ are independent on any prime divisor with active x12. This is
 the comparison Jacobian in Lemma 3 of the reviewed private-graph proof.
 It does not by itself prove that the common output descends to two inputs.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

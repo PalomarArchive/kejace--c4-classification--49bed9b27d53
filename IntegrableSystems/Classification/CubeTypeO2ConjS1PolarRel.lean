@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm48Pair
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Zup
 
 /-!
 # S1: pair relations at points for general rules, and the first pair `PolarCons` (O2F-86a/b infra)
@@ -20,6 +22,8 @@ applies to the pair-level Props 86a–86d of `docs/formalization/o2-conjS-S18-ti
 
 Not claimed: any of the Props 86a–86d.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

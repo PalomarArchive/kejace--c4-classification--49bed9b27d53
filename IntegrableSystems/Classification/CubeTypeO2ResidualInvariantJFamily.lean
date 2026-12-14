@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJacobianRank
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJFamilyCert
-import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJ
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJacobianRank
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJFamilyCert
+public import IntegrableSystems.Classification.CubeTypeO2ResidualInvariantJ
 
 /-!
 # Parameter-uniform rigidity for the `J` Hessian family `K = (-1, 1; 1, t)` (`t ≠ -1`)
@@ -26,6 +28,8 @@ Notes: `docs/conjectures/o2-rds-astra.md` §37.2–§37.3 (Proposition 37.1, `J`
      `hessianJUniform_scaleTail3_weighted_proportional`, supporting `ReducedShape` projective
      coefficients.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualInvariantJFamily
 

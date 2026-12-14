@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
 
 /-!
 # Theorem 10 (d), (e): the level-scaling layer (tickets O2F-22, O2F-23)
@@ -20,6 +22,8 @@ transports the pair to the *stage frame*, applies `G₅`, and brings the rigidit
 
 Not claimed: any stage fact (see `CubeTypeO2Thm12PairD`).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12PairLevel
 

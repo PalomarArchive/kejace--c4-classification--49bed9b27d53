@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2SepLevelTwist
-import IntegrableSystems.Classification.CubeTypeQuarticBinomialPm
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2SepLevelTwist
+public import IntegrableSystems.Classification.CubeTypeQuarticBinomialPm
 
 /-!
 # Separation inputs for the quartic declared list: binomials and the Schwarzian BKP class
@@ -22,6 +24,8 @@ scalars). This module proves `SeparationInputs` for this sublist with an explici
 Not claimed: the other families of the list (linear, Miwa, edge quadrics, affine, `∏X − κ`), the
 guarded sector, O2-E2 on the whole list, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SepQuartic
 

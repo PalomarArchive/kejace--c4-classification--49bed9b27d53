@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsFam
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1TopsFam
 
 /-!
 # S1.8: configurations with two exact upper tops in the cross-ratio family (lane L25)
@@ -15,6 +17,8 @@ factor is shown nonzero by a specialisation to the level-one diagonal, where the
 
 Axioms: `propext`, `Classical.choice`, `Quot.sound`.
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

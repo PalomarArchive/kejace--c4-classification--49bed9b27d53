@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS14
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigidS14
 
 /-!
 # Phase 3 (`W2RootRigidR2`): lemmas G4, G5 and the rigidity of `r₂`
@@ -15,6 +17,8 @@ Lane P6 (`docs/conjectures/o2-direct-phase3.md` §5.4).
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

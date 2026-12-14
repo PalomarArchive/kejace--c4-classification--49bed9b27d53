@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
-import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
-import IntegrableSystems.Classification.CubeTypeReversalTransport
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Pivot
+public import IntegrableSystems.Classification.O2Direct.ParityRank2Mob
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
 
 /-!
 # Rational calculus, rank-two kernels, and support {4, 6}
@@ -8,6 +10,8 @@ import IntegrableSystems.Classification.CubeTypeReversalTransport
 Part 1 of `ParityRank2Case2`. Helpers live in `ParityRank2Case2Proof`; the original public theorem
 retains its namespace and signature.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Direct
 

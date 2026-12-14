@@ -1,7 +1,9 @@
-import IntegrableSystems.Classification.CubeTypeCertificates
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.RingTheory.Algebraic.Integral
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import IntegrableSystems.Classification.CubeTypeCertificates
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.RingTheory.Algebraic.Integral
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # A rational self-map of affine space with a generic left inverse is dominant
@@ -26,6 +28,8 @@ independent. No assumption on the characteristic.
 
 Scope: a general algebraic lemma, not a statement about cube rules.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.RatDominance
 

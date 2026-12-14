@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeHomRedVertex
-import IntegrableSystems.Classification.CubeTypeHomRedFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeHomRedVertex
+public import IntegrableSystems.Classification.CubeTypeHomRedFactor
 
 /-!
 # Linear content rigidity: the vertex kernel with any linear content and the edge kernel
@@ -33,6 +35,8 @@ Scope: kinds of the reducible list (vertex kernel × any nonzero linear content;
 classification of reducible forms (square kernels, other edges, higher-degree content stay open),
 not O2-complete, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedLinPull
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Lemma651
 
 /-!
 # S1.8, constant exit: Remark 47.1 at the rule (O2F-86h)
@@ -23,6 +25,8 @@ Hence `F_{vs} ≡ 0`, `κ = 0`, and the lower 2-jet is `X₇·λ`.
 
 The only open input is `LowNF` (O2F-83d).
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1PolarRel
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
 
 /-!
 # S1.8, second pair: the pair cross polynomial as homogenized tops (O2F-86c/d infra)
@@ -20,6 +22,8 @@ upper rule enters only through its homogenized values on the upper faces.
 
 Not claimed: `SecondPairConst`, `SecondPairMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

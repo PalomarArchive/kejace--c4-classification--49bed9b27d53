@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRatioPullback
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorRatioPullback
 
 /-!
 # Private velocities on the three-slot main branch
@@ -13,6 +15,8 @@ Since it belongs to K(x34,y234), comparison of derivations forces both
 private lower velocities to be nonzero. This is the direction of the
 activity dichotomy needed for private-graph Theorem A.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

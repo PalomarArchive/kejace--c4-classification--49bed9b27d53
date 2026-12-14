@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAnnihilatorSupport
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorAnnihilatorSupport
 
 /-!
 # Actual one-variable descent at both stages
@@ -12,6 +14,8 @@ with their root identities and ambient annihilator divisibilities. Under
 no E2 both pairs omit their second variable. This applies the same main
 support theorem to the actual transferred graph, not an arbitrary factor.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

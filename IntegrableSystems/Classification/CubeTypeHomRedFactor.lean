@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeU0DeclParams
+module
+
+public import IntegrableSystems.Classification.CubeTypeU0DeclParams
 
 /-!
 # Cube pullbacks of products on disjoint slots and free slots
@@ -16,6 +18,8 @@ Blueprint chapter `Classification_CubeTypeHomRedFactor` (queue Q18 infrastructur
 Scope: infrastructure only (face pullbacks, factorwise pullback identities, free slots). No
 classification statement, not a BHCC statement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.HomRedFactor
 

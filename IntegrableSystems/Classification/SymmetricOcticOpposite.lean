@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.SymmetricOcticBridges
+module
+
+public import IntegrableSystems.Classification.SymmetricOcticBridges
 
 /-!
 # The opposite slice of the symmetric octic: normalized `β = 0`
@@ -19,6 +21,8 @@ Scope: the normalized gauge `α₀ = α₂ = 0`, `α₁ = 1` only. The gauge red
 `β·O`, the root-order strata and the S3.S iff are open; `GenericAgree` is never transported along
 a gauge here. Not BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.SymmetricOctic
 
@@ -85,9 +89,6 @@ private theorem sum_eq_hv : ∀ (k : ℕ) (β : ℕ → A) (n d : Fin k → A),
     · refine sum_congr rfl fun T _ ↦ ?_
       rw [card_insert_of_notMem (by simp)]
       simp [card_map]; ring
-
-/-- The coefficient vector extended by zero to `ℕ`. -/
-private def extend (a : Fin 9 → A) (k : ℕ) : A := if h : k < 9 then a ⟨k, h⟩ else 0
 
 end Eval
 

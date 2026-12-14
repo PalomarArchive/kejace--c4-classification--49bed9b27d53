@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphTransfer
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphActivity
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleGraphTransfer
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorGraphActivity
 
 /-!
 # First-input activity of the middle private graph
@@ -12,6 +14,8 @@ Original h not dividing D2 makes the raw3 derivative of lower2 nonzero.
 Its root and raw6 are therefore independent, so the transferred graph
 must use its first input. The proof is in the original middle placement.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 

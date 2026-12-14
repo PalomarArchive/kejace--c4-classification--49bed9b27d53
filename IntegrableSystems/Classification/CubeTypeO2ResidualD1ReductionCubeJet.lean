@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionJet
-import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ResidualD1ReductionJet
+public import IntegrableSystems.Classification.CubeTypeO2ResidualWeightedCube
 
 /-!
 # Actual rational cube-jet transverse-pivot bridge (Lemma 19.1 on `GoodRule`)
@@ -42,6 +44,8 @@ Designed to be reusable by both the D1 lane (§§20–21) and the beta lane:
    - `false_of_goodRule_jet20_4` (`(0, r, 0; u, w, v)`, `r ≠ 0`, `u ≠ 0 ∨ w ≠ 0 ∨ v ≠ 0`, `α₀ ≠ 0`)
    - `false_of_goodRule_jet21_1` (`(κ, 0, 0; u, w, v)`, `u + w + v = 0`, `u ≠ 0 ∨ w ≠ 0 ∨ v ≠ 0`, `α₀ ≠ 0`)
 -/
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 

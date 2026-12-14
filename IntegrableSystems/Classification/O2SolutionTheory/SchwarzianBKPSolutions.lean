@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2SolutionTheory.Basic
-import IntegrableSystems.Classification.SchwarzianBKP.Consistency
+module
+
+public import IntegrableSystems.Classification.O2SolutionTheory.Basic
+public import IntegrableSystems.Classification.SchwarzianBKP.Consistency
 
 /-!
 # Solution Theory of the Discrete Schwarzian BKP Equation and All Level Twists `sBKP^γ`
@@ -56,6 +58,8 @@ family `sBKPc τ = sBKPγ (1, τ, 0, 1)`.
    * `sBKP0_oneSoliton_autoBacklund`, `BKPmu_oneSoliton_autoBacklund`,
      `sBKPc_two_mul_oneSoliton_autoBacklund`: explicit global auto-Bäcklund pairs of 1-solitons.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2SolutionTheory
 

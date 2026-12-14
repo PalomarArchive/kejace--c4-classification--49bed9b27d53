@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymMiwa
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymEdge
-import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymBinom
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymMiwa
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymEdge
+public import IntegrableSystems.Classification.CubeTypeO2Thm12LevSymBinom
 
 /-!
 # `Thm12Close` holds (T12.10–T12.12)
@@ -19,6 +21,8 @@ column").
 
 Not claimed: `Thm12Pair`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm12LevSym
 

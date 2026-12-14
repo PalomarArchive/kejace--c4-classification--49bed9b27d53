@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Lin
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1Thm55Lin
 
 /-!
 # Theorem 55.1: Steps 0 and 1 (O2F-75)
@@ -18,6 +20,8 @@ the lower rule, and `λ ∤ S`, i.e. `λ_c ∤ S_c` for every cube):
 
 Not claimed: Theorem 55.1 itself.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1.T55
 

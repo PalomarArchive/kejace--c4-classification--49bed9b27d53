@@ -1,10 +1,12 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS
-import IntegrableSystems.Classification.CubeTypeO2PairTower
-import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
-import IntegrableSystems.Classification.CubeTypeReversalTransport
-import IntegrableSystems.Classification.CubeTypeU0DeclConverse
-import IntegrableSystems.Classification.CubeTypeDeclSound
-import IntegrableSystems.Classification.CubeTypeO2PoleLemmas
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS
+public import IntegrableSystems.Classification.CubeTypeO2PairTower
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeReversalTransport
+public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
+public import IntegrableSystems.Classification.CubeTypeDeclSound
+public import IntegrableSystems.Classification.CubeTypeO2PoleLemmas
 
 /-!
 # Conjecture S, order two (`ConjS2`): definitions and named propositions
@@ -13,6 +15,8 @@ Ticket O2F-35 of `docs/formalization/o2-tickets.json`. Only definitions and name
 (Lemma 18.3, Lemma 19.6, Theorem 15, Case J, Propositions 19.1, Theorems 16, 17, 110.2, 110.3,
 Case Sigma); none is claimed here. Other lanes import this module and prove the statements.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS2
 

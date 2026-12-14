@@ -2,9 +2,11 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.NoE3Face
-import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
-import Mathlib.Algebra.MvPolynomial.Nilpotent
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Face
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceLemmaAlg
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # The NoE3 slope is irreducible
@@ -18,6 +20,8 @@ is irreducible and contains all seven input coordinates.
 This is a structural consequence of existing Branch B hypotheses, not
 closure of the face-type or diagonal-root obligations.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.NoE3IrreducibleSlope
 

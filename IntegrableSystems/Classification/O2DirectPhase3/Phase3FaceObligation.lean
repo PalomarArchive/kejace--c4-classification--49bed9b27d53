@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.DiagRootsClosed
-import IntegrableSystems.Classification.O2DirectPhase3.Phase3TwoObligations
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.DiagRootsClosed
+public import IntegrableSystems.Classification.O2DirectPhase3.Phase3TwoObligations
 
 /-!
 # Independent O2 Path A modulo face-type reduction
@@ -12,6 +14,8 @@ Diagonal-root closure is now supplied by the pure-algebra theorem
 `DiagRootClosure.diagRootsClosed`. The only remaining input of this assembly
 is `BranchBFaceTypeProp`. These conditional theorems do not prove that input.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

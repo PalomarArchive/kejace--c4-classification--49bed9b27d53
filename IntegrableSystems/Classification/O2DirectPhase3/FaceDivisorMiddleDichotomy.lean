@@ -2,8 +2,10 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleNormalForm
-import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphOrbit
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.FaceDivisorMiddleNormalForm
+public import IntegrableSystems.Classification.O2DirectPhase3.MiddleGraphOrbit
 
 /-!
 # Actual fixed or two-cycle middle graph alternative
@@ -12,6 +14,8 @@ The same-branch successor is applied twice. Polynomial normal forms and
 the D6 degree budget close the nonfixed orbit after two steps. The fixed
 alternative retains the exact annihilator required by literal reflection.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.FaceDivisor
 open Function Finset MvPolynomial O2Direct FaceLemmaAux DiagTypeAux

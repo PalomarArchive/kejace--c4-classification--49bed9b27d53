@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.O2Direct.ParityRank2
-import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+module
+
+public import IntegrableSystems.Classification.O2Direct.ParityRank2
+public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
 
 /-!
 # Phase 3 (`W2BlowupBase`): The 64-Dimensional Space `W₂ = E₈ ⊗ O₈` and Canonical Decomposition
@@ -27,6 +29,8 @@ Foundation for the zero-Singular, pure-kernel 3-vertex blowup classification of
 Dependency discipline: ZERO import of `CubeTypeO2MainProof`, `CubeTypeO2ConjS*`,
 `CubeTypeO2Residual*`, or `CubeTypeO2CommonMob`.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3
 

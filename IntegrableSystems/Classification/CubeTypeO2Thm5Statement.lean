@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeO2GuardPoleSquare
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2GuardPoleSquare
 
 /-!
 # The `thm5` input of the O2 assembly: the literal form is false; the class form
@@ -31,6 +33,8 @@ closed under declared equivalence.
 
 Not claimed: any of the four inputs, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2Thm5Statement
 

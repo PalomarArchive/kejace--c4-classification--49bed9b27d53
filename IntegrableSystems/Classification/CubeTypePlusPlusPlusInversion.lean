@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypePlusPlusPlusQuartic
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+
+public import IntegrableSystems.Classification.CubeTypePlusPlusPlusQuartic
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # The class `(+++)`: alternating inversion and the last quartic branch
@@ -19,6 +21,8 @@ import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 Scope: HC4 for quartic slices only. The ends, the root patterns, the `(+++)` cover, O2 and BHCC
 are open. Nothing here is a BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

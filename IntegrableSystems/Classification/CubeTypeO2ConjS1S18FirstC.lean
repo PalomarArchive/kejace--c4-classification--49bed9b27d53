@@ -1,9 +1,11 @@
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCN
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC1
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC2
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC3
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCA
-import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCN
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC1
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC2
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstC3
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18FirstCA
+public import IntegrableSystems.Classification.CubeTypeO2ConjS1S18
 
 /-!
 # S1.8, first pair, constant exit (O2F-86a): assembly over the lower zero patterns
@@ -24,6 +26,8 @@ quantities and nonzero linear forms in `κ` gives `𝒜(u_f) ≠ 0`, and the coe
 linear equations on `κ′`. A case split on linear forms in `κ` (found by the generator) closes each
 pattern.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ConjS1
 

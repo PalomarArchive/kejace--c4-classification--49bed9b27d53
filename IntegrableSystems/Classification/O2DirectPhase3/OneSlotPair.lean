@@ -2,7 +2,9 @@
 Copyright (c) 2026 DDG Project. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
+module
+
+public import IntegrableSystems.Classification.O2DirectPhase3.BranchBOneSlot
 
 /-!
 # The algebraic pair lemma for one-slot split determinants
@@ -13,6 +15,8 @@ multiplicative frames, their vanishing coefficients force the two normal forms
 of reviewed dossier §10.4. These are algebraic statements over a domain, before
 the separate projective root normalization.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2DirectPhase3.OneSlotPair
 

@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeN2MiddleNec
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2MiddleNec
 
 /-!
 # N2 middle square: the pencil step (normal forms from the flattening identities)
@@ -28,6 +30,8 @@ Scope: necessity only (GenericAgree ⇒ `MidNF` on `{2, 4, 6, 7}`). No converse,
 domains, no separation of the five families; the middle stratum is not classified; N2, O2 and
 BHCC stay open.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 

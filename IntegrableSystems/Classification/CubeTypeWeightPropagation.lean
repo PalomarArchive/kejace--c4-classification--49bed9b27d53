@@ -1,4 +1,6 @@
-import IntegrableSystems.Classification.CubeTypeConjEFactor
+module
+
+public import IntegrableSystems.Classification.CubeTypeConjEFactor
 
 /-!
 # O2: weight propagation through the 4-cube (Theorems 10 and 10′)
@@ -34,6 +36,8 @@ other lower cubes) needs generic agreement of the reversed rule `R(X₇₋ᵢ)`,
 available in Lean. Theorem 10′ is formalized for one unconstrained lower cube with `t_L = 1`.
 No classification statement by itself; not C3, not O2, no BHCC result.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.WeightPropagation
 

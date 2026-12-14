@@ -1,8 +1,10 @@
-import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-import Mathlib.RingTheory.PowerSeries.Basic
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.Algebra.Divisibility.Units
-import Mathlib.Tactic
+module
+
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.Algebra.Divisibility.Units
+public import Mathlib.Tactic
 
 /-!
 # Weighted finite Taylor obstruction for R-ds (§38)
@@ -34,6 +36,8 @@ has leading `ε`-term `ε^(w i) · W l i` and strictly higher `ε`-order correct
   `false_of_weightedCross_of_isRelPrime`): if `IsRelPrime A B` and `eval 0 A = 0`, then
   `B = C c * A` is impossible.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualWeighted
 

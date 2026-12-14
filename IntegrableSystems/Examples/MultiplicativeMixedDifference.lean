@@ -1,6 +1,8 @@
-import IntegrableSystems.Examples.MixedDifference
-import IntegrableSystems.Classification.Multiaffine
-import IntegrableSystems.Classification.PlusClass
+module
+
+public import IntegrableSystems.Examples.MixedDifference
+public import IntegrableSystems.Classification.Multiaffine
+public import IntegrableSystems.Classification.PlusClass
 
 /-!
 # The all-dimensional multiplicative mixed-difference control
@@ -21,6 +23,8 @@ Hence it is a consistent, uniquely solvable, nonlinear multi-affine equation in 
 that reduces to dimension `n − 1`; any essential-dimension clause must reject it explicitly.
 This is a specification control: it is not a BHCC result and not an essential-dimension decision.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.MultiplicativeMixedDifference
 

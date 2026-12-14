@@ -1,5 +1,7 @@
-import IntegrableSystems.Classification.CubeTypeO2ListMiwa
-import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
+module
+
+public import IntegrableSystems.Classification.CubeTypeO2ListMiwa
+public import IntegrableSystems.Classification.CubeTypeN2HomQuadRed
 
 /-!
 # Rank-one affine members of the expected O2 list are pole-rich
@@ -15,6 +17,8 @@ Notes `docs/conjectures/o2-mixed-content-cover.md` §12.
 
 Not claimed: edge quadrics, O2, BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ListAffine
 

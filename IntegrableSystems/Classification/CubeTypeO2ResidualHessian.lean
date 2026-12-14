@@ -1,5 +1,7 @@
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Tactic
 
 /-!
 # The four-cubic Hessian split in the zero-gradient R-ds branch
@@ -8,6 +10,8 @@ The scalar algebra in `docs/conjectures/o2-rds-astra.md` §§35.2, 36 and 42.3.
 The field elements may belong to the function field of generic level parameters.
 No algebraic closure or characteristic assumption is used in the scalar alternatives.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType.O2ResidualHessian
 

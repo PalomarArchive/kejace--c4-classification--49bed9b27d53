@@ -1,6 +1,8 @@
-import IntegrableSystems.Classification.CubeTypeN2Products
-import IntegrableSystems.Classification.CubeTypeTauBKP
-import IntegrableSystems.Classification.CubeTypeSymmetry
+module
+
+public import IntegrableSystems.Classification.CubeTypeN2Products
+public import IntegrableSystems.Classification.CubeTypeTauBKP
+public import IntegrableSystems.Classification.CubeTypeSymmetry
 
 /-!
 # N2: generic agreement under cube symmetries
@@ -24,6 +26,8 @@ Consequently a symmetry reduction in the N2 strata may use the order reversal `�
 `T₁₂` do not preserve generic agreement. Scope: the forward test; not an N2 cover, not O2, not
 BHCC.
 -/
+
+@[expose] public section
 
 namespace IntegrableSystems.CubeType
 
