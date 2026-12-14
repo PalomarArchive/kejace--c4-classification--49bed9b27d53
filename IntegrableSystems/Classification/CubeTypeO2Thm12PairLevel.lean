@@ -134,11 +134,11 @@ structure StageData (cZ : Fin 8 → ℤ) (Plo Pup : MvPolynomial (Fin 8) K) : Pr
   hgu : ∀ v, grad Pup 0 v = (cZ v : K)
   hT : PairTower Plo Pup
 
-/-- A diagonal pair `(R, R)` of a rule in `IrrClass` is consistent. -/
+/-- A generically agreeing rule gives a consistent diagonal pair. -/
 theorem pairTower_diag [IsAlgClosed K] [CharZero K] {R : MvPolynomial (Fin 8) K} (hR : PolyMA R)
-    (hI : IrrClass R) (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) R = 0) : PairTower R R := by
+    (hI : GenericAgree (evalP R)) (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) R = 0) : PairTower R R := by
   have : Infinite K := IsAlgClosed.instInfinite
-  have hT := pairTower_of_frame hR (genericAgree_of_irrClass hI) (fun _ ↦ 0) (by simpa using h0)
+  have hT := pairTower_of_frame hR hI (fun _ ↦ 0) (by simpa using h0)
     (by simpa using h0)
   have e : trAt (fun _ ↦ (0 : K)) R = R := by
     rw [trAt]; simpa using cubePull_id hR

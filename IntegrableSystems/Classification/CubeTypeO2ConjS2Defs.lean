@@ -2,7 +2,7 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeO2ConjS
 public import IntegrableSystems.Classification.CubeTypeO2PairTower
-public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwistCore
 public import IntegrableSystems.Classification.CubeTypeReversalTransport
 public import IntegrableSystems.Classification.CubeTypeU0DeclConverse
 public import IntegrableSystems.Classification.CubeTypeDeclSound

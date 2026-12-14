@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeSymmetryCore
 public import IntegrableSystems.Classification.CubeTypeCertificates
 public import IntegrableSystems.Classification.PlusClass
 public import Mathlib.Algebra.Polynomial.Roots

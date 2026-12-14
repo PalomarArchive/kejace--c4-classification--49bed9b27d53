@@ -7,7 +7,7 @@ public import IntegrableSystems.Classification.CubeTypeN2CACMonomial
 public import IntegrableSystems.Classification.CubeTypeU0EdgeQuad
 public import IntegrableSystems.Classification.CubeTypeU0Top
 public import IntegrableSystems.Classification.CubeTypeTauBKP
-public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeSymmetryCore
 public import IntegrableSystems.BHCC.MultiaffineFactor
 
 /-!

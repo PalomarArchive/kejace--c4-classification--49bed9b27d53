@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeO2Thm5Normal
-public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 
 /-!
 # Theorem 5: the list members of the sign-character cases in `IrrClass`

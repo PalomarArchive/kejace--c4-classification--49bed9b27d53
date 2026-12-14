@@ -2,7 +2,7 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairGauge
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairComb
-public import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRig
+public import IntegrableSystems.Classification.CubeTypeO2Thm5ParamRigCore
 
 /-!
 # Theorem 10: level Möbius maps on pairs, and pair rigidity from kernel certificates (T12.3, T12.4)

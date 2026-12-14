@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 public import IntegrableSystems.Classification.CubeTypeO2ProdMerge
 public import IntegrableSystems.Classification.CubeTypeU0R2
 public import IntegrableSystems.Classification.CubeTypeFirstOrder

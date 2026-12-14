@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgreeCore
 public import IntegrableSystems.Classification.CubeTypeU0DeclModuli
 public import IntegrableSystems.Classification.CubeTypeHomRedKindVertex
 public import IntegrableSystems.Classification.CubeTypeHomogeneousProbes

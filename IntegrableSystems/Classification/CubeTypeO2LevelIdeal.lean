@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2MainConditional
+public import IntegrableSystems.Classification.CubeTypeO2MainConditionalCore
 
 /-!
 # The level ideal, and Theorem 13 of the jet tower

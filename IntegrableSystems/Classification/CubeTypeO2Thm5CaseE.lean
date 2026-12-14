@@ -1,5 +1,7 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2Thm12SharedDefs
 public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
 public import IntegrableSystems.Classification.CubeTypeO2Thm5LowCBS4
 public import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
@@ -29,9 +31,6 @@ open O2MainConditional O2Thm5Segre O2Thm5Cases O2Thm5Family O2Thm5Normal O2Thm5I
   O2Thm5Statement O2Thm5KernelBridge O2Thm5SignCase
 open CubicFamilies (sparseEquation)
 
-/-- The first jet at the checkerboard. -/
-def cZe : Fin 8 → ℤ := ![-1, 1, 1, 1, -1, -1, -1, 1]
-
 def lit2e : List (List (Fin 8) × FPoly) := [([0, 1], [(1, [(3, 1)])]), ([0, 2], [(1, [(5, 1)])]), ([0, 3], [(1, [(9, 1)])]), ([0, 4], []), ([0, 5], [(1, [(33, 1)])]), ([0, 6], [(1, [(65, 1)])]), ([0, 7], [(8, [(3, 1)]), (2, [(5, 1)]), (2, [(9, 1)]), (2, [(33, 1)]), (-4, [(65, 1)]), (-3, [(66, 1)])]), ([1, 2], [(-2, [(3, 1)]), (-2, [(5, 1)])]), ([1, 3], [(-2, [(3, 1)]), (-2, [(9, 1)]), (-1, [(33, 1)])]), ([1, 4], [(1, [(5, 1)])]), ([1, 5], [(1, [(9, 1)])]), ([1, 6], [(1, [(66, 1)])]), ([1, 7], [(-6, [(3, 1)]), (-2, [(5, 1)]), (-2, [(9, 1)]), (-2, [(33, 1)]), (3, [(65, 1)]), (2, [(66, 1)])]), ([2, 3], [(-2, [(5, 1)]), (-2, [(9, 1)]), (-1, [(65, 1)])]), ([2, 4], [(1, [(3, 1)])]), ([2, 5], [(-2, [(3, 1)]), (2, [(5, 1)]), (-2, [(33, 1)]), (2, [(65, 1)]), (1, [(66, 1)])]), ([2, 6], [(1, [(9, 1)])]), ([2, 7], [(-6, [(3, 1)]), (-2, [(5, 1)]), (-2, [(9, 1)]), (-1, [(33, 1)]), (2, [(65, 1)]), (2, [(66, 1)])]), ([3, 4], [(-2, [(3, 1)]), (2, [(9, 1)]), (2, [(65, 1)]), (1, [(66, 1)])]), ([3, 5], [(1, [(3, 1)])]), ([3, 6], [(1, [(5, 1)])]), ([3, 7], [(-6, [(3, 1)]), (-2, [(5, 1)]), (-2, [(9, 1)]), (-2, [(33, 1)]), (2, [(65, 1)]), (2, [(66, 1)])]), ([4, 5], [(6, [(3, 1)]), (2, [(33, 1)]), (-3, [(65, 1)]), (-2, [(66, 1)])]), ([4, 6], [(4, [(3, 1)]), (2, [(5, 1)]), (1, [(33, 1)]), (-2, [(65, 1)]), (-2, [(66, 1)])]), ([4, 7], [(1, [(9, 1)])]), ([5, 6], [(4, [(3, 1)]), (2, [(9, 1)]), (2, [(33, 1)]), (-2, [(65, 1)]), (-2, [(66, 1)])]), ([5, 7], [(1, [(5, 1)])]), ([6, 7], [(1, [(3, 1)])])]
 
 theorem lit2e_eq : ks2.map (fun l ↦ (l, subst O2Thm5Low.CBS1.tblOut l)) = lit2e := by
@@ -45,10 +44,6 @@ noncomputable section
 
 variable {K : Type*} [Field K]
 
-/-- `Q_e(−1) = (−X₀ + X₂)(X₇ − X₅) − (−X₁ + X₄)(−X₃ + X₆)`. -/
-def qeM : MvPolynomial (Fin 8) K :=
-  -(X 0 * X 7) + X 0 * X 5 + X 2 * X 7 - X 2 * X 5 - X 1 * X 3 + X 1 * X 6 + X 3 * X 4 - X 4 * X 6
-
 theorem eval_lit2e {c : ℕ → K} (h3 : c 3 = 0) (h5 : c 5 = 0) (h9 : c 9 = 0) (h65 : c 65 = 0)
     (h66 : c 66 = c 33) (x : Fin 8 → K) :
     sparseEquation (famK lit2e c) x = c 33 * (-(x 0 * x 7) + x 0 * x 5 + x 2 * x 7 - x 2 * x 5 -
@@ -56,43 +51,6 @@ theorem eval_lit2e {c : ℕ → K} (h3 : c 3 = 0) (h5 : c 5 = 0) (h9 : c 9 = 0) 
   simp [lit2e, sparseEquation, famK, FPoly.eval, FMono.eval, Finset.prod_insert, Finset.prod_pair,
     h3, h5, h9, h65, h66]
   ring
-
-theorem linP_cZe : (linP cZe : MvPolynomial (Fin 8) K) =
-    -X 0 + X 1 + X 2 + X 3 - X 4 - X 5 - X 6 + X 7 := by
-  simp [linP, cZe, Fin.sum_univ_eight]; ring
-
-theorem edgeCandE_eq {b : K} (hb : b ≠ 0) :
-    linP cZe + C b * qeM = C b * u0EdgeQuad (-1) 1 (1 / b) := by
-  have h : (C b : MvPolynomial (Fin 8) K) * C (1 / b) = 1 := by
-    rw [← C_mul, mul_one_div_cancel hb, C_1]
-  rw [linP_cZe]
-  simp only [qeM, u0EdgeQuad, C_1, one_mul, map_neg]
-  linear_combination (-(-X 0 + X 1 + X 2 + X 3 - X 4 - X 5 - X 6 + X 7)) * h
-
-theorem totalDegree_edgeCandE (b : K) :
-    (linP cZe + C b * qeM : MvPolynomial (Fin 8) K).totalDegree ≤ 3 := by
-  have hX : ∀ i, (X i : MvPolynomial (Fin 8) K).totalDegree ≤ 2 := fun i ↦ by
-    rw [totalDegree_X]; norm_num
-  have hXX : ∀ i j, (X i * X j : MvPolynomial (Fin 8) K).totalDegree ≤ 2 := fun i j ↦
-    (totalDegree_mul _ _).trans (by rw [totalDegree_X, totalDegree_X])
-  have hadd : ∀ p q : MvPolynomial (Fin 8) K, p.totalDegree ≤ 2 → q.totalDegree ≤ 2 →
-      (p + q).totalDegree ≤ 2 := fun p q hp hq ↦ (totalDegree_add _ _).trans (max_le hp hq)
-  have hsub : ∀ p q : MvPolynomial (Fin 8) K, p.totalDegree ≤ 2 → q.totalDegree ≤ 2 →
-      (p - q).totalDegree ≤ 2 := fun p q hp hq ↦ (totalDegree_sub _ _).trans (max_le hp hq)
-  have hneg : ∀ p : MvPolynomial (Fin 8) K, p.totalDegree ≤ 2 → (-p).totalDegree ≤ 2 :=
-    fun p hp ↦ by rw [totalDegree_neg]; exact hp
-  refine le_trans ?_ (by norm_num : 2 ≤ 3)
-  rw [linP_cZe]
-  refine hadd _ _ ?_ ?_
-  · exact hadd _ _ (hsub _ _ (hsub _ _ (hsub _ _ (hadd _ _ (hadd _ _ (hadd _ _ (hneg _ (hX _))
-      (hX _)) (hX _)) (hX _)) (hX _)) (hX _)) (hX _)) (hX _)
-  · refine (totalDegree_mul _ _).trans ?_
-    rw [totalDegree_C, zero_add]
-    simp only [qeM]
-    exact hsub _ _ (hadd _ _ (hadd _ _ (hsub _ _ (hsub _ _ (hadd _ _ (hadd _ _ (hneg _ (hXX _ _))
-      (hXX _ _)) (hXX _ _)) (hXX _ _)) (hXX _ _)) (hXX _ _)) (hXX _ _)) (hXX _ _)
-
-theorem signOf_cZe : SignOf cZe 15 := by decide
 
 /-- **Theorem 5 (e)** (`K` algebraically closed of characteristic `0`). -/
 theorem thm5CaseE [IsAlgClosed K] [CharZero K] : Thm5CaseE (K := K) := by

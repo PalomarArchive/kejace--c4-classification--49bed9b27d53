@@ -1,5 +1,6 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 
 /-!
@@ -22,6 +23,7 @@ The six pivots `[3, 17, 129, 18, 656, 80]` give a `6 × 6` system (determinant `
 
 namespace IntegrableSystems.CubeType.O2Thm12PairB
 
+open O2CandidateAgree
 open Function Finset MvPolynomial
 open O2MainConditional O2Thm5Segre O2Thm5Cases O2Thm5Family O2Thm5Normal O2Thm5ParamRig
   O2Thm5Statement O2Thm5Ident O2SepIrr O2Thm5KernelBridge O2PairTable O2Thm12Pair O2PairTower O2Thm12
@@ -124,7 +126,7 @@ theorem pairNormN_cand {q : K} (hq : q ≠ 0) (hq1 : q - 1 ≠ 0) (μ : K) :
     rw [neg_zero]
     exact pairNormN_cand_zero hq
   · have hR : PolyMA (u0EdgeQuad (1 : K) (-q⁻¹) 0) := polyMA_u0EdgeQuad _ _ _
-    have hG := genericAgree_of_irrClass (irrClass_edge hq)
+    have hG := u0EdgeQuad_genericAgree 1 (-q⁻¹) 0 one_ne_zero (neg_ne_zero.mpr (inv_ne_zero hq))
     have h0 : eval (fun v : Fin 8 ↦ -(μ * (q - 1))⁻¹) (u0EdgeQuad (1 : K) (-q⁻¹) 0) = 0 := by
       simp only [u0EdgeQuad, map_mul, map_add, map_sub, eval_C, eval_X]
       ring

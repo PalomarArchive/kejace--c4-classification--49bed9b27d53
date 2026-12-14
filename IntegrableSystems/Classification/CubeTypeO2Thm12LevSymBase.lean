@@ -2,8 +2,8 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeO2Thm12Close
 public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
-public import IntegrableSystems.Classification.CubeTypeO2ListAffine
-public import IntegrableSystems.Classification.CubeTypeO2ListMiwa
+public import IntegrableSystems.Classification.CubeTypeO2ListAffineCore
+public import IntegrableSystems.Classification.CubeTypeO2ListMiwaCore
 
 /-!
 # Level symmetries: tools (T12.10, T12.11)

@@ -1,5 +1,7 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2Thm12SharedDefs
 public import IntegrableSystems.Classification.CubeTypeO2Thm5Ident
 public import IntegrableSystems.Classification.CubeTypeO2Thm5LowM1P1M1S3
 public import IntegrableSystems.Classification.CubeTypeO2Thm5Rigidity
@@ -122,13 +124,6 @@ theorem totalDegree_quadCand (a b : K) :
   · exact hsub _ _ (hadd _ _ (hsub _ _ (hXX _ _) (hXX _ _)) (hXX _ _)) (hXX _ _)
   · exact hsub _ _ (hsub _ _ (hadd _ _ (hXX _ _) (hXX _ _)) (hXX _ _)) (hXX _ _)
 
-theorem eval_quadCand (a b : K) (x : Fin 8 → K) :
-    MvPolynomial.eval x (linP cZd + C a * miwaP + C b * rP) = ∑ v, (cZd v : K) * x v +
-      (b * (x 0 * x 5 + x 2 * x 7 - x 1 * x 3 - x 4 * x 6) +
-        a * (x 0 * x 7 - x 1 * x 6 + x 2 * x 5 - x 3 * x 4)) := by
-  simp [eval_linP, miwaP, rP]
-  ring
-
 theorem polyMA_of_irrClass_aux {R : MvPolynomial (Fin 8) K} {k : U0Kind} (h : U0Family k R) :
     PolyMA R := h.polyMA
 
@@ -151,9 +146,6 @@ theorem truncEval_oddP (σ : K) (x : Fin 8 → K) :
   simp [cf_oddP, oddCoef]
 
 /-! ## Theorem 5 (d) -/
-
-/-- The binomial `X₀X₂X₅X₇ − X₁X₃X₄X₆` has the sign pattern of `L_{−1,1,−1}`. -/
-theorem signOf_cZd : SignOf cZd 7 := by decide
 
 /-- **Theorem 5 (d)** (`K` algebraically closed of characteristic `0`): every GA rule in the
 form (N) with first jet `L_{−1,1,−1}` is in `IrrClass`. -/

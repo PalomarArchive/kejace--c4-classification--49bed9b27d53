@@ -1,13 +1,13 @@
 module
 
 public import O2Statement
-import IntegrableSystems.Classification.CubeTypeO2MainProof
+import IntegrableSystems.Classification.CubeTypeO2ChallengeProof
 
 /-!
 # Comparator solution for Problem O2
 
 Proves `O2Challenge.o2_irrClass_unconditional` directly from the unconditional
-classification theorem `IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional`.
+classification theorem `IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional`.
 -/
 
 @[expose] public section
@@ -142,7 +142,7 @@ theorem o2_irrClass_unconditional {K : Type*} [Field K] [IsAlgClosed K] [CharZer
       GenericAgree (evalP R) → IrrClass R := by
   intro R hMA hIrr hVars hGA
   obtain ⟨a, hV, hEq⟩ :=
-    IntegrableSystems.CubeType.O2MainProof.o2_irrClass_unconditional R hMA hIrr hVars
+    IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional R hMA hIrr hVars
       (genericAgree_toLib hGA)
   refine ⟨ofLibIrr a, irrValid_ofLib hV, ?_⟩
   rw [irrPoly_ofLib]

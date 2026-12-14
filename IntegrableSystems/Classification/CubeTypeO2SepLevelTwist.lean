@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwistCore
 public import IntegrableSystems.Classification.CubeTypeHomogeneousDeclFace
 
 /-!

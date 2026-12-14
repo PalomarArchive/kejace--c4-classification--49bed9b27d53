@@ -7,7 +7,7 @@ public import IntegrableSystems.Classification.O2DirectPhase3.W2RootRigid
 # Direct Proof of Conjecture S2 (`conjS2_direct`) via Path A's `W₂` Blow-Up & Root Rigidity
 
 Replaces the 44-module `CubeTypeO2ConjS2*` Case-Σ proof with Path A's pure-kernel
-`W2Blowup + W2RootRigid` closure and the Phase-2 rank-stratum classifier `irrClass_of_o2TriRankLE2`,
+`W2Blowup + W2RootRigid` closure and the parity classifier `irrClass_of_parityRankLE2`,
 with ZERO imports of any `CubeTypeO2ConjS2*` module.
 
 ## Main results
@@ -124,14 +124,14 @@ theorem parityRankLE2_of_inW2 [Infinite K] {R : MvPolynomial (Fin 8) K}
 
 /-- **Conjecture S2 (`conjS2_direct`)**: direct pure-kernel proof over every algebraically closed
 field of characteristic zero, combining `memW2_of_inW2`, `parityRankLE2_of_mem_W2`
-(`w2NonCaseJClosure` + `W2BlowupCaseJ`), and `irrClass_of_o2TriRankLE2`.
+(`w2NonCaseJClosure` + `W2BlowupCaseJ`), and `irrClass_of_parityRankLE2`.
 
 Has the exact same type as `O2ConjS2.conjS2` and imports no `CubeTypeO2ConjS2*` module. -/
 theorem conjS2_direct [CharZero K] [IsAlgClosed K] : ConjS2 (K := K) := by
   have : Infinite K := Infinite.of_injective _ (Nat.cast_injective (R := K))
   intro R hPM hIrr hvars hGA hW2
-  exact irrClass_of_o2TriRankLE2 hIrr hPM hvars hGA
-    (Or.inl (parityRankLE2_of_inW2 hPM hIrr hvars hGA hW2))
+  exact O2Direct.irrClass_of_parityRankLE2 hIrr hPM hvars hGA
+    (parityRankLE2_of_inW2 hPM hIrr hvars hGA hW2)
 
 end
 

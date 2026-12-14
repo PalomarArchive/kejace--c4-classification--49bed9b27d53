@@ -3,7 +3,7 @@ module
 public import IntegrableSystems.Classification.CubeTypeMixedSectorInvariant
 public import IntegrableSystems.Classification.CubeTypeMixedTwistedPole
 public import IntegrableSystems.Classification.CubeTypeMixedVertexComplete
-public import IntegrableSystems.Classification.CubeTypeO2MainConditional
+public import IntegrableSystems.Classification.CubeTypeO2MainConditionalCore
 public import IntegrableSystems.Classification.CubeTypeO2IrrFullList
 
 /-!

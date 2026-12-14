@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupBranch
-public import IntegrableSystems.Classification.O2DirectPhase3.NoE3Pull
+public import IntegrableSystems.Classification.O2DirectPhase3.NoE3PullCore
 
 /-!
 # Phase 3 (`W2RootRigidBase`): the tools of the 4-cube slice argument for root rigidity

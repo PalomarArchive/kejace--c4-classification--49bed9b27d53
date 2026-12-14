@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeHomRedFactor
-public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwistCore
 
 /-!
 # Parity pencils: the two-pencil Rayleigh identity and parity rank at most two

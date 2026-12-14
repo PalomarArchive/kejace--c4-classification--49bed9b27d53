@@ -1,8 +1,9 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairA
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairStage
-public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCase
+public import IntegrableSystems.Classification.CubeTypeO2Thm5SignCaseCore
 
 /-!
 # Theorem 10 (c)-(e): the shared layer for the sign classes (tickets O2F-21, 22, 23)
@@ -13,7 +14,7 @@ The pair analogue of `O2Thm5SignCase.irrClass_signChar`, for the sign classes wh
 after `G₅` and `P₃ = w·e₃(c_v X_v)` on both sides (Theorem 10 (c), and the binomial branches of (d),
 (e)). The candidate is the diagonal pair `(oddP cZ σ, oddP cZ σ)`.
 
-* `pairNormN_diag`: a diagonal pair `(R, R)` is in the form (N) when `R` is in `IrrClass`.
+* `pairNormN_diag`: a diagonal pair `(R, R)` is in the form (N) when `R` is generically agreeing.
 * `pair_rig`: pair rigidity from `PairKerHi`: agreement on supports of size `≤ 3` gives equality.
 * `cf_low_eq`: from the pair stage tables (lower code `n`, upper code `256 + n`, valuation `cfOf2`), the
   coefficients of size `≤ 3` of the pair are those of `oddP cZ σ`, `σ² = c₀c₁c₂ · w`.
@@ -29,6 +30,7 @@ Not claimed: any stage fact (see `CubeTypeO2Thm12PairC`).
 
 namespace IntegrableSystems.CubeType.O2Thm12PairSign
 
+open O2CandidateAgree
 open Function Finset MvPolynomial JetCert TropicalCross
 open O2MainConditional O2Thm5Segre O2Thm5Cases O2Thm5Family O2Thm5Normal O2Thm5Ident
   O2Thm5Statement O2Thm5KernelBridge O2Thm5SignCase O2Thm5ParamRig O2SepIrr O2PairTower
@@ -41,12 +43,12 @@ variable {K : Type*} [Field K]
 
 /-! ## Diagonal pairs and rigidity -/
 
-/-- A diagonal pair `(R, R)` of a rule in `IrrClass` is in the form (N). -/
+/-- A generically agreeing diagonal pair is in the form (N). -/
 theorem pairNormN_diag [IsAlgClosed K] [CharZero K] {R : MvPolynomial (Fin 8) K} {p q : K}
-    (hR : PolyMA R) (hI : IrrClass R) (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) R = 0)
+    (hR : PolyMA R) (hI : GenericAgree (evalP R)) (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) R = 0)
     (hg : grad R 0 = segreVec p q 1) (hp : p ≠ 0) (hq : q ≠ 0) : PairNormN R R p q := by
   have : Infinite K := IsAlgClosed.instInfinite
-  have hT := pairTower_of_frame hR (genericAgree_of_irrClass hI) (fun _ ↦ 0) (by simpa using h0)
+  have hT := pairTower_of_frame hR hI (fun _ ↦ 0) (by simpa using h0)
     (by simpa using h0)
   have e : trAt (fun _ ↦ (0 : K)) R = R := by
     rw [trAt]; simpa using cubePull_id hR
@@ -272,7 +274,7 @@ theorem pair_sign_case [IsAlgClosed K] [CharZero K] (hHi : PairKerHi (K := K))
     (h2 : ∀ l ∈ ks2, subst (tbl1 ++ tbl2) l = [] ∧ substU (tbl1 ++ tbl2) l = [])
     (h3 : ∀ l ∈ ks3, subst (tbl1 ++ tbl2) l = entry3 cZ l ∧
       substU (tbl1 ++ tbl2) l = entry3 cZ l)
-    (hirr : ∀ σ : K, IrrClass (oddP cZ σ))
+    (hirr : ∀ σ : K, GenericAgree (evalP (oddP cZ σ)))
     (hid : ∀ σ : K, ∃ a : IrrRep K, T10Rep a ∧ ∃ μ₀ : K × K × K × K, gdet μ₀ ≠ 0 ∧ ∃ c : K,
       c ≠ 0 ∧ oddP cZ σ = C c * cubePull (irrPoly a) (fun _ ↦ μ₀))
     {Plo Pup : MvPolynomial (Fin 8) K} (hN : PairNormN Plo Pup p q) :

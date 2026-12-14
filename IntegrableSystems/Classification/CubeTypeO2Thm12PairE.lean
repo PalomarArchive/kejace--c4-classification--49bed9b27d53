@@ -1,5 +1,6 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 
@@ -23,6 +24,7 @@ pivots of `G5PivE` (`g5_normaliseE`). With `β = c 33`:
 
 namespace IntegrableSystems.CubeType.O2Thm12PairE
 
+open O2CandidateAgree
 open Function Finset MvPolynomial JetCert TropicalCross
 open O2MainConditional O2Thm5Segre O2Thm5Cases O2Thm5Family O2Thm5Normal O2Thm5Ident
   O2Thm5Statement O2Thm5KernelBridge O2Thm5SignCase O2Thm5ParamRig O2SepIrr O2PairTower
@@ -137,7 +139,7 @@ theorem hcu_E : ∀ v, (1 : K) * lamE (lvUp v) * segreVec 1 1 1 v = (M1M1M1S1.cZ
   intro v; fin_cases v <;> simp [lamE, lvUp, segreVec, M1M1M1S1.cZ]
 
 theorem rb_facts [IsAlgClosed K] [CharZero K] {β : K} (hβ : β ≠ 0) :
-    PolyMA (Rb β) ∧ IrrClass (Rb β) ∧ MvPolynomial.eval (fun _ ↦ (0 : K)) (Rb β) = 0 ∧
+    PolyMA (Rb β) ∧ GenericAgree (evalP (Rb β)) ∧ MvPolynomial.eval (fun _ ↦ (0 : K)) (Rb β) = 0 ∧
       ∀ v, grad (Rb β) 0 v = (cZe v : K) := by
   have : Infinite K := IsAlgClosed.instInfinite
   have h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) (Rb β) = 0 := by
@@ -147,7 +149,7 @@ theorem rb_facts [IsAlgClosed K] [CharZero K] {β : K} (hβ : β ≠ 0) :
     exact U0Family.polyMA (k := .edge)
       ⟨β, -1, 1, 1 / β, hβ, neg_ne_zero.mpr one_ne_zero, one_ne_zero, rfl⟩
   · rw [Rb_eq, edgeCandE_eq hβ]
-    exact irrClass_of_u0Family (k := .edge)
+    exact genericAgree_of_u0Family (k := .edge)
       ⟨β, -1, 1, 1 / β, hβ, neg_ne_zero.mpr one_ne_zero, one_ne_zero, rfl⟩
   · rw [grad_zero_eq_coeff, ← cf, cf_Rb_single]
 
@@ -159,9 +161,9 @@ theorem branch_pos [IsAlgClosed K] [CharZero K] (hHi : PairKerHi (K := K))
   have hInf : Infinite K := IsAlgClosed.instInfinite
   obtain ⟨β, hb⟩ : ∃ β, cfOf2 (stageLo lamE (-1) s Plo) (stageUp lamE 1 s Pup) 33 = β := ⟨_, rfl⟩
   rw [hb] at hβ
-  obtain ⟨hM, hI, h0, hg⟩ := rb_facts hβ
+  obtain ⟨hM, hG, h0, hg⟩ := rb_facts hβ
   have hRR : StageData M1M1M1S1.cZ (Rb β) (Rb β) :=
-    ⟨hM, hM, h0, h0, hg, hg, pairTower_diag hM hI h0⟩
+    ⟨hM, hM, h0, h0, hg, hg, pairTower_diag hM hG h0⟩
   have hC := stageData_mob hRR (sE β)
   have hag : ∀ T : Finset (Fin 8), T.card ≤ 3 →
       cf (stageLo lamE (-1) s Plo) T =
@@ -289,7 +291,7 @@ theorem branch_zero [IsAlgClosed K] [CharZero K] (hHi : PairKerHi (K := K))
       simp only [map_mul]; ring
   · have hs := signOf_cZe
     have h2σ : (2 : K) * σ ≠ 0 := mul_ne_zero two_ne_zero hσ0
-    have hirr := irrClass_oddP' (K := K) (i := 15) (by decide) signOf_cZe (p := -1) (q := -1)
+    have hirr := genericAgree_oddP' (K := K) (i := 15) (by decide) signOf_cZe (p := -1) (q := -1)
       (r := -1) (by norm_num) (by norm_num) (by norm_num) (by decide) σ
     have hg : ∀ v, grad (oddP cZe σ) 0 v = (M1M1M1S1.cZ v : K) := fun v ↦ by rw [grad_oddP]; rfl
     have hRR : StageData M1M1M1S1.cZ (oddP cZe σ) (oddP cZe σ) :=

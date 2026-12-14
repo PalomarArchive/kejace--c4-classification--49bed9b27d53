@@ -2,7 +2,7 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeN2Products
 public import IntegrableSystems.Classification.CubeTypeTauBKP
-public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeSymmetryCore
 
 /-!
 # N2: generic agreement under cube symmetries

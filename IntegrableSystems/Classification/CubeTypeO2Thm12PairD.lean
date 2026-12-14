@@ -1,11 +1,12 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairLevel
 public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S1
 public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S2
 public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1M1S3
-public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseD
+public import IntegrableSystems.Classification.CubeTypeO2Thm12SharedDefs
 
 /-!
 # Theorem 10 (d): the sign class `(1, −1)` for pairs (ticket O2F-22)
@@ -37,6 +38,7 @@ Not claimed: any stage fact beyond the stage modules.
 
 namespace IntegrableSystems.CubeType.O2Thm12PairD
 
+open O2CandidateAgree
 open Function Finset MvPolynomial JetCert TropicalCross
 open O2MainConditional O2Thm5Segre O2Thm5Family O2Thm5Statement O2Thm5KernelBridge O2Thm5SignCase
   O2Thm5Ident O2PairTower O2Thm12PairStage O2Thm12PairSign O2Thm12PairKernels O2Thm12PairCases
@@ -204,14 +206,14 @@ theorem cf_up_mob_gen [Infinite K] (P : MvPolynomial (Fin 8) K) (s : Fin 5 → K
   rw [mobV] at this
   rw [upLift_mobL]; exact this
 
-/-- The consistent diagonal pair of a rule in `IrrClass` has stage data. -/
+/-- A generically agreeing diagonal pair has stage data. -/
 theorem stageData_diag [IsAlgClosed K] [CharZero K] {Q : MvPolynomial (Fin 8) K} (hQ : PolyMA Q)
     (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) Q = 0) (hg : ∀ v, grad Q 0 v = (cZd v : K))
-    (hI : IrrClass Q) : StageData cZd Q Q :=
+    (hI : GenericAgree (evalP Q)) : StageData cZd Q Q :=
   ⟨hQ, hQ, h0, h0, hg, hg, pairTower_diag hQ hI h0⟩
 
 theorem stageData_cand_quad [IsAlgClosed K] [CharZero K] {a b : K}
-    (hI : IrrClass (quadQ a b)) :
+    (hI : GenericAgree (evalP (quadQ a b))) :
     StageData cZd (Clo a b) (Cup a b) := by
   have : Infinite K := IsAlgClosed.instInfinite
   have := stageData_mob (stageData_diag (polyMA_quadQ a b) (eval_zero_quadQ a b)
@@ -291,7 +293,7 @@ theorem finish [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8) K}
     (hpiv : G5Piv 2 (stageLo lamD (-1) s Plo) (stageUp lamD 1 s Pup))
     {Q : MvPolynomial (Fin 8) K} (sc : Fin 5 → K) (hQ : PolyMA Q)
     (h0 : MvPolynomial.eval (fun _ ↦ (0 : K)) Q = 0) (hg : ∀ v, grad Q 0 v = (cZd v : K))
-    (hI : IrrClass Q)
+    (hI : GenericAgree (evalP Q))
     (hpivQ : G5Piv 2 (cubePull Q (loLift (mobL sc))) (cubePull Q (upLift (mobL sc))))
     (hpar : ∀ n ∈ [33, 66, 7], cfOf2 (stageLo lamD (-1) s Plo) (stageUp lamD 1 s Pup) n =
       cfOf2 (cubePull Q (loLift (mobL sc))) (cubePull Q (upLift (mobL sc))) n)
@@ -417,6 +419,18 @@ theorem irr_quad_edge [IsAlgClosed K] [CharZero K] {b : K} (hb : b ≠ 0) :
   have : quadQ b b = linP cZd + C b * (miwaP + rP) := by simp only [quadQ]; ring
   rw [this]; exact irrClass_edgeCand hb
 
+theorem ga_quad_miwa [Infinite K] {a : K} (ha : a ≠ 0) :
+    GenericAgree (evalP (quadQ a 0)) := by
+  have e : quadQ a 0 = linP cZd + C a * miwaP := by simp [quadQ]
+  rw [e, miwaCand_eq ha]
+  exact genericAgree_of_u0Family (k := .miwa) ⟨1 / a, a, -a, ha, neg_ne_zero.mpr ha, rfl⟩
+
+theorem ga_quad_edge [Infinite K] {b : K} (hb : b ≠ 0) :
+    GenericAgree (evalP (quadQ b b)) := by
+  have e : quadQ b b = linP cZd + C b * (miwaP + rP) := by simp only [quadQ]; ring
+  rw [e, edgeCand_eq hb]
+  exact genericAgree_of_u0Family (k := .edge) ⟨b, 1, 1, 1 / b, hb, one_ne_zero, one_ne_zero, rfl⟩
+
 /-! ## The cases -/
 
 /-- `χ = (−1, 1, −1)`, i.e. `(p, q) = (1, −1)`. -/
@@ -435,7 +449,7 @@ theorem case_M1P1M1 [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8)
   · obtain ⟨σ, hσ⟩ := IsAlgClosed.exists_eq_mul_self (-(cv 7))
     refine finish hN hS hpiv (Q := oddP cZd σ) 0 (polyMA_oddP _ _) (eval_zero_oddP _ _)
       (fun v ↦ by rw [grad_oddP])
-      (irrClass_oddP' (i := 7) (by decide) signOf_cZd (p := -1) (q := 1) (r := -1)
+      (genericAgree_oddP' (i := 7) (by decide) signOf_cZd (p := -1) (q := 1) (r := -1)
         (by norm_num) (by norm_num) (by norm_num) (by decide) σ)
       (G5Piv_odd σ) ?_ (odd_rep σ)
     obtain ⟨q1, q2, q3⟩ := params_odd (K := K) σ
@@ -457,7 +471,7 @@ theorem case_M1P1M1 [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8)
       have ha : -cv 66 ≠ 0 := neg_ne_zero.mpr hy
       have pq := params_quad (K := K) (-cv 66) 0
       refine finish hN hS hpiv (Q := quadQ (-cv 66) 0) (sc (-cv 66)) (polyMA_quadQ _ _)
-        (eval_zero_quadQ _ _) (fun v ↦ congrFun (grad_quadQ _ _) v) (irr_quad_miwa ha)
+        (eval_zero_quadQ _ _) (fun v ↦ congrFun (grad_quadQ _ _) v) (ga_quad_miwa ha)
         (G5Piv_quad _ _) ?_ ?_
       · intro n hn
         simp only [List.mem_cons, List.mem_nil_iff, or_false] at hn
@@ -478,7 +492,7 @@ theorem case_M1P1M1 [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8)
         · exact absurd h hx
       have pq := params_quad (K := K) (cv 33) (cv 33)
       refine finish hN hS hpiv (Q := quadQ (cv 33) (cv 33)) (sc (cv 33)) (polyMA_quadQ _ _)
-        (eval_zero_quadQ _ _) (fun v ↦ congrFun (grad_quadQ _ _) v) (irr_quad_edge hx)
+        (eval_zero_quadQ _ _) (fun v ↦ congrFun (grad_quadQ _ _) v) (ga_quad_edge hx)
         (G5Piv_quad _ _) ?_ ?_
       · intro n hn
         simp only [List.mem_cons, List.mem_nil_iff, or_false] at hn

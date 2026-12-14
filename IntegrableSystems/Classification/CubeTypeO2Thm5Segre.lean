@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 
 /-!
 # Theorem 5, layer 1: the first jet at a regular diagonal root lies in the Segre cone

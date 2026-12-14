@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeN2Symmetry
-public import IntegrableSystems.Classification.CubeTypeTwistCharacters
+public import IntegrableSystems.Classification.CubeTypeTwistCharactersCore
 
 /-!
 # Direction-dependent face systems: candidate predicates for S3.N3

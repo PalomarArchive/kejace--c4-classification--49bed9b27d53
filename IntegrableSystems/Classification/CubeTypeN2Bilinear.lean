@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeN2Residual
-public import IntegrableSystems.Classification.CubeTypeTwistCharacters
+public import IntegrableSystems.Classification.CubeTypeTwistCharactersCore
 
 /-!
 # N2 support `{1, …, 7}`: top slopes in slots 2 and 5

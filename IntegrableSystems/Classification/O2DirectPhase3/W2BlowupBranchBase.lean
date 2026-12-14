@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.O2DirectPhase3.W2Blowup
+public import IntegrableSystems.Classification.O2DirectPhase3.W2BlowupParity
 
 /-!
 # Phase 3 (`W2BlowupBranchBase`): root rigidity of `W₂` and the algebra of one diagonal root

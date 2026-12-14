@@ -1,5 +1,6 @@
 module
 
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairKernels
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairSign
 public import IntegrableSystems.Classification.CubeTypeO2Thm12StageM1P1P1S1
@@ -27,6 +28,7 @@ sides; the candidate is the diagonal binomial pair `(oddP cZ σ, oddP cZ σ)`, `
 
 namespace IntegrableSystems.CubeType.O2Thm12PairC
 
+open O2CandidateAgree
 open Function Finset MvPolynomial JetCert TropicalCross
 open O2MainConditional O2Thm5Segre O2Thm5Family O2Thm5Statement O2Thm5KernelBridge O2Thm5SignCase
   O2Thm5Ident O2PairTower O2Thm12PairStage O2Thm12PairSign O2Thm12PairKernels O2Thm12PairCases
@@ -62,7 +64,7 @@ theorem case_M1P1P1 [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8)
         cfOf2_up_set _ _ (T := {0, 7}) (by decide)]; exact h5
   refine pair_sign_case pairKerHi (cZ := M1P1P1S1.cZ) hseg (b := 2) (Or.inl rfl) (by decide)
     (by decide) (tbl1 := M1P1P1S1.tblOut) (tbl2 := M1P1P1S2.tblOut) ?_ ?_ ?_ ?_
-    (fun σ ↦ irrClass_oddP' (i := 22) (by decide) (by decide) (p := -1) (q := 1) (r := 1)
+    (fun σ ↦ genericAgree_oddP' (i := 22) (by decide) (by decide) (p := -1) (q := 1) (r := 1)
       (by norm_num) (by norm_num) (by norm_num) (by decide) σ)
     (fun σ ↦ oddP_rep (i := 22) (by decide) (by decide) hp hq hseg σ) hN
   · intro Plo Pup hPl hPu hT h0l h0u hgl hgu hpiv
@@ -101,7 +103,7 @@ theorem case_M1M1P1 [IsAlgClosed K] [CharZero K] {Plo Pup : MvPolynomial (Fin 8)
         cfOf2_up_set _ _ (T := {0, 7}) (by decide)]; exact h5
   refine pair_sign_case pairKerHi (cZ := M1M1P1S1.cZ) hseg (b := 3) (Or.inr rfl) (by decide)
     (by decide) (tbl1 := M1M1P1S1.tblOut) (tbl2 := M1M1P1S2.tblOut) ?_ ?_ ?_ ?_
-    (fun σ ↦ irrClass_oddP' (i := 9) (by decide) (by decide) (p := -1) (q := -1) (r := 1)
+    (fun σ ↦ genericAgree_oddP' (i := 9) (by decide) (by decide) (p := -1) (q := -1) (r := 1)
       (by norm_num) (by norm_num) (by norm_num) (by decide) σ)
     (fun σ ↦ oddP_rep (i := 9) (by decide) (by decide) hp hq hseg σ) hN
   · intro Plo Pup hPl hPu hT h0l h0u hgl hgu hpiv

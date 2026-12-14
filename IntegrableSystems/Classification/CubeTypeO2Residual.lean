@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 public import IntegrableSystems.Classification.CubeTypeParityPencil
 public import IntegrableSystems.Classification.CubeTypeCornerReversal
 public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal

@@ -1,8 +1,8 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeO2Thm5Statement
+public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 public import IntegrableSystems.Classification.CubeTypeO2SepLevelTwist
-public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwistCore
 public import IntegrableSystems.Classification.CubeTypeO2LevelIdeal
 
 /-!

@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.O2Direct.ParityRank2
-public import IntegrableSystems.Classification.O2DirectPhase2.Phase2Main
+public import IntegrableSystems.Classification.O2DirectPhase2.Reversal
 
 /-!
 # Phase 3 (`W2BlowupBase`): The 64-Dimensional Space `W₂ = E₈ ⊗ O₈` and Canonical Decomposition

@@ -1,6 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairRig
+import IntegrableSystems.Classification.CubeTypeO2CandidateAgree
 
 /-!
 # Theorem 10 (a): consistent pairs off the line `p = 1` and off the sign classes (T12.6)
@@ -90,7 +91,7 @@ theorem pairNormN_linL [IsAlgClosed K] [CharZero K] {p q : K} (hp : p ≠ 0) (hq
     PairNormN (linL p q) (linL p q) p q := by
   have hL : PolyMA (linL p q) := polyMA_candP _ _ _
   have hG : GenericAgree (evalP (linL p q)) :=
-    genericAgree_of_irrClass (irrClass_candP_zero hp hq one_ne_zero 0)
+    O2CandidateAgree.genericAgree_candP_zero hp hq one_ne_zero 0
   have hT := pairTower_of_frame hL hG (fun _ ↦ 0) (by simpa using eval_zero_linL p q)
     (by simpa using eval_zero_linL p q)
   have e : trAt (fun _ ↦ (0 : K)) (linL p q) = linL p q := by

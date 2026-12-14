@@ -1,7 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeO2Thm12PairEGauge
-public import IntegrableSystems.Classification.CubeTypeO2Thm5CaseE
+public import IntegrableSystems.Classification.CubeTypeO2Thm12SharedDefs
 
 /-!
 # Theorem 10 (e): the exceptional edge pullback (ticket O2F-23)

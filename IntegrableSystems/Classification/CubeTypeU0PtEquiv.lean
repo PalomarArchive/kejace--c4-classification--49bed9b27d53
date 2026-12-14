@@ -2,7 +2,7 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeLatticeStep
 public import IntegrableSystems.Classification.CubeTypeDeclSound
-public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgree
+public import IntegrableSystems.Classification.CubeTypeConfluentSBKPAgreeCore
 
 /-!
 # O2-pt: the declared relation enlarged by lattice point transformations

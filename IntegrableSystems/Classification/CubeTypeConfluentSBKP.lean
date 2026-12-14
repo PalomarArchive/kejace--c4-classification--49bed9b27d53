@@ -1,6 +1,6 @@
 module
 
-public import IntegrableSystems.Classification.CubeTypeSymmetry
+public import IntegrableSystems.Classification.CubeTypeSymmetryCore
 public import IntegrableSystems.Classification.CubeTypeU0DeclBridge
 public import IntegrableSystems.BHCC.MultiaffineFactor
 

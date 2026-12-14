@@ -1,6 +1,7 @@
 module
 
 public import IntegrableSystems.Classification.CubeTypeO2GuardPoleEdge
+public import IntegrableSystems.Classification.CubeTypeO2ListLevelTwist
 
 /-!
 # Separation inputs for the whole O2 list, and the main theorems with them discharged
