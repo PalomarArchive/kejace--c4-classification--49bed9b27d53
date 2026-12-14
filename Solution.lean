@@ -6,6 +6,10 @@ import IntegrableSystems.Classification.CubeTypeO2ChallengeProof
 /-!
 # Comparator solution for Problem O2
 
+The comparator loads Challenge and Solution in separate environments. The
+definitions imported through `O2Statement` are identical to those inlined into
+the standalone, Mathlib-only `Challenge.lean`.
+
 Proves `O2Challenge.o2_irrClass_unconditional` directly from the unconditional
 classification theorem `IntegrableSystems.CubeType.O2ChallengeProof.o2_irrClass_unconditional`.
 -/

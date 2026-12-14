@@ -2,9 +2,7 @@ module
 
 public import IntegrableSystems.Classification.CubeTypeO2IrrClass
 import IntegrableSystems.Classification.CubeTypeO2Thm12PairB
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairC
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairD
-import IntegrableSystems.Classification.CubeTypeO2Thm12PairE
+import IntegrableSystems.Classification.CubeTypeO2SignAssembly
 
 /-!
 # Necessity of the level-regular O2 classification
@@ -28,7 +26,7 @@ full support with `LevelReg` is declared equivalent to a list member. -/
 theorem thm12_input [IsAlgClosed K] :
     ∀ R : MvPolynomial (Fin 8) K, PolyMA R → Irreducible R → R.vars = Finset.univ →
       GenericAgree (evalP R) → LevelReg R → IrrClass R :=
-  O2Thm12PairKernels.thm12_input_of_BCDE O2Thm12PairB.thm12PairB O2Thm12PairC.thm12PairC
-    O2Thm12PairD.thm12PairD O2Thm12PairE.thm12PairE
+  O2Thm12PairKernels.thm12_input_of_BCDE O2Thm12PairB.thm12PairB O2SignAssembly.thm12PairC_direct
+    O2SignAssembly.thm12PairD_direct O2SignAssembly.thm12PairE_direct
 
 end IntegrableSystems.CubeType.O2Thm12Input

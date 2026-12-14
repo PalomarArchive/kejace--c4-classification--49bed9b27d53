@@ -1502,97 +1502,105 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
     set Nℓ : Fin 4 → Polynomial K := fun ℓ ↦ -aeval zt (lowerB (evalP P0) ℓ)
     set Dℓ : Fin 4 → Polynomial K := fun ℓ ↦ aeval zt (lowerA (evalP P0) ℓ)
     have hN0 : Nℓ 0 = Polynomial.C (8*c12 + 8*c22) * Polynomial.X := by
-      simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.1.1, faceMap_eval.1.2.1, faceMap_eval.1.2.2.1, faceMap_eval.1.2.2.2.1,
-        faceMap_eval.1.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.1.1, faceMap_eval.1.2.1, faceMap_eval.1.2.2.1, faceMap_eval.1.2.2.2.1,
+          faceMap_eval.1.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hD0 : Dℓ 0 = Polynomial.C (-8*c11 - 8*c21) + Polynomial.C (4*c11 + 4*c12 + 4*c21 + 4*c22) * Polynomial.X := by
-      simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.1.1, faceMap_eval.1.2.1, faceMap_eval.1.2.2.1, faceMap_eval.1.2.2.2.1,
-        faceMap_eval.1.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.1.1, faceMap_eval.1.2.1, faceMap_eval.1.2.2.1, faceMap_eval.1.2.2.2.1,
+          faceMap_eval.1.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.1, faceMap_eval.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hN1 : Nℓ 1 = Polynomial.C (8*c11*s - 24*c11 + 8*c12*s - 24*c12 + 4*c21*s - 4*c21 + 4*c22*s - 4*c22) +
         Polynomial.C (-4*c11*s + 12*c11 + 8*c12*s - 24*c12 - 2*c21*s + 2*c21 + 4*c22*s - 4*c22) * Polynomial.X := by
-      simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.1.1, faceMap_eval.2.1.2.1, faceMap_eval.2.1.2.2.1, faceMap_eval.2.1.2.2.2.1,
-        faceMap_eval.2.1.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.1.1, faceMap_eval.2.1.2.1, faceMap_eval.2.1.2.2.1, faceMap_eval.2.1.2.2.2.1,
+          faceMap_eval.2.1.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hD1 : Dℓ 1 = Polynomial.C (-8*c11*s + 24*c11 + 4*c12*s - 12*c12 - 4*c21*s + 4*c21 + 2*c22*s - 2*c22) +
         Polynomial.C (4*c11*s - 12*c11 + 4*c12*s - 12*c12 + 2*c21*s - 2*c21 + 2*c22*s - 2*c22) * Polynomial.X := by
-      simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.1.1, faceMap_eval.2.1.2.1, faceMap_eval.2.1.2.2.1, faceMap_eval.2.1.2.2.2.1,
-        faceMap_eval.2.1.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.1.1, faceMap_eval.2.1.2.1, faceMap_eval.2.1.2.2.1, faceMap_eval.2.1.2.2.2.1,
+          faceMap_eval.2.1.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.1, faceMap_eval.2.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hN2 : Nℓ 2 = Polynomial.C (-4*c11*r + 12*c11 - 2*c21*r + 2*c21) * Polynomial.X := by
-      simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.2.1.1, faceMap_eval.2.2.1.2.1, faceMap_eval.2.2.1.2.2.1, faceMap_eval.2.2.1.2.2.2.1,
-        faceMap_eval.2.2.1.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.2.1.1, faceMap_eval.2.2.1.2.1, faceMap_eval.2.2.1.2.2.1, faceMap_eval.2.2.1.2.2.2.1,
+          faceMap_eval.2.2.1.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hD2 : Dℓ 2 = Polynomial.C (4*c12*r - 12*c12 + 2*c22*r - 2*c22) +
         Polynomial.C (4*c11*r - 12*c11 + 4*c12*r - 12*c12 + 2*c21*r - 2*c21 + 2*c22*r - 2*c22) * Polynomial.X := by
-      simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.2.1.1, faceMap_eval.2.2.1.2.1, faceMap_eval.2.2.1.2.2.1, faceMap_eval.2.2.1.2.2.2.1,
-        faceMap_eval.2.2.1.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.2.1.1, faceMap_eval.2.2.1.2.1, faceMap_eval.2.2.1.2.2.1, faceMap_eval.2.2.1.2.2.2.1,
+          faceMap_eval.2.2.1.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.1, faceMap_eval.2.2.1.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hN3 : Nℓ 3 = Polynomial.C (-6*c11*r + 6*c11*s + 2*c21*r*s - 10*c21*r - 4*c21*s + 20*c21) := by
-      simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.2.2.1, faceMap_eval.2.2.2.2.1, faceMap_eval.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.1,
-        faceMap_eval.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Nℓ, P0, aeval_lowerB_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.2.2.1, faceMap_eval.2.2.2.2.1, faceMap_eval.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.1,
+          faceMap_eval.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     have hD3 : Dℓ 3 = Polynomial.C (6*c11*r - 6*c11*s + 9*c12*r - 9*c12*s - 2*c21*r*s + 10*c21*r + 4*c21*s - 20*c21 -
         3*c22*r*s + 15*c22*r + 6*c22*s - 30*c22) := by
-      simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
-        show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
-        show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
-        show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
-        show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
-        faceMap_eval.2.2.2.1, faceMap_eval.2.2.2.2.1, faceMap_eval.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.1,
-        faceMap_eval.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.2,
-        Matrix.cons_val_zero, Matrix.cons_val,
-        show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [Dℓ, P0, aeval_lowerA_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, zt,
+          show (0 : Fin 8).val < 7 by decide, show (1 : Fin 8).val < 7 by decide,
+          show (2 : Fin 8).val < 7 by decide, show (3 : Fin 8).val < 7 by decide,
+          show (4 : Fin 8).val < 7 by decide, show (5 : Fin 8).val < 7 by decide,
+          show (6 : Fin 8).val < 7 by decide, show ¬((7 : Fin 8).val < 7) by decide, ↓reduceIte,
+          faceMap_eval.2.2.2.1, faceMap_eval.2.2.2.2.1, faceMap_eval.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.1,
+          faceMap_eval.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.1, faceMap_eval.2.2.2.2.2.2.2.2.2,
+          Matrix.cons_val_zero, Matrix.cons_val,
+          show (algebraMap K (Polynomial K)) = Polynomial.C from rfl, map_add, map_sub, map_neg, map_mul, map_one, map_zero, map_ofNat]
+        ring
     -- Factor `Polynomial.X` explicitly out of `B0, A0, B2, A2` (ZERO `Polynomial.derivative`!):
     set B0 := upB (evalP P0) zt Nℓ Dℓ 0
     set A0 := upA (evalP P0) zt Nℓ Dℓ 0
@@ -1611,17 +1619,19 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       Polynomial.C c12 * ((Dℓ 0 - Polynomial.C n0c) * (Nℓ 1 * Dℓ 2 - Dℓ 1 * Nℓ 2) * 2) +
       Polynomial.C c22 * ((Polynomial.X * Dℓ 1 - Nℓ 1) * (Polynomial.C n0c * Dℓ 2 - Dℓ 0 * Polynomial.C n2c) * 2)
     have hB0_eq : B0 = Polynomial.X * B0q := by
-      simp only [B0, B0q, upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD,
-        zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
-        map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [B0, B0q, upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD,
+          zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
+          map_one, map_zero, map_ofNat]
+        ring
     have hA0_eq : A0 = Polynomial.X * A0q := by
-      simp only [A0, A0q, upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD,
-        zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
-        map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [A0, A0q, upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD,
+          zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
+          map_one, map_zero, map_ofNat]
+        ring
     let e1_2q : Polynomial K := (-Polynomial.C n0c) * (Nℓ 2 * Dℓ 3 - Dℓ 2 * Nℓ 3)
     let e2_2q : Polynomial K := (-Polynomial.C n2c) * (Nℓ 0 * Dℓ 3 - Dℓ 0 * Nℓ 3)
     let B2q : Polynomial K :=
@@ -1635,55 +1645,61 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       Polynomial.C c21 * e2_2q * 1 +
       Polynomial.C c22 * e2_2q * (-(1 - Polynomial.C r))
     have hB2_eq : B2 = Polynomial.X * B2q := by
-      simp only [B2, B2q, e1_2q, e2_2q, upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H,
-        upN, upD, zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
-        map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [B2, B2q, e1_2q, e2_2q, upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H,
+          upN, upD, zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
+          map_one, map_zero, map_ofNat]
+        ring
     have hA2_eq : A2 = Polynomial.X * A2q := by
-      simp only [A2, A2q, e1_2q, e2_2q, upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H,
-        upN, upD, zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
-        hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
-        map_one, map_zero, map_ofNat]
-      ring
+      as_aux_lemma =>
+        simp only [A2, A2q, e1_2q, e2_2q, upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H,
+          upN, upD, zt, rawIdx, upperLow, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val,
+          hN0, hN2, n0c, n2c, show (algebraMap K (Polynomial K)) = Polynomial.C from rfl,
+          map_one, map_zero, map_ofNat]
+        ring
     have hB0_0 : B0.coeff 0 = 0 := by rw [hB0_eq, hX_c0]
     have hA0_0 : A0.coeff 0 = 0 := by rw [hA0_eq, hX_c0]
     have hB2_0 : B2.coeff 0 = 0 := by rw [hB2_eq, hX_c0]
     have hA2_0 : A2.coeff 0 = 0 := by rw [hA2_eq, hX_c0]
     have hN0_0 : (Nℓ 0).eval 0 = 0 := by rw [hN0]; simp
-    have hD0_0 : (Dℓ 0).eval 0 = -8 * (c11 + c21) := by rw [hD0]; simp; ring
-    have hN1_0 : (Nℓ 1).eval 0 = 4 * (2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) := by rw [hN1]; simp; ring
+    have hD0_0 : (Dℓ 0).eval 0 = -8 * (c11 + c21) := by as_aux_lemma => rw [hD0]; simp; ring
+    have hN1_0 : (Nℓ 1).eval 0 = 4 * (2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) := by as_aux_lemma => rw [hN1]; simp; ring
     have hN2_0 : (Nℓ 2).eval 0 = 0 := by rw [hN2]; simp
-    have hD2_0 : (Dℓ 2).eval 0 = 2 * (2 * (r - 3) * c12 + (r - 1) * c22) := by rw [hD2]; simp; ring
+    have hD2_0 : (Dℓ 2).eval 0 = 2 * (2 * (r - 3) * c12 + (r - 1) * c22) := by as_aux_lemma => rw [hD2]; simp; ring
     have hN3_0 : (Nℓ 3).eval 0 = 2 * (-3 * c11 * r + 3 * c11 * s + c21 * r * s - 5 * c21 * r - 2 * c21 * s + 10 * c21) := by
-      rw [hN3]; simp; ring
+      as_aux_lemma =>
+        rw [hN3]; simp; ring
     have hD3_0 : (Dℓ 3).eval 0 = 6*c11*r - 6*c11*s + 9*c12*r - 9*c12*s - 2*c21*r*s + 10*c21*r + 4*c21*s - 20*c21 -
         3*c22*r*s + 15*c22*r + 6*c22*s - 30*c22 := by rw [hD3]; simp
     have hB0_1 : B0.coeff 1 = 128 * (-2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22)) * F1 r := by
-      rw [hB0_eq, hX_c1]
-      simp only [B0q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul, Polynomial.eval_neg,
-        Polynomial.eval_C, Polynomial.eval_X, Polynomial.eval_ofNat,
-        hD0_0, hN1_0, hN2_0, hD2_0, mul_zero, zero_mul, sub_zero, zero_sub]
-      rw [show -2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22) =
-          -(2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) by ring]
-      generalize 2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22) = Sval
-      simp only [n0c, n2c, F1]; ring
+      as_aux_lemma =>
+        rw [hB0_eq, hX_c1]
+        simp only [B0q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul, Polynomial.eval_neg,
+          Polynomial.eval_C, Polynomial.eval_X, Polynomial.eval_ofNat,
+          hD0_0, hN1_0, hN2_0, hD2_0, mul_zero, zero_mul, sub_zero, zero_sub]
+        rw [show -2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22) =
+            -(2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) by ring]
+        generalize 2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22) = Sval
+        simp only [n0c, n2c, F1]; ring
     have hA0_1 : A0.coeff 1 = -128 * (-2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22)) * F1 r := by
-      rw [hA0_eq, hX_c1]
-      simp only [A0q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul, Polynomial.eval_C, Polynomial.eval_X, Polynomial.eval_ofNat,
-        hD0_0, hN1_0, hN2_0, hD2_0, mul_zero, zero_mul, sub_zero, zero_sub]
-      rw [show -2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22) =
-          -(2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) by ring]
-      generalize 2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22) = Sval
-      simp only [n0c, n2c, F1]; ring
+      as_aux_lemma =>
+        rw [hA0_eq, hX_c1]
+        simp only [A0q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul, Polynomial.eval_C, Polynomial.eval_X, Polynomial.eval_ofNat,
+          hD0_0, hN1_0, hN2_0, hD2_0, mul_zero, zero_mul, sub_zero, zero_sub]
+        rw [show -2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22) =
+            -(2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22)) by ring]
+        generalize 2 * (s - 3) * (c11 + c12) + (s - 1) * (c21 + c22) = Sval
+        simp only [n0c, n2c, F1]; ring
     have hB2_1_plus_A2_1 : B2.coeff 1 + A2.coeff 1 =
         -32 * (r - 1) * (-3 * c11 * r + 3 * c11 * s + c21 * r * s - 5 * c21 * r - 2 * c21 * s + 10 * c21) * F2 r := by
-      rw [hB2_eq, hA2_eq, hX_c1, hX_c1]
-      simp only [B2q, A2q, e1_2q, e2_2q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul,
-        Polynomial.eval_neg, Polynomial.eval_C, Polynomial.eval_one,
-        Polynomial.eval_ofNat, hN0_0, hD0_0, hN2_0, hD2_0, hN3_0, zero_mul, zero_sub]
-      generalize -3 * c11 * r + 3 * c11 * s + c21 * r * s - 5 * c21 * r - 2 * c21 * s + 10 * c21 = N3val
-      simp only [n0c, n2c, F2]; ring
+      as_aux_lemma =>
+        rw [hB2_eq, hA2_eq, hX_c1, hX_c1]
+        simp only [B2q, A2q, e1_2q, e2_2q, Polynomial.eval_add, Polynomial.eval_sub, Polynomial.eval_mul,
+          Polynomial.eval_neg, Polynomial.eval_C, Polynomial.eval_one,
+          Polynomial.eval_ofNat, hN0_0, hD0_0, hN2_0, hD2_0, hN3_0, zero_mul, zero_sub]
+        generalize -3 * c11 * r + 3 * c11 * s + c21 * r * s - 5 * c21 * r - 2 * c21 * s + 10 * c21 = N3val
+        simp only [n0c, n2c, F2]; ring
     have h2 : B0.coeff 1 * A2.coeff 1 - B2.coeff 1 * A0.coeff 1 = 0 := by
       have h0' : (B0 * A2 - B2 * A0).coeff 2 = 0 := by
         unfold crossRep at h0
@@ -1691,10 +1707,11 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       rwa [hcoef2 B0 A2 B2 A0 hB0_0 hA2_0 hB2_0 hA0_0] at h0'
     rw [hB0_1, hA0_1] at h2
     have hcomb : 128 * (-2 * (s - 3) * (c11 + c12) - (s - 1) * (c21 + c22)) * F1 r * (B2.coeff 1 + A2.coeff 1) = 0 := by
-      generalize B2.coeff 1 = b2 at h2 ⊢
-      generalize A2.coeff 1 = a2 at h2 ⊢
-      generalize F1 r = f1 at h2 ⊢
-      linear_combination h2
+      as_aux_lemma =>
+        generalize B2.coeff 1 = b2 at h2 ⊢
+        generalize A2.coeff 1 = a2 at h2 ⊢
+        generalize F1 r = f1 at h2 ⊢
+        linear_combination h2
     rw [hB2_1_plus_A2_1] at hcomb
     generalize F1 r = f1 at hcomb ⊢
     generalize F2 r = f2 at hcomb ⊢
@@ -1812,52 +1829,60 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       apply mul_left_cancel₀ h2; simp only [F1] at h3; linear_combination h3
     have hc1121_ne : c11 + c21 ≠ 0 := by
       intro h0
-      have ha : -c12 * (c12 + c22)^2 = 0 := by linear_combination hG1a - (c11*c22 - c12^2)*h0
-      have hb : c22 * (c12 + c22)^2 = 0 := by linear_combination hG1b - c22*(c12 - c21)*h0
+      have ha : -c12 * (c12 + c22)^2 = 0 := by as_aux_lemma => linear_combination hG1a - (c11*c22 - c12^2)*h0
+      have hb : c22 * (c12 + c22)^2 = 0 := by as_aux_lemma => linear_combination hG1b - c22*(c12 - c21)*h0
       have h1222 : c12 + c22 ≠ 0 := fun h' ↦ hdet (by linear_combination c22 * h0 - c21 * h')
       have hc12 : c12 = 0 := neg_eq_zero.mp ((mul_eq_zero.mp ha).resolve_right (pow_ne_zero 2 h1222))
       have hc22 : c22 = 0 := (mul_eq_zero.mp hb).resolve_right (pow_ne_zero 2 h1222)
       exact hdet (by simp [hc12, hc22])
     have hc22 : c22 = 0 := by
       have hid : c22 * (c11 + c21) * (c11 * c22 - c12 * c21) = 0 := by
-        linear_combination c22 * hG1a + c12 * hG1b
+        as_aux_lemma =>
+          linear_combination c22 * hG1a + c12 * hG1b
       exact (mul_eq_zero.mp ((mul_eq_zero.mp hid).resolve_right hdet)).resolve_right hc1121_ne
     have hc12_ne : c12 ≠ 0 := fun h ↦ hdet (by simp [h, hc22])
     have hc21_ne : c21 ≠ 0 := fun h ↦ hdet (by simp [h, hc22])
     have hsum : c11 + c12 + c21 = 0 := by
-      have hid : -c12^2 * (c11 + c12 + c21) = 0 := by rw [hc22] at hG1a; linear_combination hG1a
+      have hid : -c12^2 * (c11 + c12 + c21) = 0 := by as_aux_lemma => rw [hc22] at hG1a; linear_combination hG1a
       exact (mul_eq_zero.mp hid).resolve_left (neg_ne_zero.mpr (pow_ne_zero 2 hc12_ne))
-    have hc11_eq : c11 = -(c12 + c21) := by linear_combination hsum
+    have hc11_eq : c11 = -(c12 + c21) := by as_aux_lemma => linear_combination hsum
     have hz1 := hev_crK z1 0 1
     rw [hz1_lo.1, hz1_lo.2, crossRep] at hz1
     have hN_z1 : ![-c11 - 4*c12 - c21 - 4*c22, 3*c11 + 4*c12 + 12*c21 + 16*c22,
           -24*c11 - 8*c12 + 12*c21 + 4*c22, 54*c21 + 6*c22] =
         ![-3*c12, c12 + 9*c21, 16*c12 + 36*c21, 54*c21] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq]; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq]; ring)
     have hD_z1 : ![c11 - 2*c12 + c21 - 2*c22, c11 + 2*c12 + 4*c21 + 8*c22,
           -8*c11 + 8*c12 + 4*c21 - 4*c22, 18*c21 - 6*c22] =
         ![-3*c12, c12 + 3*c21, 16*c12 + 12*c21, 18*c21] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq]; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq]; ring)
     rw [hN_z1, hD_z1] at hz1
     have hB0 : upB (evalP P0) z1 ![-3*c12, c12 + 9*c21, 16*c12 + 36*c21, 54*c21]
         ![-3*c12, c12 + 3*c21, 16*c12 + 12*c21, 18*c21] 0 = -1728 * c12 * c21 ^ 3 := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
     have hA0 : upA (evalP P0) z1 ![-3*c12, c12 + 9*c21, 16*c12 + 36*c21, 54*c21]
         ![-3*c12, c12 + 3*c21, 16*c12 + 12*c21, 18*c21] 0 = 864 * c12 * c21 ^ 3 := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
     have hB1 : upB (evalP P0) z1 ![-3*c12, c12 + 9*c21, 16*c12 + 36*c21, 54*c21]
         ![-3*c12, c12 + 3*c21, 16*c12 + 12*c21, 18*c21] 1 = -324 * c12 * c21 * (c12 ^ 2 + 3 * c21 ^ 2) := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
     have hA1 : upA (evalP P0) z1 ![-3*c12, c12 + 9*c21, 16*c12 + 36*c21, 54*c21]
         ![-3*c12, c12 + 3*c21, 16*c12 + 12*c21, 18*c21] 1 = 324 * c12 * c21 * (c12 ^ 2 + c21 ^ 2) := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq]; ring
     rw [hB0, hA0, hB1, hA1] at hz1
     have hz1_val : (-279936 : K) * c12 ^ 2 * c21 ^ 4 * (c12 - c21) * (c12 + c21) = 0 := by
-      linear_combination hz1
+      as_aux_lemma =>
+        linear_combination hz1
     have hpm : (c12 - c21) * (c12 + c21) = 0 := by
       have hpre : (-279936 : K) * c12 ^ 2 * c21 ^ 4 ≠ 0 :=
         mul_ne_zero (mul_ne_zero (by norm_num) (pow_ne_zero 2 hc12_ne)) (pow_ne_zero 4 hc21_ne)
@@ -1871,26 +1896,32 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       have hN_z2 : ![2*c11 + 2*c12, -24*c11 - 24*c12 - 36*c21 - 36*c22,
             -18*c21 - 18*c22, 45*c11 + 5*c12 + 72*c21 + 8*c22] =
           ![-2*c21, -12*c21, -18*c21, -13*c21] := by
-        ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq, hc12_eq]; ring)
+        as_aux_lemma =>
+          ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq, hc12_eq]; ring)
       have hD_z2 : ![-2*c11 + c12, -8*c11 - 12*c12 - 12*c21 - 18*c22,
             -6*c21 + 18*c22, 15*c11 - 5*c12 + 24*c21 - 8*c22] =
           ![5*c21, -8*c21, -6*c21, -11*c21] := by
-        ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq, hc12_eq]; ring)
+        as_aux_lemma =>
+          ext ℓ; fin_cases ℓ <;> (simp only [hc22, hc11_eq, hc12_eq]; ring)
       rw [hN_z2, hD_z2] at hz2
       have hB0' : upB (evalP P0) z2 ![-2*c21, -12*c21, -18*c21, -13*c21] ![5*c21, -8*c21, -6*c21, -11*c21] 0 = 1368 * c21 ^ 4 := by
-        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
+        as_aux_lemma =>
+          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
       have hA0' : upA (evalP P0) z2 ![-2*c21, -12*c21, -18*c21, -13*c21] ![5*c21, -8*c21, -6*c21, -11*c21] 0 = 1656 * c21 ^ 4 := by
-        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
+        as_aux_lemma =>
+          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
       have hB1' : upB (evalP P0) z2 ![-2*c21, -12*c21, -18*c21, -13*c21] ![5*c21, -8*c21, -6*c21, -11*c21] 1 = 4104 * c21 ^ 4 := by
-        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
+        as_aux_lemma =>
+          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
       have hA1' : upA (evalP P0) z2 ![-2*c21, -12*c21, -18*c21, -13*c21] ![5*c21, -8*c21, -6*c21, -11*c21] 1 = -1032 * c21 ^ 4 := by
-        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
+        as_aux_lemma =>
+          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc22, hc11_eq, hc12_eq]; ring
       rw [hB0', hA0', hB1', hA1'] at hz2
-      have hz2_val : (-8208000 : K) * c21 ^ 8 = 0 := by linear_combination hz2
+      have hz2_val : (-8208000 : K) * c21 ^ 8 = 0 := by as_aux_lemma => linear_combination hz2
       exact mul_ne_zero (by norm_num : (-8208000 : K) ≠ 0) (pow_ne_zero 8 hc21_ne) hz2_val
     · exact ⟨by linear_combination hsum - hplus, hc22, hplus⟩
   · -- Branch 2 (`F2 1 = F2 3 = 0`): forces `c12 = c21 = -c22`, immediately killed by `z1, z2`!
@@ -1902,16 +1933,18 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       have h2 : (2 : K) ≠ 0 := by norm_num
       apply mul_left_cancel₀ h2; simp only [F2] at h3; linear_combination h3
     have hid1 : (c11 + c21) * (c21 + c22) * (c11 * c22 - c12 * c21) = 0 := by
-      linear_combination c22 * hG2a - c12 * hG2b
+      as_aux_lemma =>
+        linear_combination c22 * hG2a - c12 * hG2b
     have hid2 : -(c11 + c12) * (c12 + c22) * (c11 * c22 - c12 * c21) = 0 := by
-      linear_combination c21 * hG2a - c11 * hG2b
+      as_aux_lemma =>
+        linear_combination c21 * hG2a - c11 * hG2b
     have hc1121_ne : c11 + c21 ≠ 0 := by
       intro h0
       have h2' := (mul_eq_zero.mp hid2).resolve_right hdet
       rcases mul_eq_zero.mp h2' with h12 | h22
       · have h1112 : c11 + c12 = 0 := neg_eq_zero.mp h12
-        have hc12_eq : c12 = -c11 := by linear_combination h1112
-        have hc21_eq : c21 = -c11 := by linear_combination h0
+        have hc12_eq : c12 = -c11 := by as_aux_lemma => linear_combination h1112
+        have hc21_eq : c21 = -c11 := by as_aux_lemma => linear_combination h0
         have hc11_ne : c11 ≠ 0 := fun h ↦ hdet (by simp [hc12_eq, hc21_eq, h])
         have hc11_ne_c22 : c11 - c22 ≠ 0 := fun h ↦ hdet (by rw [hc12_eq, hc21_eq]; linear_combination -c11 * h)
         have hz1 := hev_crK z1 0 1
@@ -1919,31 +1952,38 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
         have hN_z1 : ![-c11 - 4*c12 - c21 - 4*c22, 3*c11 + 4*c12 + 12*c21 + 16*c22,
               -24*c11 - 8*c12 + 12*c21 + 4*c22, 54*c21 + 6*c22] =
             ![4*c11 - 4*c22, -13*c11 + 16*c22, -28*c11 + 4*c22, -54*c11 + 6*c22] := by
-          ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+          as_aux_lemma =>
+            ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
         have hD_z1 : ![c11 - 2*c12 + c21 - 2*c22, c11 + 2*c12 + 4*c21 + 8*c22,
               -8*c11 + 8*c12 + 4*c21 - 4*c22, 18*c21 - 6*c22] =
             ![2*c11 - 2*c22, -5*c11 + 8*c22, -20*c11 - 4*c22, -18*c11 - 6*c22] := by
-          ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+          as_aux_lemma =>
+            ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
         rw [hN_z1, hD_z1] at hz1
         have hB0 : upB (evalP P0) z1 ![4*c11 - 4*c22, -13*c11 + 16*c22, -28*c11 + 4*c22, -54*c11 + 6*c22]
             ![2*c11 - 2*c22, -5*c11 + 8*c22, -20*c11 - 4*c22, -18*c11 - 6*c22] 0 = 48 * (c11 - 2*c22) * (c11 - c22)^2 * (c11 + 2*c22) := by
-          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hA0 : upA (evalP P0) z1 ![4*c11 - 4*c22, -13*c11 + 16*c22, -28*c11 + 4*c22, -54*c11 + 6*c22]
             ![2*c11 - 2*c22, -5*c11 + 8*c22, -20*c11 - 4*c22, -18*c11 - 6*c22] 0 = 48 * (c11 - c22)^2 * (7*c11^2 - 4*c22^2) := by
-          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hB1 : upB (evalP P0) z1 ![4*c11 - 4*c22, -13*c11 + 16*c22, -28*c11 + 4*c22, -54*c11 + 6*c22]
             ![2*c11 - 2*c22, -5*c11 + 8*c22, -20*c11 - 4*c22, -18*c11 - 6*c22] 1 = -324 * c11^2 * (c11 - c22)^2 := by
-          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hA1 : upA (evalP P0) z1 ![4*c11 - 4*c22, -13*c11 + 16*c22, -28*c11 + 4*c22, -54*c11 + 6*c22]
             ![2*c11 - 2*c22, -5*c11 + 8*c22, -20*c11 - 4*c22, -18*c11 - 6*c22] 1 = 108 * c11 * (c11 - c22)^2 * (c11 + 2*c22) := by
-          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         rw [hB0, hA0, hB1, hA1] at hz1
         have hz1_val : (10368 : K) * c11 * (c11 - c22) ^ 5 * (11 * c11 ^ 2 + 12 * c11 * c22 + 4 * c22 ^ 2) = 0 := by
-          linear_combination hz1
+          as_aux_lemma =>
+            linear_combination hz1
         have hq1 : 11 * c11 ^ 2 + 12 * c11 * c22 + 4 * c22 ^ 2 = 0 :=
           (mul_eq_zero.mp hz1_val).resolve_left
             (mul_ne_zero (mul_ne_zero (by norm_num) hc11_ne) (pow_ne_zero 5 hc11_ne_c22))
@@ -1952,40 +1992,48 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
         have hN_z2 : ![2*c11 + 2*c12, -24*c11 - 24*c12 - 36*c21 - 36*c22,
               -18*c21 - 18*c22, 45*c11 + 5*c12 + 72*c21 + 8*c22] =
             ![0, 36*c11 - 36*c22, 18*c11 - 18*c22, -32*c11 + 8*c22] := by
-          ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+          as_aux_lemma =>
+            ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
         have hD_z2 : ![-2*c11 + c12, -8*c11 - 12*c12 - 12*c21 - 18*c22,
               -6*c21 + 18*c22, 15*c11 - 5*c12 + 24*c21 - 8*c22] =
             ![-3*c11, 16*c11 - 18*c22, 6*c11 + 18*c22, -4*c11 - 8*c22] := by
-          ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+          as_aux_lemma =>
+            ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
         rw [hN_z2, hD_z2] at hz2
         have hB0' : upB (evalP P0) z2 ![0, 36*c11 - 36*c22, 18*c11 - 18*c22, -32*c11 + 8*c22]
             ![-3*c11, 16*c11 - 18*c22, 6*c11 + 18*c22, -4*c11 - 8*c22] 0 = 1944 * c11 * (c11 - c22)^3 := by
-          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hA0' : upA (evalP P0) z2 ![0, 36*c11 - 36*c22, 18*c11 - 18*c22, -32*c11 + 8*c22]
             ![-3*c11, 16*c11 - 18*c22, 6*c11 + 18*c22, -4*c11 - 8*c22] 0 = 1944 * c11 * (c11 - c22)^2 * (c11 + c22) := by
-          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hB1' : upB (evalP P0) z2 ![0, 36*c11 - 36*c22, 18*c11 - 18*c22, -32*c11 + 8*c22]
             ![-3*c11, 16*c11 - 18*c22, 6*c11 + 18*c22, -4*c11 - 8*c22] 1 = 576 * c11^2 * (c11 - c22) * (4*c11 - c22) := by
-          simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         have hA1' : upA (evalP P0) z2 ![0, 36*c11 - 36*c22, 18*c11 - 18*c22, -32*c11 + 8*c22]
             ![-3*c11, 16*c11 - 18*c22, 6*c11 + 18*c22, -4*c11 - 8*c22] 1 = 288 * c11^2 * (c11 - c22) * (5*c11 - 8*c22) := by
-          simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-            Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+          as_aux_lemma =>
+            simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+              Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
         rw [hB0', hA0', hB1', hA1'] at hz2
         have hz2_val : (-559872 : K) * c11 ^ 3 * (c11 - c22) ^ 3 * (3 * c11 ^ 2 + 19 * c11 * c22 - 10 * c22 ^ 2) = 0 := by
-          linear_combination hz2
+          as_aux_lemma =>
+            linear_combination hz2
         have hq2 : 3 * c11 ^ 2 + 19 * c11 * c22 - 10 * c22 ^ 2 = 0 :=
           (mul_eq_zero.mp hz2_val).resolve_left
             (mul_ne_zero (mul_ne_zero (by norm_num) (pow_ne_zero 3 hc11_ne)) (pow_ne_zero 3 hc11_ne_c22))
-        have hlin : c11 * (61 * c11 + 98 * c22) = 0 := by linear_combination 5 * hq1 + 2 * hq2
+        have hlin : c11 * (61 * c11 + 98 * c22) = 0 := by as_aux_lemma => linear_combination 5 * hq1 + 2 * hq2
         have h61 : 61 * c11 + 98 * c22 = 0 := (mul_eq_zero.mp hlin).resolve_left hc11_ne
         have hsq : (48792 : K) * c22 ^ 2 = 0 := by
-          linear_combination 3721 * hq1 - (671 * c11 - 346 * c22) * h61
+          as_aux_lemma =>
+            linear_combination 3721 * hq1 - (671 * c11 - 346 * c22) * h61
         have hc22 : c22 = 0 := eq_zero_of_pow_eq_zero ((mul_eq_zero.mp hsq).resolve_left (by norm_num))
-        have h61' : (61 : K) * c11 = 0 := by linear_combination h61 - 98 * hc22
+        have h61' : (61 : K) * c11 = 0 := by as_aux_lemma => linear_combination h61 - 98 * hc22
         exact hc11_ne ((mul_eq_zero.mp h61').resolve_left (by norm_num))
       · exact hdet (by linear_combination c22 * h0 - c21 * h22)
     have h2122 : c21 + c22 = 0 :=
@@ -1995,8 +2043,8 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
       rcases mul_eq_zero.mp h2' with h12 | h22
       · exfalso; exact hdet (by linear_combination c22 * (neg_eq_zero.mp h12) - c12 * h2122)
       · exact h22
-    have hc12_eq : c12 = -c22 := by linear_combination h1222
-    have hc21_eq : c21 = -c22 := by linear_combination h2122
+    have hc12_eq : c12 = -c22 := by as_aux_lemma => linear_combination h1222
+    have hc21_eq : c21 = -c22 := by as_aux_lemma => linear_combination h2122
     have hc22_ne : c22 ≠ 0 := fun h ↦ hdet (by simp [hc12_eq, hc21_eq, h])
     have hc11_ne_c22 : c11 - c22 ≠ 0 := fun h ↦ hdet (by rw [hc12_eq, hc21_eq]; linear_combination c22 * h)
     have hz1 := hev_crK z1 0 2
@@ -2004,62 +2052,75 @@ theorem sBKP_coeffs_of_untwisted_crossPoly [CharZero K]
     have hN_z1 : ![-c11 - 4*c12 - c21 - 4*c22, 3*c11 + 4*c12 + 12*c21 + 16*c22,
           -24*c11 - 8*c12 + 12*c21 + 4*c22, 54*c21 + 6*c22] =
         ![-c11 + c22, 3*c11, -24*c11, -48*c22] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
     have hD_z1 : ![c11 - 2*c12 + c21 - 2*c22, c11 + 2*c12 + 4*c21 + 8*c22,
           -8*c11 + 8*c12 + 4*c21 - 4*c22, 18*c21 - 6*c22] =
         ![c11 - c22, c11 + 2*c22, -8*c11 - 16*c22, -24*c22] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq]; ring)
     rw [hN_z1, hD_z1] at hz1
     have hB0 : upB (evalP P0) z1 ![-c11 + c22, 3*c11, -24*c11, -48*c22]
         ![c11 - c22, c11 + 2*c22, -8*c11 - 16*c22, -24*c22] 0 = 96 * c22 * (c11 - c22)^2 * (2*c11 + c22) := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
     have hA0 : upA (evalP P0) z1 ![-c11 + c22, 3*c11, -24*c11, -48*c22]
         ![c11 - c22, c11 + 2*c22, -8*c11 - 16*c22, -24*c22] 0 = -96 * c22 * (c11 - c22)^2 * (2*c11 + c22) := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
     have hB2 : upB (evalP P0) z1 ![-c11 + c22, 3*c11, -24*c11, -48*c22]
         ![c11 - c22, c11 + 2*c22, -8*c11 - 16*c22, -24*c22] 2 = -2304 * c22^2 * (c11 - c22) * (2*c11 + c22) := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
     have hA2 : upA (evalP P0) z1 ![-c11 + c22, 3*c11, -24*c11, -48*c22]
         ![c11 - c22, c11 + 2*c22, -8*c11 - 16*c22, -24*c22] 2 = -2304 * c22^2 * (c11 - c22) * (2*c11 + c22) := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z1, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq]; ring
     rw [hB0, hA0, hB2, hA2] at hz1
     have hz1_val : (-442368 : K) * c22 ^ 3 * (c11 - c22) ^ 3 * (2 * c11 + c22) ^ 2 = 0 := by
-      linear_combination hz1
+      as_aux_lemma =>
+        linear_combination hz1
     have h21 : 2 * c11 + c22 = 0 := by
       have hpre : (-442368 : K) * c22 ^ 3 * (c11 - c22) ^ 3 ≠ 0 :=
         mul_ne_zero (mul_ne_zero (by norm_num) (pow_ne_zero 3 hc22_ne)) (pow_ne_zero 3 hc11_ne_c22)
       exact eq_zero_of_pow_eq_zero ((mul_eq_zero.mp hz1_val).resolve_left hpre)
-    have hc22_eq' : c22 = -2 * c11 := by linear_combination h21
+    have hc22_eq' : c22 = -2 * c11 := by as_aux_lemma => linear_combination h21
     have hc11_ne : c11 ≠ 0 := fun h ↦ hc22_ne (by rw [hc22_eq', h]; ring)
     have hz2 := hev_crK z2 0 1
     rw [hz2_lo.1, hz2_lo.2, crossRep] at hz2
     have hN_z2 : ![2*c11 + 2*c12, -24*c11 - 24*c12 - 36*c21 - 36*c22,
           -18*c21 - 18*c22, 45*c11 + 5*c12 + 72*c21 + 8*c22] =
         ![6*c11, -72*c11, 0, 183*c11] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq, hc22_eq']; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq, hc22_eq']; ring)
     have hD_z2 : ![-2*c11 + c12, -8*c11 - 12*c12 - 12*c21 - 18*c22,
           -6*c21 + 18*c22, 15*c11 - 5*c12 + 24*c21 - 8*c22] =
         ![0, -20*c11, -48*c11, 69*c11] := by
-      ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq, hc22_eq']; ring)
+      as_aux_lemma =>
+        ext ℓ; fin_cases ℓ <;> (simp only [hc12_eq, hc21_eq, hc22_eq']; ring)
     rw [hN_z2, hD_z2] at hz2
     have hB0' : upB (evalP P0) z2 ![6*c11, -72*c11, 0, 183*c11] ![0, -20*c11, -48*c11, 69*c11] 0 = -62208 * c11 ^ 4 := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
     have hA0' : upA (evalP P0) z2 ![6*c11, -72*c11, 0, 183*c11] ![0, -20*c11, -48*c11, 69*c11] 0 = -62208 * c11 ^ 4 := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
     have hB1' : upB (evalP P0) z2 ![6*c11, -72*c11, 0, 183*c11] ![0, -20*c11, -48*c11, 69*c11] 1 = -141264 * c11 ^ 4 := by
-      simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
+      as_aux_lemma =>
+        simp only [upB, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
     have hA1' : upA (evalP P0) z2 ![6*c11, -72*c11, 0, 183*c11] ![0, -20*c11, -48*c11, 69*c11] 1 = 36288 * c11 ^ 4 := by
-      simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
-        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
+      as_aux_lemma =>
+        simp only [upA, P0, homog_crPencil, crPencilH, crE1H, crE2H, crO1H, crO2H, upN, upD, z2, rawIdx, upperLow,
+          Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val, Algebra.algebraMap_self, RingHom.id_apply, hc12_eq, hc21_eq, hc22_eq']; ring
     rw [hB0', hA0', hB1', hA1'] at hz2
-    have hz2_val : (-11045154816 : K) * c11 ^ 8 = 0 := by linear_combination hz2
+    have hz2_val : (-11045154816 : K) * c11 ^ 8 = 0 := by as_aux_lemma => linear_combination hz2
     exact mul_ne_zero (by norm_num : (-11045154816 : K) ≠ 0) (pow_ne_zero 8 hc11_ne) hz2_val
 
 /-- **Bundled Steps A–C (`sBKPγ_of_cr_pencil`)**: ZERO Singular! Every GA twisted cross-ratio

@@ -32,7 +32,8 @@ theorem lowerW_faceMap [Infinite K] {R : MvPolynomial (Fin 8) K} (hR : PolyMA R)
   have he : lowerW (evalP R) (faceMap ℓ s) ℓ =
       -slotDisc (evalP R) (lowerVec 0 ℓ) 1 s := by
     rw [lowerW_eq, Fin.sum_univ_eight]
-    fin_cases ℓ <;> fin_cases s <;> simp_all [faceMap, lowerVec]
+    fin_cases ℓ <;> fin_cases s <;>
+      (as_aux_lemma => simp_all [faceMap, lowerVec])
   rw [he]
   apply MvPolynomial.funext
   intro z
@@ -49,7 +50,8 @@ theorem lowerW_faceMap [Infinite K] {R : MvPolynomial (Fin 8) K} (hR : PolyMA R)
   apply evalP_congr_vars
   intro v hv
   have hv7 := (mem_vars_splitDet hv).2.1
-  fin_cases ℓ <;> fin_cases v <;> simp_all [lowerVec, faceMap]
+  fin_cases ℓ <;> fin_cases v <;>
+    (as_aux_lemma => simp_all [lowerVec, faceMap])
 
 /-- Essential slots give nonzero lower Wronskians on every lower face. -/
 theorem lowerW_ne_zero [Infinite K] {R : MvPolynomial (Fin 8) K}

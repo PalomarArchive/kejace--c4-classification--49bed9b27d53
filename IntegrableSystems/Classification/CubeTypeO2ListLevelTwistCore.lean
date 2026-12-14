@@ -88,8 +88,59 @@ theorem cubePull_sBKPγ [Infinite K] (γ g : K × K × K × K) :
         (-w * (a * v + b * z) + u * (c * v + d * z))) := by
     simp only [gconj, gmul, gadj]; ext <;> simp <;> ring
   rw [e, eval_sBKPγ]
-  simp [ltMu, hD, gadj, gmul, gdet]
-  ring
+  let n : Fin 8 → K := fun k ↦
+    (gmul (ltMu (a,b,c,d) k) (u,v,w,z)).1 * x k +
+      (gmul (ltMu (a,b,c,d) k) (u,v,w,z)).2.1
+  let den : Fin 8 → K := fun k ↦
+    (gmul (ltMu (a,b,c,d) k) (u,v,w,z)).2.2.1 * x k +
+      (gmul (ltMu (a,b,c,d) k) (u,v,w,z)).2.2.2
+  let A := z * (a*u+b*w) - v*(c*u+d*w)
+  let B := z * (a*v+b*z) - v*(c*v+d*z)
+  let C := -w * (a*u+b*w) + u*(c*u+d*w)
+  let D := -w * (a*v+b*z) + u*(c*v+d*z)
+  change hD n den 0 1 3 * hD n den 0 2 7 * hD n den 0 5 4 * hD n den 0 6 0 -
+    hD n den 0 0 5 * hD n den 0 4 6 * hD n den 0 3 2 * hD n den 0 7 1 =
+      gdet (u,v,w,z)^2 * ((x 1-x 3)*(x 2*(C*x 7+D)-(A*x 7+B))*(x 5-x 4)*
+        (x 6*(-C*x 0+A)-(D*x 0-B)) -
+        ((D*x 0-B)-x 5*(-C*x 0+A))*(x 4-x 6)*(x 3-x 2)*((A*x 7+B)-x 1*(C*x 7+D)))
+  have h0 : hD n den 0 1 3 = gdet (u,v,w,z) * (x 1-x 3) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, gdet]
+      ring
+  have h1 : hD n den 0 2 7 = x 2*(C*x 7+D)-(A*x 7+B) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, A, B, C, D]
+      ring
+  have h2 : hD n den 0 5 4 = gdet (u,v,w,z) * (x 5-x 4) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, gdet]
+      ring
+  have h3 : hD n den 0 6 0 = x 6*(-C*x 0+A)-(D*x 0-B) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, A, B, C, D]
+      ring
+  have h4 : hD n den 0 0 5 = (D*x 0-B)-x 5*(-C*x 0+A) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, A, B, C, D]
+      ring
+  have h5 : hD n den 0 4 6 = gdet (u,v,w,z) * (x 4-x 6) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, gdet]
+      ring
+  have h6 : hD n den 0 3 2 = gdet (u,v,w,z) * (x 3-x 2) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, gdet]
+      ring
+  have h7 : hD n den 0 7 1 = (A*x 7+B)-x 1*(C*x 7+D) := by
+    as_aux_lemma =>
+      simp [n, den, hD, ltMu, gadj, gmul, A, B, C, D]
+      ring
+  rw [h0, h1, h2, h3, h4, h5, h6, h7]
+  have factor (t a b c d e f g h : K) :
+      (t*a)*b*(t*c)*d-e*(t*f)*(t*g)*h = t^2*(a*b*c*d-e*f*g*h) := by
+    as_aux_lemma => ring
+  exact factor _ _ _ _ _ _ _ _ _
+
 
 /-- Conjugation composes. -/
 theorem gconj_gmul (g h γ : K × K × K × K) : gconj (gmul g h) γ = gconj h (gconj g γ) := by
